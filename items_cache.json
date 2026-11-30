@@ -6554,8 +6554,8 @@
   {
     "item_name": "AS AB2-20LT APEX (ASIAN)",
     "group_name": "PAINTS",
-    "purchase_rate": 6445.75,
-    "sale_rate": 6785.0,
+    "purchase_rate": 6535.43017578125,
+    "sale_rate": 6880.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -10154,8 +10154,8 @@
   {
     "item_name": "AS EN 4LT SMK GREY (GLSY-ENAMEL)-ASIAN+",
     "group_name": "PAINTS",
-    "purchase_rate": 1107.5479736328125,
-    "sale_rate": 1165.0,
+    "purchase_rate": 1125.4840087890625,
+    "sale_rate": 1185.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -83642,7 +83642,7 @@
   {
     "item_name": "KU 2.5 SQ X 2 CORE (KUNDAN) ROLL 100MTR",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 10367.240234375,
+    "purchase_rate": 10362.5,
     "sale_rate": 11000.0,
     "hsn_code": "85446020",
     "unit": "Roll"
@@ -154330,7 +154330,7 @@
   {
     "item_name": "TORCH  3W(AGNI) HALONIX",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 295.0,
+    "purchase_rate": 309.989990234375,
     "sale_rate": 350.0,
     "hsn_code": "85369090",
     "unit": "Nos"
