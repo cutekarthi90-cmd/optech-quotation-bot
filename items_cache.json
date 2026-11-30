@@ -54296,10 +54296,10 @@
     "unit": "Roll"
   },
   {
-    "item_name": "EMR 80NO EMERY ROLL (50MTR-ROLL) PIDILITE",
+    "item_name": "EMR 80NO EMERY ROLL (50MTR-ROLL) ASIAN",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 1439.3699951171875,
-    "sale_rate": 1900.0,
+    "purchase_rate": 2298.050048828125,
+    "sale_rate": 2420.0,
     "hsn_code": "68052010",
     "unit": "Nos"
   },
@@ -54410,7 +54410,7 @@
   {
     "item_name": "EMW 120NO EMERY PAPER (WTR) ASIAN",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 12.100000381469727,
+    "purchase_rate": 10.581999778747559,
     "sale_rate": 16.0,
     "hsn_code": "68052010",
     "unit": "Nos"
@@ -54466,8 +54466,8 @@
   {
     "item_name": "EMW 150NO EMERY PAPER (WTR) ASIAN",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 11.880000114440918,
-    "sale_rate": 15.0,
+    "purchase_rate": 10.581999778747559,
+    "sale_rate": 16.0,
     "hsn_code": "68052010",
     "unit": "Nos"
   },
