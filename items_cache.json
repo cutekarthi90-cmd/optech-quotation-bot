@@ -17058,8 +17058,8 @@
   {
     "item_name": "AST 2 1/2\" ELBOW (LW)-ASTRAL",
     "group_name": "PLUMBING",
-    "purchase_rate": 39.880001068115234,
-    "sale_rate": 50.0,
+    "purchase_rate": 47.29999923706055,
+    "sale_rate": 60.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
@@ -17618,7 +17618,7 @@
   {
     "item_name": "AST 3/4\" ELBOW-HVY (ASTRAL)",
     "group_name": "PLUMBING",
-    "purchase_rate": 10.0,
+    "purchase_rate": 10.369999885559082,
     "sale_rate": 15.0,
     "hsn_code": "39174000",
     "unit": "Nos"
@@ -18194,8 +18194,8 @@
   {
     "item_name": "AST 6\" X 5\" REDUCER (ASTRAL)",
     "group_name": "PLUMBING",
-    "purchase_rate": 205.02000427246094,
-    "sale_rate": 280.0,
+    "purchase_rate": 253.97999572753906,
+    "sale_rate": 290.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
@@ -23538,8 +23538,8 @@
   {
     "item_name": "BL 4\" WOOD CUTTER(CUMI-SAND MASTER)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 200.0,
-    "sale_rate": 220.0,
+    "purchase_rate": 290.0,
+    "sale_rate": 320.0,
     "hsn_code": "82023100",
     "unit": "Nos"
   },
@@ -23802,7 +23802,7 @@
   {
     "item_name": "BL 5\" WOOD CUTTER (HITACHI)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 280.0,
+    "purchase_rate": 290.0,
     "sale_rate": 310.0,
     "hsn_code": "82023100",
     "unit": "Nos"
@@ -24146,9 +24146,9 @@
   {
     "item_name": "BL BUFFING DISC (JOJO)-5P",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 39.279998779296875,
+    "purchase_rate": 39.86000061035156,
     "sale_rate": 60.0,
-    "hsn_code": "6804",
+    "hsn_code": "68042290",
     "unit": "Nos"
   },
   {
@@ -43338,8 +43338,8 @@
   {
     "item_name": "CUTTING PLYER (JAYCO STEEL MAN) 8\"",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 75.0,
-    "sale_rate": 100.0,
+    "purchase_rate": 102.42400360107422,
+    "sale_rate": 130.0,
     "hsn_code": "8203",
     "unit": "Nos"
   },
@@ -47034,8 +47034,8 @@
   {
     "item_name": "DR 17 X 280 ( FLAT) BULLET",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 92.6989974975586,
-    "sale_rate": 150.0,
+    "purchase_rate": 104.44000244140625,
+    "sale_rate": 160.0,
     "hsn_code": "82079090",
     "unit": "Nos"
   },
@@ -49627,7 +49627,7 @@
     "item_name": "DR STAR BIT (GLOBAL-65MM) STAR-STAR",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 10.0,
-    "sale_rate": 21.0,
+    "sale_rate": 1.0,
     "hsn_code": "82075000",
     "unit": "Nos"
   },
@@ -61570,7 +61570,7 @@
   {
     "item_name": "FILLER GAUGE 26BLADE (29A)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 197.35000610351562,
+    "purchase_rate": 198.9199981689453,
     "sale_rate": 250.0,
     "hsn_code": "90173029",
     "unit": "Nos"
@@ -71266,7 +71266,7 @@
   {
     "item_name": "GR 1\" AIR HOSE",
     "group_name": "PLUMBING",
-    "purchase_rate": 115.0,
+    "purchase_rate": 123.0,
     "sale_rate": 150.0,
     "hsn_code": "39174000",
     "unit": "Meter"
@@ -76490,8 +76490,8 @@
   {
     "item_name": "HO 2\" HOSE COLLER (CI)",
     "group_name": "PLUMBING",
-    "purchase_rate": 87.48999786376953,
-    "sale_rate": 140.0,
+    "purchase_rate": 100.6500015258789,
+    "sale_rate": 150.0,
     "hsn_code": "84818010",
     "unit": "Nos"
   },
@@ -81682,7 +81682,7 @@
   {
     "item_name": "JP BEARING PULLER INSIDE (FAN) (6200+6201)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 160.9499969482422,
+    "purchase_rate": 165.6199951171875,
     "sale_rate": 200.0,
     "hsn_code": "82055990",
     "unit": "Nos"
@@ -96250,7 +96250,7 @@
   {
     "item_name": "MOTOR ROPE 19MM (BUNDLE)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 120.75,
+    "purchase_rate": 108.66999816894531,
     "sale_rate": 200.0,
     "hsn_code": "56089090",
     "unit": "Roll"
@@ -96306,8 +96306,8 @@
   {
     "item_name": "MPCB 1.6-2.4A (SIEMENS)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 5169.33984375,
-    "sale_rate": 5690.0,
+    "purchase_rate": 4134.60009765625,
+    "sale_rate": 5100.0,
     "hsn_code": "85362090",
     "unit": "Nos"
   },
@@ -100304,6 +100304,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "MS 1 1/4 \" FLANGE (CLASS 150)",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 122.72000122070312,
+    "sale_rate": 160.0,
+    "hsn_code": "73079190",
+    "unit": "Nos"
+  },
+  {
     "item_name": "MS 1 1/4 \" LONG BEND",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 58.7599983215332,
@@ -101330,8 +101338,8 @@
   {
     "item_name": "MS 3\" FLANGE (SINGLE)",
     "group_name": "PLUMBING",
-    "purchase_rate": 214.75999450683594,
-    "sale_rate": 310.0,
+    "purchase_rate": 225.3800048828125,
+    "sale_rate": 330.0,
     "hsn_code": "73079190",
     "unit": "Nos"
   },
@@ -101626,7 +101634,7 @@
   {
     "item_name": "MS 4\" FLANGE (SINGLE PIECE)",
     "group_name": "PLUMBING",
-    "purchase_rate": 264.8999938964844,
+    "purchase_rate": 245.44000244140625,
     "sale_rate": 500.0,
     "hsn_code": "73079190",
     "unit": "Nos"
@@ -128202,8 +128210,8 @@
   {
     "item_name": "RR 0.75SQ WIRE (100MTR)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 1629.9599609375,
-    "sale_rate": 1790.0,
+    "purchase_rate": 1720.9200439453125,
+    "sale_rate": 1900.0,
     "hsn_code": "85446020",
     "unit": "COIL"
   },
@@ -134810,7 +134818,7 @@
   {
     "item_name": "SC BOX 60X8 STAR SCREW (200PS)WHITE",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 190.0,
+    "purchase_rate": 170.25,
     "sale_rate": 320.0,
     "hsn_code": "73181500",
     "unit": "Box"
@@ -150292,7 +150300,7 @@
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 73.16000366210938,
     "sale_rate": 120.0,
-    "hsn_code": "3923",
+    "hsn_code": "39174000",
     "unit": "Nos"
   },
   {
@@ -170682,7 +170690,7 @@
   {
     "item_name": "VI 1\" 10KG PVC PIPE (VIJAY)",
     "group_name": "PLUMBING",
-    "purchase_rate": 152.0399932861328,
+    "purchase_rate": 153.83999633789062,
     "sale_rate": 170.0,
     "hsn_code": "39172390",
     "unit": "LENGTH"
@@ -170738,8 +170746,8 @@
   {
     "item_name": "VI 2\" 4KG PVC PIPE (VIJAY)",
     "group_name": "PLUMBING",
-    "purchase_rate": 327.0,
-    "sale_rate": 360.0,
+    "purchase_rate": 318.75,
+    "sale_rate": 350.0,
     "hsn_code": "39172390",
     "unit": "LENGTH"
   },
@@ -173269,6 +173277,14 @@
     "purchase_rate": 38.0,
     "sale_rate": 80.0,
     "hsn_code": "39172390",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "WASHING MACHINE FILTER ADAPTOR",
+    "group_name": "PLUMBING",
+    "purchase_rate": 145.0,
+    "sale_rate": 200.0,
+    "hsn_code": "39174000",
     "unit": "Nos"
   },
   {
@@ -176834,8 +176850,8 @@
   {
     "item_name": "WELDING MACHINE TIG AND ARC 200A SINGLE PHASE",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 11585.240234375,
-    "sale_rate": 13450.0,
+    "purchase_rate": 13900.400390625,
+    "sale_rate": 15300.0,
     "hsn_code": "85152190",
     "unit": "Nos"
   },
