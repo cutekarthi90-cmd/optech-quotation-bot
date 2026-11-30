@@ -6106,8 +6106,8 @@
   {
     "item_name": "AS 4LT ALUMI PAINT (HIGH HEAT 250 C) 0300+HARDNER",
     "group_name": "PAINTS",
-    "purchase_rate": 1858.5469970703125,
-    "sale_rate": 2020.0,
+    "purchase_rate": 1871.573974609375,
+    "sale_rate": 2035.0,
     "hsn_code": "32089090",
     "unit": "Nos"
   },
@@ -6466,8 +6466,8 @@
   {
     "item_name": "AS AB18C-1LT APEX (ASIAN)+",
     "group_name": "PAINTS",
-    "purchase_rate": 396.8299865722656,
-    "sale_rate": 420.0,
+    "purchase_rate": 405.802001953125,
+    "sale_rate": 425.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -7906,8 +7906,8 @@
   {
     "item_name": "AS BW1A-20LT PRE EML (ASIAN)",
     "group_name": "PAINTS",
-    "purchase_rate": 6630.71484375,
-    "sale_rate": 6980.0,
+    "purchase_rate": 6720.39501953125,
+    "sale_rate": 7075.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -13426,8 +13426,8 @@
   {
     "item_name": "AS ROAD MARKING 20LT WHITE (ASIAN)",
     "group_name": "PAINTS",
-    "purchase_rate": 4019.780029296875,
-    "sale_rate": 4400.0,
+    "purchase_rate": 4136.13623046875,
+    "sale_rate": 4500.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -14090,8 +14090,8 @@
   {
     "item_name": "AS SANDING SEALER 1LT(ASIAN)",
     "group_name": "PAINTS",
-    "purchase_rate": 272.40301513671875,
-    "sale_rate": 285.0,
+    "purchase_rate": 289.2179870605469,
+    "sale_rate": 305.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -98874,8 +98874,8 @@
   {
     "item_name": "MRF MTL CT CHARCOAL (1LTR)",
     "group_name": "PAINTS",
-    "purchase_rate": 993.5130004882812,
-    "sale_rate": 1100.0,
+    "purchase_rate": 1016.405029296875,
+    "sale_rate": 1120.0,
     "hsn_code": "32082090",
     "unit": "Nos"
   },
@@ -104602,7 +104602,7 @@
   {
     "item_name": "NI 1KG PASTE PUTTY (NIPPON)",
     "group_name": "PAINTS",
-    "purchase_rate": 77.3489990234375,
+    "purchase_rate": 78.5,
     "sale_rate": 85.0,
     "hsn_code": "32141000",
     "unit": "Nos"
