@@ -8272,14 +8272,6 @@
     "unit": "Nos"
   },
   {
-    "item_name": "AS DAMP PROOF 20LT (ASIAN) SALTSHIELD",
-    "group_name": "PAINTS",
-    "purchase_rate": 5977.171875,
-    "sale_rate": 6290.0,
-    "hsn_code": "32091010",
-    "unit": "Nos"
-  },
-  {
     "item_name": "AS DAMP PROOF 20LT (ASIAN) SUP FLEX-ADV",
     "group_name": "PAINTS",
     "purchase_rate": 5909.91015625,
@@ -8300,6 +8292,14 @@
     "group_name": "PAINTS",
     "purchase_rate": 6524.22021484375,
     "sale_rate": 6850.0,
+    "hsn_code": "32091010",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "AS DAMP PROOF 20LT (ASIAN) XTREME SALTSHIELD",
+    "group_name": "PAINTS",
+    "purchase_rate": 6089.27197265625,
+    "sale_rate": 6400.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
