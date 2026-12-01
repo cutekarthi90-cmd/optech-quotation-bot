@@ -13490,8 +13490,8 @@
   {
     "item_name": "AS ROYAL 10LT WHITE (ASIAN) RADIENT",
     "group_name": "PAINTS",
-    "purchase_rate": 5955.873046875,
-    "sale_rate": 6270.0,
+    "purchase_rate": 0.0,
+    "sale_rate": 6440.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -56330,8 +56330,8 @@
   {
     "item_name": "EPOXY RAL7022(ASIAN) 5LT+HARDNER",
     "group_name": "PAINTS",
-    "purchase_rate": 2383.97998046875,
-    "sale_rate": 2590.0,
+    "purchase_rate": 2249.363037109375,
+    "sale_rate": 2500.0,
     "hsn_code": "32089090",
     "unit": "Nos"
   },
