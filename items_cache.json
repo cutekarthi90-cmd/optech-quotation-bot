@@ -5922,8 +5922,8 @@
   {
     "item_name": "AS 20LT ALUMINIUM PAINT (ASIAN)  3MANGOS+HARDNER",
     "group_name": "PAINTS",
-    "purchase_rate": 7477.06982421875,
-    "sale_rate": 7870.0,
+    "purchase_rate": 7589.169921875,
+    "sale_rate": 7990.0,
     "hsn_code": "32089090",
     "unit": "Nos"
   },
@@ -15866,8 +15866,8 @@
   {
     "item_name": "AS VARNISH 1LT (ASIAN)",
     "group_name": "PAINTS",
-    "purchase_rate": 332.93701171875,
-    "sale_rate": 350.0,
+    "purchase_rate": 337.4209899902344,
+    "sale_rate": 355.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -54515,7 +54515,7 @@
     "item_name": "EMW 180NO EMERY PAPER (WTR) AJAX",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 14.729999542236328,
-    "sale_rate": 20.0,
+    "sale_rate": 18.0,
     "hsn_code": "68052010",
     "unit": "Nos"
   },
@@ -178323,7 +178323,7 @@
     "item_name": "WP BITU COVER - 20LT (WALL PACE)",
     "group_name": "PAINTS",
     "purchase_rate": 2537.0,
-    "sale_rate": 2800.0,
+    "sale_rate": 2900.0,
     "hsn_code": "32100090",
     "unit": "Nos"
   },
