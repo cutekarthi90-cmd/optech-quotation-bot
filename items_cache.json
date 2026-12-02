@@ -12066,8 +12066,8 @@
   {
     "item_name": "AS PR 20LT YELL METAL PRIMER (ASIAN)+",
     "group_name": "PAINTS",
-    "purchase_rate": 4745.18994140625,
-    "sale_rate": 4990.0,
+    "purchase_rate": 5014.23291015625,
+    "sale_rate": 5280.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -66858,7 +66858,7 @@
   {
     "item_name": "GEM 20A 2POLE METAL PLUG",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 136.8800048828125,
+    "purchase_rate": 139.0,
     "sale_rate": 170.0,
     "hsn_code": "85366190",
     "unit": "Nos"
@@ -172325,6 +172325,14 @@
     "purchase_rate": 5900.0,
     "sale_rate": 6200.0,
     "hsn_code": "8504",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "VT 620 SW PU SEALANT-600ML-WHITE",
+    "group_name": "PAINT ACCESORIES",
+    "purchase_rate": 390.0,
+    "sale_rate": 500.0,
+    "hsn_code": "32141000",
     "unit": "Nos"
   },
   {
