@@ -962,7 +962,7 @@
   {
     "item_name": "3TON X 2 METRE LIFTING BELT KANVE",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 425.2799987792969,
+    "purchase_rate": 436.19000244140625,
     "sale_rate": 650.0,
     "hsn_code": "59113190",
     "unit": "Nos"
@@ -17218,8 +17218,8 @@
   {
     "item_name": "AST 2\" ELBOW  LW (ASTRAL)",
     "group_name": "PLUMBING",
-    "purchase_rate": 23.6200008392334,
-    "sale_rate": 35.0,
+    "purchase_rate": 36.099998474121094,
+    "sale_rate": 43.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
@@ -17482,8 +17482,8 @@
   {
     "item_name": "AST 3\" MTA (ASTRAL)",
     "group_name": "PLUMBING",
-    "purchase_rate": 43.72999954223633,
-    "sale_rate": 70.0,
+    "purchase_rate": 67.22000122070312,
+    "sale_rate": 85.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
@@ -20930,7 +20930,7 @@
   {
     "item_name": "BE 1\" PVC BEND (FINOLEX) HVY",
     "group_name": "PLUMBING",
-    "purchase_rate": 20.649999618530273,
+    "purchase_rate": 21.8799991607666,
     "sale_rate": 30.0,
     "hsn_code": "39172390",
     "unit": "Nos"
@@ -21202,7 +21202,7 @@
   {
     "item_name": "BE 6\" PVC BEND (FINOLEX)6KG",
     "group_name": "PLUMBING",
-    "purchase_rate": 791.780029296875,
+    "purchase_rate": 839.2899780273438,
     "sale_rate": 1200.0,
     "hsn_code": "39172390",
     "unit": "Nos"
@@ -24986,8 +24986,8 @@
   {
     "item_name": "BO 100MM X 20MM BOLT (GI)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 123.9000015258789,
-    "sale_rate": 145.0,
+    "purchase_rate": 130.0,
+    "sale_rate": 150.0,
     "hsn_code": "73181500",
     "unit": "Kg"
   },
@@ -25010,8 +25010,8 @@
   {
     "item_name": "BO 100MMX 24MM (GI)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 126.26000213623047,
-    "sale_rate": 140.0,
+    "purchase_rate": 131.0,
+    "sale_rate": 146.0,
     "hsn_code": "73181500",
     "unit": "Kg"
   },
@@ -25898,7 +25898,7 @@
   {
     "item_name": "BO 50MM X 10MM (GI)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 128.6199951171875,
+    "purchase_rate": 130.0,
     "sale_rate": 145.0,
     "hsn_code": "73181500",
     "unit": "Kg"
@@ -25938,7 +25938,7 @@
   {
     "item_name": "BO 50MM X 16MM BOLT (GI)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 127.44000244140625,
+    "purchase_rate": 129.0,
     "sale_rate": 145.0,
     "hsn_code": "73181500",
     "unit": "Kg"
@@ -25962,7 +25962,7 @@
   {
     "item_name": "BO 50MM X 8MM BOLT (GI)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 129.8000030517578,
+    "purchase_rate": 131.0,
     "sale_rate": 145.0,
     "hsn_code": "73181500",
     "unit": "Kg"
@@ -26106,7 +26106,7 @@
   {
     "item_name": "BO 75MM X 10MM BOLT (GI)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 126.26000213623047,
+    "purchase_rate": 130.0,
     "sale_rate": 145.0,
     "hsn_code": "73181500",
     "unit": "Kg"
@@ -30770,9 +30770,9 @@
   {
     "item_name": "BRASS FOOT VALVE 3\"",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 5823.0,
-    "sale_rate": 6700.0,
-    "hsn_code": "",
+    "purchase_rate": 5407.0,
+    "sale_rate": 6300.0,
+    "hsn_code": "84818020",
     "unit": "Nos"
   },
   {
@@ -35050,7 +35050,7 @@
   {
     "item_name": "CHAIN BLOCK 3 TON",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 5758.39990234375,
+    "purchase_rate": 5620.64013671875,
     "sale_rate": 6700.0,
     "hsn_code": "73151100",
     "unit": "Nos"
@@ -35242,7 +35242,7 @@
   {
     "item_name": "CHAIN LOCK 5/8\" (SINGLE)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 26.690000534057617,
+    "purchase_rate": 20.0,
     "sale_rate": 50.0,
     "hsn_code": "73151100",
     "unit": "Nos"
@@ -37082,7 +37082,7 @@
   {
     "item_name": "CO 2 1/2\" PVC COUPLER LW (FINOLEX)",
     "group_name": "PLUMBING",
-    "purchase_rate": 19.469999313354492,
+    "purchase_rate": 20.6299991607666,
     "sale_rate": 40.0,
     "hsn_code": "39172390",
     "unit": "Nos"
@@ -37226,7 +37226,7 @@
   {
     "item_name": "CO 3\" PVC COUPLER (FINOLEX-LW)",
     "group_name": "PLUMBING",
-    "purchase_rate": 27.139999389648438,
+    "purchase_rate": 28.760000228881836,
     "sale_rate": 45.0,
     "hsn_code": "39172390",
     "unit": "Nos"
@@ -37354,7 +37354,7 @@
   {
     "item_name": "CO 4\" PVC COUPLER (LW-FINOLEX)",
     "group_name": "PLUMBING",
-    "purchase_rate": 43.06999969482422,
+    "purchase_rate": 45.650001525878906,
     "sale_rate": 60.0,
     "hsn_code": "39172390",
     "unit": "Nos"
@@ -39362,8 +39362,8 @@
   {
     "item_name": "CPVC 1 1/2\" BALLVALVE",
     "group_name": "PLUMBING",
-    "purchase_rate": 928.0900268554688,
-    "sale_rate": 1030.0,
+    "purchase_rate": 817.1500244140625,
+    "sale_rate": 930.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -43570,7 +43570,7 @@
   {
     "item_name": "DDL 500GM (30NO=1BUCKET)",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 45.0629997253418,
+    "purchase_rate": 47.07699966430664,
     "sale_rate": 55.0,
     "hsn_code": "35061000",
     "unit": "Pocket"
@@ -44466,7 +44466,7 @@
   {
     "item_name": "DIGITAL CLAMP METER (WORK ZONE)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 899.0,
+    "purchase_rate": 899.4400024414062,
     "sale_rate": 1100.0,
     "hsn_code": "90269000",
     "unit": "Nos"
@@ -49490,8 +49490,8 @@
   {
     "item_name": "DR M 35 3.8MM TOTEM  DRILL BIT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 66.47000122070312,
-    "sale_rate": 90.0,
+    "purchase_rate": 86.87000274658203,
+    "sale_rate": 105.0,
     "hsn_code": "82075000",
     "unit": "Nos"
   },
@@ -66842,8 +66842,8 @@
   {
     "item_name": "GEM 1HP STARTER (OPENWELL)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 601.7999877929688,
-    "sale_rate": 665.0,
+    "purchase_rate": 611.239990234375,
+    "sale_rate": 700.0,
     "hsn_code": "85371000",
     "unit": "Nos"
   },
@@ -81114,8 +81114,8 @@
   {
     "item_name": "JB WOOD HOLE SAW 25MM (1\")",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 115.0,
-    "sale_rate": 170.0,
+    "purchase_rate": 156.0,
+    "sale_rate": 190.0,
     "hsn_code": "82075000",
     "unit": "Nos"
   },
@@ -83426,7 +83426,7 @@
   {
     "item_name": "KU 1.5 SQ X 2 CORE (KUNDAN) ROLL-100MTR",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 6348.10009765625,
+    "purchase_rate": 6188.27001953125,
     "sale_rate": 6670.0,
     "hsn_code": "85446020",
     "unit": "Roll"
@@ -83610,8 +83610,8 @@
   {
     "item_name": "KU 1SQ X 4C (KUNDAN) 100MTR",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 8407.3203125,
-    "sale_rate": 8830.0,
+    "purchase_rate": 8195.990234375,
+    "sale_rate": 8650.0,
     "hsn_code": "85446020",
     "unit": "COIL"
   },
@@ -111402,7 +111402,7 @@
   {
     "item_name": "PIN BOLT 16 X150 (6\") AF",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 46.61000061035156,
+    "purchase_rate": 52.0,
     "sale_rate": 65.0,
     "hsn_code": "73181500",
     "unit": "Nos"
@@ -111466,7 +111466,7 @@
   {
     "item_name": "PIN BOLT 20 X150 (6\") AF",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 68.44000244140625,
+    "purchase_rate": 97.0,
     "sale_rate": 140.0,
     "hsn_code": "73181500",
     "unit": "Nos"
@@ -111482,8 +111482,8 @@
   {
     "item_name": "PIN BOLT 24 X200 AF",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 237.7100067138672,
-    "sale_rate": 280.0,
+    "purchase_rate": 254.0,
+    "sale_rate": 320.0,
     "hsn_code": "73181500",
     "unit": "Nos"
   },
@@ -124690,7 +124690,7 @@
   {
     "item_name": "RAWAL PULLY 300KG",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 87.02999877929688,
+    "purchase_rate": 88.23999786376953,
     "sale_rate": 200.0,
     "hsn_code": "84252000",
     "unit": "Nos"
@@ -126010,8 +126010,8 @@
   {
     "item_name": "RIVIT GUN BULLET",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 392.0899963378906,
-    "sale_rate": 480.0,
+    "purchase_rate": 441.6700134277344,
+    "sale_rate": 520.0,
     "hsn_code": "82055990",
     "unit": "Nos"
   },
@@ -130922,9 +130922,9 @@
   {
     "item_name": "SC 12 X 110 CORO SHEILD",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 17.299999237060547,
-    "sale_rate": 22.0,
-    "hsn_code": "7318",
+    "purchase_rate": 21.239999771118164,
+    "sale_rate": 26.0,
+    "hsn_code": "73181400",
     "unit": "Nos"
   },
   {
@@ -131245,6 +131245,14 @@
     "purchase_rate": 84.95999908447266,
     "sale_rate": 130.0,
     "hsn_code": "82089090",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "SC 12X25 HT COROSHEID SCREW",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 8.260000228881836,
+    "sale_rate": 12.0,
+    "hsn_code": "73181400",
     "unit": "Nos"
   },
   {
@@ -153680,6 +153688,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "TIGER 11NO LEOPARD",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 903.0,
+    "sale_rate": 1200.0,
+    "hsn_code": "64034000",
+    "unit": "Nos"
+  },
+  {
     "item_name": "TIGER 12 NO LOREX",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 887.25,
@@ -155426,7 +155442,7 @@
   {
     "item_name": "TVS 10MM X 50MM BOLT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 7.820000171661377,
+    "purchase_rate": 8.0,
     "sale_rate": 14.0,
     "hsn_code": "73181500",
     "unit": "Nos"
@@ -156338,8 +156354,8 @@
   {
     "item_name": "TVS 2\" X 3/8\" BOLT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 6.21999979019165,
-    "sale_rate": 10.0,
+    "purchase_rate": 8.130000114440918,
+    "sale_rate": 12.0,
     "hsn_code": "73181500",
     "unit": "Nos"
   },
@@ -157010,7 +157026,7 @@
   {
     "item_name": "TVS 5MM X 12MM BOLT-GRUB",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 1.5299999713897705,
+    "purchase_rate": 1.6299999952316284,
     "sale_rate": 2.5,
     "hsn_code": "73181500",
     "unit": "Nos"
@@ -163098,8 +163114,8 @@
   {
     "item_name": "UL TABLE FAN (ULTRON) FIVESTA",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 1934.989990234375,
-    "sale_rate": 2150.0,
+    "purchase_rate": 1965.0,
+    "sale_rate": 2200.0,
     "hsn_code": "84145110",
     "unit": "Nos"
   },
