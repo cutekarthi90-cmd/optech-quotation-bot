@@ -2218,9 +2218,9 @@
   {
     "item_name": "ADAPTOR 1 1/4\" (SS - ASHIRVAD)",
     "group_name": "PLUMBING",
-    "purchase_rate": 1900.0,
-    "sale_rate": 2300.0,
-    "hsn_code": "7307",
+    "purchase_rate": 2550.0,
+    "sale_rate": 3000.0,
+    "hsn_code": "73072200",
     "unit": "Nos"
   },
   {
@@ -5274,8 +5274,8 @@
   {
     "item_name": "AS 1 1/4\" HEAVY COUPLER (ASHIRVAD)",
     "group_name": "PLUMBING",
-    "purchase_rate": 743.0,
-    "sale_rate": 765.0,
+    "purchase_rate": 765.0,
+    "sale_rate": 790.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -26490,9 +26490,9 @@
   {
     "item_name": "BORE CLAMP & BORE PLATE 11/2\"",
     "group_name": "PLUMBING",
-    "purchase_rate": 0.0,
-    "sale_rate": 0.0,
-    "hsn_code": "",
+    "purchase_rate": 1285.010009765625,
+    "sale_rate": 1550.0,
+    "hsn_code": "83089099",
     "unit": "Nos"
   },
   {
