@@ -9250,8 +9250,8 @@
   {
     "item_name": "AS EN 1LT MERS RED (GLSY-ENAMEL)-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 284.7340087890625,
-    "sale_rate": 300.0,
+    "purchase_rate": 289.2179870605469,
+    "sale_rate": 305.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -54376,6 +54376,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "EMW 1200NO EMERY PAPER (WTR-PPG)",
+    "group_name": "PAINT ACCESORIES",
+    "purchase_rate": 32.0,
+    "sale_rate": 40.0,
+    "hsn_code": "680520",
+    "unit": "Nos"
+  },
+  {
     "item_name": "EMW 120NO EMERY PAPER (RED-AJAX)",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 10.0,
@@ -54538,7 +54546,7 @@
   {
     "item_name": "EMW 2000NO EMERY PAPER (WTR-PPG)",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 29.0,
+    "purchase_rate": 32.0,
     "sale_rate": 40.0,
     "hsn_code": "68052010",
     "unit": "Nos"
@@ -54658,7 +54666,7 @@
   {
     "item_name": "EMW 800NO EMERY PAPER (PPG)",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 17.25,
+    "purchase_rate": 19.0,
     "sale_rate": 30.0,
     "hsn_code": "68052010",
     "unit": "Nos"
@@ -79970,8 +79978,8 @@
   {
     "item_name": "JA 6MM X 1/8 MALE CONNECTOR (JANATICS)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 33.97999954223633,
-    "sale_rate": 45.0,
+    "purchase_rate": 35.869998931884766,
+    "sale_rate": 50.0,
     "hsn_code": "84879000",
     "unit": "Nos"
   },
@@ -80218,8 +80226,8 @@
   {
     "item_name": "JA FR 1/4\" JANATICS",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 892.0800170898438,
-    "sale_rate": 1000.0,
+    "purchase_rate": 982.7000122070312,
+    "sale_rate": 1100.0,
     "hsn_code": "84798999",
     "unit": "Nos"
   },
@@ -153885,6 +153893,14 @@
     "purchase_rate": 1.25,
     "sale_rate": 2.1,
     "hsn_code": "",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "TIMER (EAPL) ON DELAY A1D1X",
+    "group_name": "ELECTRICALS",
+    "purchase_rate": 944.0,
+    "sale_rate": 1100.0,
+    "hsn_code": "91070000",
     "unit": "Nos"
   },
   {
