@@ -31498,8 +31498,8 @@
   {
     "item_name": "BUS BAR INSULATOR 40MM",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 29.5,
-    "sale_rate": 42.0,
+    "purchase_rate": 21.239999771118164,
+    "sale_rate": 40.0,
     "hsn_code": "85369010",
     "unit": "Nos"
   },
@@ -36538,8 +36538,8 @@
   {
     "item_name": "CLIP ON  35SQ CONNECTOR",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 81.41999816894531,
-    "sale_rate": 100.0,
+    "purchase_rate": 106.37999725341797,
+    "sale_rate": 120.0,
     "hsn_code": "85381010",
     "unit": "Nos"
   },
@@ -81970,7 +81970,7 @@
   {
     "item_name": "JUNCTION BOX GSJB 2525 SINTEX",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 642.510009765625,
+    "purchase_rate": 684.4000244140625,
     "sale_rate": 950.0,
     "hsn_code": "85381090",
     "unit": "Nos"
@@ -90314,8 +90314,8 @@
   {
     "item_name": "LU 4-6SQ X 6MM LUGS (COPPER-ROUND)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 4.46999979019165,
-    "sale_rate": 7.0,
+    "purchase_rate": 5.139999866485596,
+    "sale_rate": 8.0,
     "hsn_code": "85369090",
     "unit": "Nos"
   },
@@ -177402,7 +177402,7 @@
   {
     "item_name": "WI 16 PG-16 WIRING GLAND PVC",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 5.360000133514404,
+    "purchase_rate": 6.599999904632568,
     "sale_rate": 15.0,
     "hsn_code": "39173100",
     "unit": "Nos"
