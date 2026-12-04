@@ -69624,6 +69624,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "GLASS PUTTY 1KG",
+    "group_name": "PAINT ACCESORIES",
+    "purchase_rate": 0.0,
+    "sale_rate": 70.8,
+    "hsn_code": "32141000",
+    "unit": "Pocket"
+  },
+  {
     "item_name": "GLASS STUD 3/4 X 1",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 24.0,
@@ -179474,8 +179482,8 @@
   {
     "item_name": "YELLOW OXIDE 1KG (HORNBILL=24PKT)",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 148.0,
-    "sale_rate": 190.0,
+    "purchase_rate": 190.0,
+    "sale_rate": 230.0,
     "hsn_code": "28211010",
     "unit": "Nos"
   },
