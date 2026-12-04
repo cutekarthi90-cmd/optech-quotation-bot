@@ -1442,8 +1442,8 @@
   {
     "item_name": "ABRO FLO ORANGE SPRAY PAINT (SP-1006)",
     "group_name": "PAINTS",
-    "purchase_rate": 156.0,
-    "sale_rate": 190.0,
+    "purchase_rate": 175.0,
+    "sale_rate": 250.0,
     "hsn_code": "32082090",
     "unit": "Nos"
   },
@@ -55914,8 +55914,8 @@
   {
     "item_name": "EPOXY PRIMER GREY-20LT (ASIAN) 1713",
     "group_name": "PAINTS",
-    "purchase_rate": 5395.43017578125,
-    "sale_rate": 5865.0,
+    "purchase_rate": 5460.56787109375,
+    "sale_rate": 5935.0,
     "hsn_code": "32089090",
     "unit": "Nos"
   },
@@ -111386,7 +111386,7 @@
   {
     "item_name": "PIN BOLT 12 X 100 (4\") AF",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 13.0,
+    "purchase_rate": 13.119999885559082,
     "sale_rate": 26.0,
     "hsn_code": "73181900",
     "unit": "Nos"
@@ -123914,7 +123914,7 @@
   {
     "item_name": "RA 10MM X 2 1/2\" RAWAL BOLT (SPL)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 14.979999542236328,
+    "purchase_rate": 10.220000267028809,
     "sale_rate": 20.0,
     "hsn_code": "73181500",
     "unit": "Nos"
@@ -153562,7 +153562,7 @@
   {
     "item_name": "THREAD ROD 8MM 1MTR (GI)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 123.9000015258789,
+    "purchase_rate": 84.95999908447266,
     "sale_rate": 140.0,
     "hsn_code": "73181900",
     "unit": "Kg"
