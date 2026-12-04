@@ -4938,7 +4938,7 @@
   {
     "item_name": "ARALDITE 90GM (FAST & CLEAR)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 244.89999389648438,
+    "purchase_rate": 241.42999267578125,
     "sale_rate": 280.0,
     "hsn_code": "35061000",
     "unit": "Nos"
@@ -15538,8 +15538,8 @@
   {
     "item_name": "AS ULTIMA 10LT-WHITE (ASIAN)",
     "group_name": "PAINTS",
-    "purchase_rate": 5100.5498046875,
-    "sale_rate": 5370.0,
+    "purchase_rate": 5257.490234375,
+    "sale_rate": 5535.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -38922,7 +38922,7 @@
   {
     "item_name": "CORE BIT 37MM (GRANITE) 2IN1-(BULLET)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 642.8099975585938,
+    "purchase_rate": 518.260009765625,
     "sale_rate": 780.0,
     "hsn_code": "82079090",
     "unit": "Nos"
@@ -45722,8 +45722,8 @@
   {
     "item_name": "DR (M-35) 5MM TOTEM DRILL BIT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 109.6500015258789,
-    "sale_rate": 140.0,
+    "purchase_rate": 121.55000305175781,
+    "sale_rate": 160.0,
     "hsn_code": "82075000",
     "unit": "Nos"
   },
@@ -46997,6 +46997,14 @@
     "purchase_rate": 715.8900146484375,
     "sale_rate": 860.0,
     "hsn_code": "82075000",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "DR 16MM X 1.5 TAP SET HVY HSS (TOTEM)",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 2053.27001953125,
+    "sale_rate": 2300.0,
+    "hsn_code": "82074090",
     "unit": "Nos"
   },
   {
@@ -50034,7 +50042,7 @@
   {
     "item_name": "DRILL KEY 13MM (JB)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 30.200000762939453,
+    "purchase_rate": 25.0,
     "sale_rate": 50.0,
     "hsn_code": "82078000",
     "unit": "Nos"
@@ -54659,7 +54667,7 @@
     "item_name": "EMW 600NO EMERY PAPER (AJAX)",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 16.75,
-    "sale_rate": 25.0,
+    "sale_rate": 30.0,
     "hsn_code": "68052010",
     "unit": "Nos"
   },
@@ -59010,7 +59018,7 @@
   {
     "item_name": "FE 125GM FEVICOL SH",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 44.31999969482422,
+    "purchase_rate": 46.150001525878906,
     "sale_rate": 60.0,
     "hsn_code": "35061000",
     "unit": "Nos"
@@ -59136,10 +59144,10 @@
     "unit": "Nos"
   },
   {
-    "item_name": "FE 1LT FEVICOL SR-998 (RS.520)",
+    "item_name": "FE 1LT FEVICOL SR-998",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 455.7300109863281,
-    "sale_rate": 490.0,
+    "purchase_rate": 469.6099853515625,
+    "sale_rate": 520.0,
     "hsn_code": "35061000",
     "unit": "Nos"
   },
@@ -59202,7 +59210,7 @@
   {
     "item_name": "FE 250GM FEVICOL SH",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 85.66999816894531,
+    "purchase_rate": 86.54000091552734,
     "sale_rate": 100.0,
     "hsn_code": "35061000",
     "unit": "Nos"
@@ -80682,7 +80690,7 @@
   {
     "item_name": "JB HOLE SAW 19MM (METAL)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 199.91000366210938,
+    "purchase_rate": 186.99000549316406,
     "sale_rate": 250.0,
     "hsn_code": "82075000",
     "unit": "Nos"
@@ -80994,7 +81002,7 @@
   {
     "item_name": "JB PIPE CUTTER EXCEL",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 203.99000549316406,
+    "purchase_rate": 210.99000549316406,
     "sale_rate": 320.0,
     "hsn_code": "82033000",
     "unit": "Nos"
@@ -89018,7 +89026,7 @@
   {
     "item_name": "LO 65MM HITCO LOCK (3KEY)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 114.0,
+    "purchase_rate": 124.0,
     "sale_rate": 140.0,
     "hsn_code": "83011000",
     "unit": "Nos"
@@ -111538,7 +111546,7 @@
   {
     "item_name": "PIN BOLT 24 X200 AF",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 254.0,
+    "purchase_rate": 253.6999969482422,
     "sale_rate": 320.0,
     "hsn_code": "73181500",
     "unit": "Nos"
@@ -134058,8 +134066,8 @@
   {
     "item_name": "SC BOX 25 X 6 STAR SCREW WHITE (WELLGRIP -1000PS)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 415.0,
-    "sale_rate": 500.0,
+    "purchase_rate": 290.0,
+    "sale_rate": 400.0,
     "hsn_code": "73181400",
     "unit": "Nos"
   },
@@ -139842,8 +139850,8 @@
   {
     "item_name": "SP 46NO BOX SPANNER (3/4\")",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 576.8699951171875,
-    "sale_rate": 720.0,
+    "purchase_rate": 602.5,
+    "sale_rate": 730.0,
     "hsn_code": "82042000",
     "unit": "Nos"
   },
@@ -147634,7 +147642,7 @@
   {
     "item_name": "SU 12LB SUTHIYAL (HEAD ONLY)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 550.4500122070312,
+    "purchase_rate": 660.7999877929688,
     "sale_rate": 950.0,
     "hsn_code": "82052000",
     "unit": "Nos"
@@ -147658,15 +147666,15 @@
   {
     "item_name": "SU 18LB SUTHIYAL",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 1177.25,
+    "purchase_rate": 1014.7999877929688,
     "sale_rate": 1400.0,
-    "hsn_code": "8462",
+    "hsn_code": "82052000",
     "unit": "Nos"
   },
   {
     "item_name": "SU 1LB (FLAT & NAIL) HEAD ONLY",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 94.4000015258789,
+    "purchase_rate": 95.27999877929688,
     "sale_rate": 130.0,
     "hsn_code": "82052000",
     "unit": "Nos"
@@ -147866,9 +147874,9 @@
   {
     "item_name": "SU 20LB SUTHIYAL",
     "group_name": "GENERAL NON TAX",
-    "purchase_rate": 760.9000244140625,
-    "sale_rate": 900.0,
-    "hsn_code": "",
+    "purchase_rate": 1109.199951171875,
+    "sale_rate": 1500.0,
+    "hsn_code": "82052000",
     "unit": "Nos"
   },
   {
@@ -147914,8 +147922,8 @@
   {
     "item_name": "SU 2LB HEAD ONLY",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 98.0999984741211,
-    "sale_rate": 160.0,
+    "purchase_rate": 120.36000061035156,
+    "sale_rate": 170.0,
     "hsn_code": "82052000",
     "unit": "Nos"
   },
@@ -148090,9 +148098,9 @@
   {
     "item_name": "SU 3LB HEAD ONLY",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 167.25,
-    "sale_rate": 230.0,
-    "hsn_code": "8462",
+    "purchase_rate": 177.0,
+    "sale_rate": 240.0,
+    "hsn_code": "82052000",
     "unit": "Nos"
   },
   {
@@ -148274,8 +148282,8 @@
   {
     "item_name": "SU 6LB HEAD ONLY-P",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 288.8500061035156,
-    "sale_rate": 430.0,
+    "purchase_rate": 342.20001220703125,
+    "sale_rate": 440.0,
     "hsn_code": "82052000",
     "unit": "Nos"
   },
@@ -150530,7 +150538,7 @@
   {
     "item_name": "TAP 905 I  2 IN 1 SCREW DRIVER (TAPARIA)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 69.5,
+    "purchase_rate": 71.69000244140625,
     "sale_rate": 90.0,
     "hsn_code": "84242000",
     "unit": "Nos"
@@ -152178,8 +152186,8 @@
   {
     "item_name": "TE 3/4 TEFLON GASKET",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 35.400001525878906,
-    "sale_rate": 50.0,
+    "purchase_rate": 24.290000915527344,
+    "sale_rate": 40.0,
     "hsn_code": "39269099",
     "unit": "Nos"
   },
@@ -152522,8 +152530,8 @@
   {
     "item_name": "TERMINATOR STRUCTURE 5LT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 1773.4000244140625,
-    "sale_rate": 1950.0,
+    "purchase_rate": 1889.030029296875,
+    "sale_rate": 2080.0,
     "hsn_code": "38089990",
     "unit": "Nos"
   },
@@ -152562,8 +152570,8 @@
   {
     "item_name": "TERMINATOR WOOD 5LT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 1569.4000244140625,
-    "sale_rate": 1730.0,
+    "purchase_rate": 1627.22998046875,
+    "sale_rate": 1750.0,
     "hsn_code": "38089990",
     "unit": "Nos"
   },
@@ -155514,7 +155522,7 @@
   {
     "item_name": "TVS 10MM X 50MM BOLT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 8.0,
+    "purchase_rate": 8.0600004196167,
     "sale_rate": 14.0,
     "hsn_code": "73181500",
     "unit": "Nos"
@@ -156930,7 +156938,7 @@
   {
     "item_name": "TVS 4\" X 5/8\"  BOLT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 45.650001525878906,
+    "purchase_rate": 49.90999984741211,
     "sale_rate": 65.0,
     "hsn_code": "73181500",
     "unit": "Nos"
@@ -157410,7 +157418,7 @@
   {
     "item_name": "TVS 8MM NUT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 1.3200000524520874,
+    "purchase_rate": 1.4700000286102295,
     "sale_rate": 3.0,
     "hsn_code": "73181600",
     "unit": "Nos"
@@ -176506,8 +176514,8 @@
   {
     "item_name": "WE SPARE NOZZLE NUT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 36.040000915527344,
-    "sale_rate": 50.0,
+    "purchase_rate": 55.220001220703125,
+    "sale_rate": 70.0,
     "hsn_code": "84689000",
     "unit": "Nos"
   },
