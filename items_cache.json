@@ -10402,8 +10402,8 @@
   {
     "item_name": "AS EN 500ML SMK GREY (GLSY-ENAMEL)-ASIAN+",
     "group_name": "PAINTS",
-    "purchase_rate": 145.72999572753906,
-    "sale_rate": 155.0,
+    "purchase_rate": 179.7030029296875,
+    "sale_rate": 200.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -15308,6 +15308,14 @@
     "group_name": "PAINTS",
     "purchase_rate": 123.30999755859375,
     "sale_rate": 130.0,
+    "hsn_code": "32091010",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "AS TRAC 20LT WHITE  SHYNE-ASIAN",
+    "group_name": "PAINTS",
+    "purchase_rate": 1.0,
+    "sale_rate": 1.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -31506,7 +31514,7 @@
   {
     "item_name": "BUS BAR INSULATOR 50MM",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 35.400001525878906,
+    "purchase_rate": 33.040000915527344,
     "sale_rate": 70.0,
     "hsn_code": "85369010",
     "unit": "Nos"
@@ -36546,7 +36554,7 @@
   {
     "item_name": "CLIP ON  4SQ CONNECTOR",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 12.220000267028809,
+    "purchase_rate": 12.720000267028809,
     "sale_rate": 25.0,
     "hsn_code": "85381090",
     "unit": "Nos"
@@ -55258,8 +55266,8 @@
   {
     "item_name": "EPOXY BLACK 4LTR (MRF)+HARDNER",
     "group_name": "PAINTS",
-    "purchase_rate": 2337.27001953125,
-    "sale_rate": 2570.0,
+    "purchase_rate": 2474.625,
+    "sale_rate": 2725.0,
     "hsn_code": "32089090",
     "unit": "Nos"
   },
@@ -55746,8 +55754,8 @@
   {
     "item_name": "EPOXY PO RED 1LTR (MRF)*",
     "group_name": "PAINTS",
-    "purchase_rate": 630.489990234375,
-    "sale_rate": 695.0,
+    "purchase_rate": 705.0750122070312,
+    "sale_rate": 775.0,
     "hsn_code": "32089090",
     "unit": "Nos"
   },
@@ -56666,8 +56674,8 @@
   {
     "item_name": "EPOXY THINNER 1LTR (ASIAN-141)",
     "group_name": "PAINTS",
-    "purchase_rate": 295.2799987792969,
-    "sale_rate": 320.0,
+    "purchase_rate": 298.5400085449219,
+    "sale_rate": 325.0,
     "hsn_code": "38140010",
     "unit": "Nos"
   },
@@ -69114,8 +69122,8 @@
   {
     "item_name": "GL 1\" GLAND  DOUBLE COMP (10X4C)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 178.0,
-    "sale_rate": 220.0,
+    "purchase_rate": 206.91000366210938,
+    "sale_rate": 230.0,
     "hsn_code": "85389000",
     "unit": "Nos"
   },
@@ -69178,7 +69186,7 @@
   {
     "item_name": "GL 11/4\" GLAND DOUBLE COM (35 X 4C)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 331.82000732421875,
+    "purchase_rate": 408.8699951171875,
     "sale_rate": 550.0,
     "hsn_code": "85389000",
     "unit": "Nos"
@@ -70044,7 +70052,7 @@
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 107.37999725341797,
     "sale_rate": 150.0,
-    "hsn_code": "40154900",
+    "hsn_code": "40151900",
     "unit": "Nos"
   },
   {
@@ -90402,8 +90410,8 @@
   {
     "item_name": "LU 50SQ MM LUGS (ALU-ROUND)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 6.800000190734863,
-    "sale_rate": 17.0,
+    "purchase_rate": 8.5600004196167,
+    "sale_rate": 20.0,
     "hsn_code": "85369090",
     "unit": "Nos"
   },
@@ -90426,8 +90434,8 @@
   {
     "item_name": "LU 50SQ X 8MM LUGS (COPPER-ROUND)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 41.11000061035156,
-    "sale_rate": 55.0,
+    "purchase_rate": 47.27000045776367,
+    "sale_rate": 60.0,
     "hsn_code": "85369090",
     "unit": "Nos"
   },
@@ -90482,7 +90490,7 @@
   {
     "item_name": "LU 70SQ MM LUGS (ALU-ROUND)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 10.710000038146973,
+    "purchase_rate": 13.229999542236328,
     "sale_rate": 35.0,
     "hsn_code": "85369090",
     "unit": "Nos"
@@ -93498,8 +93506,8 @@
   {
     "item_name": "MA SK 20LTR SKPS GREY (MAXBEN)",
     "group_name": "PAINTS",
-    "purchase_rate": 3348.800048828125,
-    "sale_rate": 3680.0,
+    "purchase_rate": 3510.60693359375,
+    "sale_rate": 3860.0,
     "hsn_code": "32081010",
     "unit": "Nos"
   },
@@ -93602,8 +93610,8 @@
   {
     "item_name": "MA YELLOW PRIMER-1LT (MAXBEN )",
     "group_name": "PAINTS",
-    "purchase_rate": 191.21099853515625,
-    "sale_rate": 210.0,
+    "purchase_rate": 199.30499267578125,
+    "sale_rate": 220.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -96978,8 +96986,8 @@
   {
     "item_name": "MRF 2-BASE-MTL CT-1LT (GLSY)",
     "group_name": "PAINTS",
-    "purchase_rate": 856.1599731445312,
-    "sale_rate": 940.0,
+    "purchase_rate": 867.60498046875,
+    "sale_rate": 955.0,
     "hsn_code": "32082090",
     "unit": "Nos"
   },
@@ -98938,8 +98946,8 @@
   {
     "item_name": "MRF MTL CT CLEAR (1LTR) GLSY",
     "group_name": "PAINTS",
-    "purchase_rate": 907.6699829101562,
-    "sale_rate": 1000.0,
+    "purchase_rate": 930.5599975585938,
+    "sale_rate": 1025.0,
     "hsn_code": "32082090",
     "unit": "Nos"
   },
@@ -104026,8 +104034,8 @@
   {
     "item_name": "NC PUTTY 1KG (ESDEE)",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 169.6999969482422,
-    "sale_rate": 240.0,
+    "purchase_rate": 210.37899780273438,
+    "sale_rate": 280.0,
     "hsn_code": "32141000",
     "unit": "Nos"
   },
@@ -104082,8 +104090,8 @@
   {
     "item_name": "NC PUTTY 500GM (ESDEE)",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 89.02999877929688,
-    "sale_rate": 125.0,
+    "purchase_rate": 109.15799713134766,
+    "sale_rate": 145.0,
     "hsn_code": "32141000",
     "unit": "Nos"
   },
@@ -116130,7 +116138,7 @@
   {
     "item_name": "POP 50KG (AGARAM)",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 653.3499755859375,
+    "purchase_rate": 628.3330078125,
     "sale_rate": 750.0,
     "hsn_code": "25202010",
     "unit": "Bags"
