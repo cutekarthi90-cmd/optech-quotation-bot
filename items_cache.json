@@ -8258,8 +8258,8 @@
   {
     "item_name": "AS DAMP PROOF 20LT (ASIAN) GREY",
     "group_name": "PAINTS",
-    "purchase_rate": 6165.5,
-    "sale_rate": 6500.0,
+    "purchase_rate": 6344.85986328125,
+    "sale_rate": 6680.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -38634,7 +38634,7 @@
   {
     "item_name": "CORE BIT 12MM (GRANITE) 2IN1-(BULLET)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 313.8160095214844,
+    "purchase_rate": 318.95001220703125,
     "sale_rate": 430.0,
     "hsn_code": "82079090",
     "unit": "Nos"
@@ -46192,6 +46192,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "DR 1/8\" CS TAPSET HSS (TOTEM)",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 840.780029296875,
+    "sale_rate": 980.0,
+    "hsn_code": "82074090",
+    "unit": "Nos"
+  },
+  {
     "item_name": "DR 1/8\" DRILL BIT TOTEM(HSS)",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 25.190000534057617,
@@ -46914,8 +46922,8 @@
   {
     "item_name": "DR 160 X 8 DRILL BIT (TAPARIA)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 64.66999816894531,
-    "sale_rate": 80.0,
+    "purchase_rate": 82.66999816894531,
+    "sale_rate": 100.0,
     "hsn_code": "82075000",
     "unit": "Nos"
   },
@@ -47842,7 +47850,7 @@
   {
     "item_name": "DR 26MM TAPER SHANK (TOTEM)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 2478.139892578125,
+    "purchase_rate": 2327.949951171875,
     "sale_rate": 3300.0,
     "hsn_code": "82075000",
     "unit": "Nos"
@@ -50026,7 +50034,7 @@
   {
     "item_name": "DRILL KEY 13MM (JB)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 25.0,
+    "purchase_rate": 30.200000762939453,
     "sale_rate": 50.0,
     "hsn_code": "82078000",
     "unit": "Nos"
@@ -62626,7 +62634,7 @@
   {
     "item_name": "FL 60NO FLAP DISC (BULLET)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 29.1200008392334,
+    "purchase_rate": 30.209999084472656,
     "sale_rate": 35.0,
     "hsn_code": "68051010",
     "unit": "Nos"
@@ -71216,7 +71224,7 @@
     "unit": "Nos"
   },
   {
-    "item_name": "GP CLEAR SILICON SEALENT 260ML (ASTRAL)",
+    "item_name": "GP CLEAR SILICONE SEALANT 260ML (ASTRAL)",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 0.0,
     "sale_rate": 150.0,
@@ -71232,7 +71240,7 @@
     "unit": "Kg"
   },
   {
-    "item_name": "GP WHITE SILICON SEALENT 260ML (ASTRAL)",
+    "item_name": "GP WHITE SILICONE SEALANT 260ML (ASTRAL)",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 0.0,
     "sale_rate": 150.0,
@@ -74466,7 +74474,7 @@
   {
     "item_name": "HDPE COLLER 1\"  (SS)",
     "group_name": "PLUMBING",
-    "purchase_rate": 93.0,
+    "purchase_rate": 97.98999786376953,
     "sale_rate": 120.0,
     "hsn_code": "73079910",
     "unit": "Nos"
@@ -74490,7 +74498,7 @@
   {
     "item_name": "HDPE COLLER 11/4\"  (SS)",
     "group_name": "PLUMBING",
-    "purchase_rate": 117.8499984741211,
+    "purchase_rate": 123.9000015258789,
     "sale_rate": 150.0,
     "hsn_code": "73079910",
     "unit": "Nos"
@@ -108210,7 +108218,7 @@
   {
     "item_name": "OIL CAN 500ML (RED)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 78.84700012207031,
+    "purchase_rate": 86.04000091552734,
     "sale_rate": 120.0,
     "hsn_code": "84133020",
     "unit": "Nos"
@@ -111826,7 +111834,7 @@
   {
     "item_name": "PIPE WRENCH 24\" (TAPARIA) 1276",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 1118.800048828125,
+    "purchase_rate": 1101.050048828125,
     "sale_rate": 1350.0,
     "hsn_code": "82041220",
     "unit": "Nos"
@@ -112714,7 +112722,7 @@
   {
     "item_name": "PLATO CP FLANGE",
     "group_name": "PLUMBING",
-    "purchase_rate": 41.0,
+    "purchase_rate": 40.880001068115234,
     "sale_rate": 48.0,
     "hsn_code": "84818090",
     "unit": "Nos"
@@ -142274,7 +142282,7 @@
   {
     "item_name": "SPRAY GUN MACHINE-SET (PAINTER) EGH 10",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 2026.97998046875,
+    "purchase_rate": 2049.830078125,
     "sale_rate": 2380.0,
     "hsn_code": "84242000",
     "unit": "Nos"
@@ -165466,7 +165474,7 @@
   {
     "item_name": "UPVC 3\"X11/2\" R.BUSH (PRINCE)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 89.98999786376953,
+    "purchase_rate": 94.5,
     "sale_rate": 125.0,
     "hsn_code": "39174000",
     "unit": "Nos"
@@ -170514,7 +170522,7 @@
   {
     "item_name": "VERNIER 6\" (NORMAL) AEROSPACE",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 375.0799865722656,
+    "purchase_rate": 395.7300109863281,
     "sale_rate": 600.0,
     "hsn_code": "90173010",
     "unit": "Nos"
@@ -170538,7 +170546,7 @@
   {
     "item_name": "VERNIER 8\" (NORMAL) AEROSPACE",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 639.6500244140625,
+    "purchase_rate": 649.8489990234375,
     "sale_rate": 1150.0,
     "hsn_code": "90173010",
     "unit": "Nos"
@@ -178770,8 +178778,8 @@
   {
     "item_name": "WT LONG BODY 1/2\" (WATER TEC)",
     "group_name": "PLUMBING",
-    "purchase_rate": 285.0,
-    "sale_rate": 320.0,
+    "purchase_rate": 299.239990234375,
+    "sale_rate": 360.0,
     "hsn_code": "39172190",
     "unit": "Nos"
   },
