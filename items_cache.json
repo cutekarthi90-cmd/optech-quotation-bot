@@ -11594,8 +11594,8 @@
   {
     "item_name": "AS MEL MAT 20LT (ASIAN) K",
     "group_name": "PAINTS",
-    "purchase_rate": 6249.580078125,
-    "sale_rate": 6580.0,
+    "purchase_rate": 6944.59521484375,
+    "sale_rate": 7310.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -11626,8 +11626,8 @@
   {
     "item_name": "AS MEL SEALER 20LT (ASIAN)) - K",
     "group_name": "PAINTS",
-    "purchase_rate": 6249.580078125,
-    "sale_rate": 6580.0,
+    "purchase_rate": 6944.59521484375,
+    "sale_rate": 7310.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -139900,7 +139900,7 @@
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 24.530000686645508,
     "sale_rate": 31.5,
-    "hsn_code": "8204",
+    "hsn_code": "82042000",
     "unit": "Nos"
   },
   {
@@ -140020,7 +140020,7 @@
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 26.0,
     "sale_rate": 36.75,
-    "hsn_code": "8204",
+    "hsn_code": "82042000",
     "unit": "Nos"
   },
   {
