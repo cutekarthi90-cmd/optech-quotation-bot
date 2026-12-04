@@ -7804,7 +7804,7 @@
     "group_name": "PAINTS",
     "purchase_rate": 2237.52001953125,
     "sale_rate": 2355.0,
-    "hsn_code": "3209",
+    "hsn_code": "32091010",
     "unit": "Nos"
   },
   {
@@ -22394,8 +22394,8 @@
   {
     "item_name": "BI 3/20 BIMETALIC CLAMP",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 37.0,
-    "sale_rate": 50.0,
+    "purchase_rate": 48.0,
+    "sale_rate": 65.0,
     "hsn_code": "",
     "unit": "Nos"
   },
@@ -23075,7 +23075,7 @@
     "item_name": "BL 4\" GLASS CUTTING DISC-FLAT TYPE (JB)",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 173.5800018310547,
-    "sale_rate": 210.0,
+    "sale_rate": 220.0,
     "hsn_code": "82055990",
     "unit": "Nos"
   },
@@ -58794,7 +58794,7 @@
   {
     "item_name": "FAN PIPE 21/2 FEET BROWN",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 87.48999786376953,
+    "purchase_rate": 90.0,
     "sale_rate": 150.0,
     "hsn_code": "73061011",
     "unit": "Nos"
@@ -71216,12 +71216,28 @@
     "unit": "Nos"
   },
   {
+    "item_name": "GP CLEAR SILICON SEALENT 260ML (ASTRAL)",
+    "group_name": "PAINT ACCESORIES",
+    "purchase_rate": 0.0,
+    "sale_rate": 150.0,
+    "hsn_code": "32149090",
+    "unit": "Nos"
+  },
+  {
     "item_name": "GP RESIN FOR FIBER GLASS",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 255.0,
     "sale_rate": 0.0,
     "hsn_code": "39079120",
     "unit": "Kg"
+  },
+  {
+    "item_name": "GP WHITE SILICON SEALENT 260ML (ASTRAL)",
+    "group_name": "PAINT ACCESORIES",
+    "purchase_rate": 0.0,
+    "sale_rate": 150.0,
+    "hsn_code": "32149090",
+    "unit": "Nos"
   },
   {
     "item_name": "GR 1 1/2\" SONA FLEX (FEET)",
@@ -86522,8 +86538,8 @@
   {
     "item_name": "LE 1/4\" X 1/16 (HVY-ROLL)S-30MTR-LEVEL TUBE",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 260.0,
-    "sale_rate": 330.0,
+    "purchase_rate": 285.0,
+    "sale_rate": 340.0,
     "hsn_code": "39173290",
     "unit": "Roll"
   },
@@ -86924,7 +86940,7 @@
     "group_name": "PLUMBING",
     "purchase_rate": 145.0,
     "sale_rate": 240.0,
-    "hsn_code": "8481",
+    "hsn_code": "39172390",
     "unit": "Nos"
   },
   {
@@ -89170,7 +89186,7 @@
   {
     "item_name": "LO EUROPA 4KEY (2-TON) BRS-MED-L365 (SET)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 1380.0,
+    "purchase_rate": 1420.0,
     "sale_rate": 1620.0,
     "hsn_code": "83011000",
     "unit": "Set"
@@ -103104,6 +103120,14 @@
     "unit": "Bags"
   },
   {
+    "item_name": "MYK MARBLE BEIGE 750gm POCKET",
+    "group_name": "PAINT ACCESORIES",
+    "purchase_rate": 126.99199676513672,
+    "sale_rate": 150.0,
+    "hsn_code": "32141000",
+    "unit": "Nos"
+  },
+  {
     "item_name": "MYK PL.GREY-5KG (DUO) EPOXY",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 2850.0,
@@ -103144,10 +103168,26 @@
     "unit": "Set"
   },
   {
+    "item_name": "MYK RAVEN-1KG (DUO) EPOXY",
+    "group_name": "PAINT ACCESORIES",
+    "purchase_rate": 729.9949951171875,
+    "sale_rate": 850.0,
+    "hsn_code": "32141000",
+    "unit": "Nos"
+  },
+  {
     "item_name": "MYK SANDED GROUT 10KG - 500SERIES-GREY",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 535.0,
     "sale_rate": 650.0,
+    "hsn_code": "32141000",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "MYK SANDSTONE 750gm POCKET",
+    "group_name": "PAINT ACCESORIES",
+    "purchase_rate": 126.99199676513672,
+    "sale_rate": 150.0,
     "hsn_code": "32141000",
     "unit": "Nos"
   },
@@ -111970,8 +112010,8 @@
   {
     "item_name": "PLA 14PIN 24V DC",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 259.6000061035156,
-    "sale_rate": 320.0,
+    "purchase_rate": 306.79998779296875,
+    "sale_rate": 380.0,
     "hsn_code": "85369090",
     "unit": "Nos"
   },
@@ -112018,8 +112058,8 @@
   {
     "item_name": "PLA 8PIN 240V AC",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 268.45001220703125,
-    "sale_rate": 350.0,
+    "purchase_rate": 306.79998779296875,
+    "sale_rate": 380.0,
     "hsn_code": "85364900",
     "unit": "Nos"
   },
@@ -133322,7 +133362,7 @@
   {
     "item_name": "SC 8X80 FIX SCREW",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 3.0,
+    "purchase_rate": 3.5,
     "sale_rate": 6.0,
     "hsn_code": "73181500",
     "unit": "Nos"
@@ -134052,6 +134092,14 @@
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 250.0,
     "sale_rate": 420.0,
+    "hsn_code": "73181500",
+    "unit": "Box"
+  },
+  {
+    "item_name": "SC BOX 25 X 8 SDS SCREW (750PS) RK",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 442.5,
+    "sale_rate": 530.0,
     "hsn_code": "73181500",
     "unit": "Box"
   },
@@ -134834,7 +134882,7 @@
   {
     "item_name": "SC BOX 60X8 STAR SCREW (200PS)WHITE",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 170.25,
+    "purchase_rate": 190.0,
     "sale_rate": 320.0,
     "hsn_code": "73181500",
     "unit": "Box"
@@ -151994,8 +152042,8 @@
   {
     "item_name": "TC RELAY 4-6A",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 1024.239990234375,
-    "sale_rate": 1200.0,
+    "purchase_rate": 1384.8499755859375,
+    "sale_rate": 1600.0,
     "hsn_code": "85364900",
     "unit": "Nos"
   },
@@ -153018,7 +153066,7 @@
   {
     "item_name": "THAR SHEET (MTR) ALUMINIUM 3FEET",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 120.0,
+    "purchase_rate": 125.0,
     "sale_rate": 160.0,
     "hsn_code": "68071010",
     "unit": "Meter"
