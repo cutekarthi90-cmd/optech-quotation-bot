@@ -52544,6 +52544,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "E FAB 16 SQ MM VIR WIRE(7/16)",
+    "group_name": "ELECTRICALS",
+    "purchase_rate": 324.57000732421875,
+    "sale_rate": 360.0,
+    "hsn_code": "85446020",
+    "unit": "Meter"
+  },
+  {
     "item_name": "EAR MUFF (3M)",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 312.70001220703125,
