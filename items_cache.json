@@ -578,7 +578,7 @@
   {
     "item_name": "2TON X 3MTR LIFTING BELT KANVEE",
     "group_name": "Acessoires",
-    "purchase_rate": 374.3399963378906,
+    "purchase_rate": 383.94000244140625,
     "sale_rate": 550.0,
     "hsn_code": "59113190",
     "unit": "Nos"
@@ -10962,8 +10962,8 @@
   {
     "item_name": "AS GL3N-4LT ROYAL GLITZ (ASIAN)",
     "group_name": "PAINTS",
-    "purchase_rate": 2614.169921875,
-    "sale_rate": 2750.0,
+    "purchase_rate": 2681.431884765625,
+    "sale_rate": 2820.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -12090,8 +12090,8 @@
   {
     "item_name": "AS PR 4LT EXT PRIMER (NRML) ASIAN+",
     "group_name": "PAINTS",
-    "purchase_rate": 760.0399780273438,
-    "sale_rate": 800.0,
+    "purchase_rate": 777.9739990234375,
+    "sale_rate": 820.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -13578,8 +13578,8 @@
   {
     "item_name": "AS ROYAL 4LT WHITE (ASIAN) RADIENT+",
     "group_name": "PAINTS",
-    "purchase_rate": 2401.181884765625,
-    "sale_rate": 2530.0,
+    "purchase_rate": 2468.44189453125,
+    "sale_rate": 2600.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -15562,16 +15562,16 @@
   {
     "item_name": "AS ULTIMA 1LTR GOLD (ASIAN+",
     "group_name": "PAINTS",
-    "purchase_rate": 965.1810302734375,
-    "sale_rate": 1015.0,
+    "purchase_rate": 1029.0780029296875,
+    "sale_rate": 1085.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
   {
     "item_name": "AS ULTIMA 1LTR SILVER (ASIAN+",
     "group_name": "PAINTS",
-    "purchase_rate": 908.010009765625,
-    "sale_rate": 960.0,
+    "purchase_rate": 934.9140014648438,
+    "sale_rate": 985.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -24378,7 +24378,7 @@
   {
     "item_name": "BLOWER (BULLET) BPT40G",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 1301.8900146484375,
+    "purchase_rate": 1328.030029296875,
     "sale_rate": 1600.0,
     "hsn_code": "84678100",
     "unit": "Nos"
@@ -31946,7 +31946,7 @@
   {
     "item_name": "CA 32MM-BOX CASING PIPE (1\")",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 57.0,
+    "purchase_rate": 51.29999923706055,
     "sale_rate": 65.0,
     "hsn_code": "39162019",
     "unit": "Nos"
@@ -36460,7 +36460,7 @@
     "group_name": "ELECTRICALS",
     "purchase_rate": 25.0,
     "sale_rate": 35.0,
-    "hsn_code": "",
+    "hsn_code": "73269099",
     "unit": "Nos"
   },
   {
@@ -44418,9 +44418,9 @@
   {
     "item_name": "DIESEL PUMP  BARREL (JP) HVY",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 960.9600219726562,
-    "sale_rate": 1250.0,
-    "hsn_code": "8413",
+    "purchase_rate": 1347.8199462890625,
+    "sale_rate": 1500.0,
+    "hsn_code": "84139190",
     "unit": "Nos"
   },
   {
@@ -47018,8 +47018,8 @@
   {
     "item_name": "DR 16MM X 1.5 TAP SET HVY HSS (TOTEM)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 2053.27001953125,
-    "sale_rate": 2300.0,
+    "purchase_rate": 2259.929931640625,
+    "sale_rate": 2350.0,
     "hsn_code": "82074090",
     "unit": "Nos"
   },
@@ -47706,7 +47706,7 @@
   {
     "item_name": "DR 2-3 DRILL SLEEVE  (JP)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 113.66000366210938,
+    "purchase_rate": 109.93000030517578,
     "sale_rate": 170.0,
     "hsn_code": "82075000",
     "unit": "Nos"
@@ -49778,8 +49778,8 @@
   {
     "item_name": "DR STEP DRILL (4MM-32MM) MERCURY",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 215.6999969482422,
-    "sale_rate": 290.0,
+    "purchase_rate": 230.8000030517578,
+    "sale_rate": 300.0,
     "hsn_code": "82075000",
     "unit": "Nos"
   },
@@ -58594,7 +58594,7 @@
   {
     "item_name": "FAN CLAMP SQURE TYPE 3X3 & 4X3",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 40.119998931884766,
+    "purchase_rate": 34.0,
     "sale_rate": 55.0,
     "hsn_code": "73079910",
     "unit": "Nos"
@@ -72786,7 +72786,7 @@
   {
     "item_name": "HA 1\" HAWSAW BLADE (STAR-BOX)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 480.0,
+    "purchase_rate": 450.0,
     "sale_rate": 580.0,
     "hsn_code": "82029120",
     "unit": "Box"
@@ -88172,7 +88172,7 @@
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 199.99000549316406,
     "sale_rate": 400.0,
-    "hsn_code": "8542",
+    "hsn_code": "85361010",
     "unit": "Nos"
   },
   {
@@ -108562,8 +108562,8 @@
   {
     "item_name": "PA 3MM PACKING SHEET NON METALLIC",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 199.83999633789062,
-    "sale_rate": 245.0,
+    "purchase_rate": 203.3800048828125,
+    "sale_rate": 250.0,
     "hsn_code": "68129922",
     "unit": "Kg"
   },
@@ -130490,7 +130490,7 @@
   {
     "item_name": "Sanai Kal 8\" X 1\" (black/)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 722.8699951171875,
+    "purchase_rate": 715.5599975585938,
     "sale_rate": 800.0,
     "hsn_code": "68042220",
     "unit": "Nos"
@@ -147586,7 +147586,7 @@
   {
     "item_name": "SU 1 LB (FLAT & NAIL) WOODEN HNDL NECTOR",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 133.9600067138672,
+    "purchase_rate": 136.9600067138672,
     "sale_rate": 160.0,
     "hsn_code": "82052000",
     "unit": "Nos"
@@ -154426,8 +154426,8 @@
   {
     "item_name": "TOOLS BOX V3T (VENUS)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 945.77001953125,
-    "sale_rate": 1100.0,
+    "purchase_rate": 992.969970703125,
+    "sale_rate": 1150.0,
     "hsn_code": "73102910",
     "unit": "Nos"
   },
@@ -171850,7 +171850,7 @@
   {
     "item_name": "VP 41/2 X 2B PULLEY (SOLID)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 610.1699829101562,
+    "purchase_rate": 625.5700073242188,
     "sale_rate": 900.0,
     "hsn_code": "84835090",
     "unit": "Nos"
