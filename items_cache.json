@@ -5210,8 +5210,8 @@
   {
     "item_name": "AS  ALL PROTECK 20LT WHITE EML(ASIAN)-MATT",
     "group_name": "PAINTS",
-    "purchase_rate": 6187.919921875,
-    "sale_rate": 6350.0,
+    "purchase_rate": 7129.56005859375,
+    "sale_rate": 7500.0,
     "hsn_code": "32081010",
     "unit": "Nos"
   },
@@ -30922,8 +30922,8 @@
   {
     "item_name": "BROOM HEAD (PVC) + STEEL HANDLE",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 112.0,
-    "sale_rate": 136.5,
+    "purchase_rate": 115.0,
+    "sale_rate": 150.0,
     "hsn_code": "",
     "unit": "Nos"
   },
@@ -42810,8 +42810,8 @@
   {
     "item_name": "CRI PLANO 100 (1HP)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 8742.23046875,
-    "sale_rate": 9620.0,
+    "purchase_rate": 8918.7001953125,
+    "sale_rate": 9800.0,
     "hsn_code": "84138130",
     "unit": "Nos"
   },
@@ -63282,7 +63282,7 @@
   {
     "item_name": "FLOOR BRUSH (HARD-FLOOR) WITH W.HANDLE",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 125.0,
+    "purchase_rate": 115.0,
     "sale_rate": 170.0,
     "hsn_code": "",
     "unit": "Nos"
@@ -63652,7 +63652,7 @@
     "group_name": "PLUMBING",
     "purchase_rate": 728.4600219726562,
     "sale_rate": 900.0,
-    "hsn_code": "8481",
+    "hsn_code": "84813000",
     "unit": "Nos"
   },
   {
@@ -74674,8 +74674,8 @@
   {
     "item_name": "HDPE CONN 2\" (SS)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 244.94000244140625,
-    "sale_rate": 310.0,
+    "purchase_rate": 258.29998779296875,
+    "sale_rate": 330.0,
     "hsn_code": "73079910",
     "unit": "Nos"
   },
@@ -95850,8 +95850,8 @@
   {
     "item_name": "MOP CNC (GREEN)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 102.0,
-    "sale_rate": 150.0,
+    "purchase_rate": 125.0,
+    "sale_rate": 170.0,
     "hsn_code": "",
     "unit": "Nos"
   },
