@@ -5786,8 +5786,8 @@
   {
     "item_name": "AS 1LT WT BLACK (MACHINE COLORANT)+",
     "group_name": "PAINTS",
-    "purchase_rate": 460.7300109863281,
-    "sale_rate": 485.0,
+    "purchase_rate": 483.1510009765625,
+    "sale_rate": 510.0,
     "hsn_code": "32139000",
     "unit": "Litre"
   },
@@ -6234,8 +6234,8 @@
   {
     "item_name": "AS 50ML FAST BLACK (ASIAN)",
     "group_name": "PAINTS",
-    "purchase_rate": 35.310001373291016,
-    "sale_rate": 40.0,
+    "purchase_rate": 36.43299865722656,
+    "sale_rate": 45.0,
     "hsn_code": "32139000",
     "unit": "Nos"
   },
@@ -6834,8 +6834,8 @@
   {
     "item_name": "AS ACE 10LT WHITE (ASIAN) NRML",
     "group_name": "PAINTS",
-    "purchase_rate": 1996.5,
-    "sale_rate": 2100.0,
+    "purchase_rate": 2052.551025390625,
+    "sale_rate": 2160.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -7832,10 +7832,10 @@
     "unit": "Nos"
   },
   {
-    "item_name": "AS BW11S-1LT  PRE EML (ASIAN)+",
+    "item_name": "AS BW11N-1LT  PRE EML (ASIAN)+",
     "group_name": "PAINTS",
-    "purchase_rate": 329.57000732421875,
-    "sale_rate": 345.0,
+    "purchase_rate": 339.6629943847656,
+    "sale_rate": 360.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -7890,16 +7890,16 @@
   {
     "item_name": "AS BW1A-10LT  PRE EML (ASIAN)",
     "group_name": "PAINTS",
-    "purchase_rate": 3334.97998046875,
-    "sale_rate": 3510.0,
+    "purchase_rate": 3435.864990234375,
+    "sale_rate": 3615.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
   {
     "item_name": "AS BW1A-1LT  PRE EML (ASIAN)+",
     "group_name": "PAINTS",
-    "purchase_rate": 347.510009765625,
-    "sale_rate": 365.0,
+    "purchase_rate": 357.5989990234375,
+    "sale_rate": 375.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -7914,8 +7914,8 @@
   {
     "item_name": "AS BW1A-4LT PRE EML (ASIAN)+",
     "group_name": "PAINTS",
-    "purchase_rate": 1356.4100341796875,
-    "sale_rate": 1430.0,
+    "purchase_rate": 1396.7659912109375,
+    "sale_rate": 1470.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -7930,8 +7930,8 @@
   {
     "item_name": "AS BW22N-1LT  PRE EML (ASIAN)+",
     "group_name": "PAINTS",
-    "purchase_rate": 319.4849853515625,
-    "sale_rate": 335.0,
+    "purchase_rate": 323.968994140625,
+    "sale_rate": 340.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -9130,8 +9130,8 @@
   {
     "item_name": "AS EN 1LT BROWN (ENAMEL)-ASIAN-HI GLSY",
     "group_name": "PAINTS",
-    "purchase_rate": 271.3299865722656,
-    "sale_rate": 295.0,
+    "purchase_rate": 285.8550109863281,
+    "sale_rate": 300.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -9178,8 +9178,8 @@
   {
     "item_name": "AS EN 1LT DAWN (GLSY-ENAMEL)-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 295.94000244140625,
-    "sale_rate": 310.0,
+    "purchase_rate": 316.12200927734375,
+    "sale_rate": 335.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -9218,8 +9218,8 @@
   {
     "item_name": "AS EN 1LT GO YELLOW (GLSY-ENAMEL)-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 307.1499938964844,
-    "sale_rate": 325.0,
+    "purchase_rate": 316.12200927734375,
+    "sale_rate": 335.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -9410,8 +9410,8 @@
   {
     "item_name": "AS EN 1LT WILD PURPLE (GLSY-ENAMEL)-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 307.1499938964844,
-    "sale_rate": 325.0,
+    "purchase_rate": 316.12200927734375,
+    "sale_rate": 335.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -13778,8 +13778,8 @@
   {
     "item_name": "AS RS 1LT GO BROWN (GLSY-ENAMEL)-ASIAN+",
     "group_name": "PAINTS",
-    "purchase_rate": 292.58099365234375,
-    "sale_rate": 310.0,
+    "purchase_rate": 297.06500244140625,
+    "sale_rate": 315.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -13818,8 +13818,8 @@
   {
     "item_name": "AS RS 1LT SMK GREY (GLSY-ENAMEL)-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 285.8550109863281,
-    "sale_rate": 300.0,
+    "purchase_rate": 300.4280090332031,
+    "sale_rate": 315.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -14834,8 +14834,8 @@
   {
     "item_name": "AS TE22N-1LT TRAC EML (ASIAN)+",
     "group_name": "PAINTS",
-    "purchase_rate": 179.36000061035156,
-    "sale_rate": 190.0,
+    "purchase_rate": 182.72300720214844,
+    "sale_rate": 195.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -15386,8 +15386,8 @@
   {
     "item_name": "AS TRAC 4LT WHITE (NRML) ASIAN+",
     "group_name": "PAINTS",
-    "purchase_rate": 712.9559936523438,
-    "sale_rate": 750.0,
+    "purchase_rate": 735.3759765625,
+    "sale_rate": 775.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -15698,8 +15698,8 @@
   {
     "item_name": "AS UP-1 20LT (ASIAN) PROTEK",
     "group_name": "PAINTS",
-    "purchase_rate": 10993.09765625,
-    "sale_rate": 11570.0,
+    "purchase_rate": 10986.9208984375,
+    "sale_rate": 11565.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -15858,8 +15858,8 @@
   {
     "item_name": "AS UP-WHITE 20LT (ASIAN)",
     "group_name": "PAINTS",
-    "purchase_rate": 10673.041015625,
-    "sale_rate": 11230.0,
+    "purchase_rate": 10986.9208984375,
+    "sale_rate": 11565.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -98474,7 +98474,7 @@
   {
     "item_name": "MRF EN 4LT SMK GREY (PU-GLSY-SPECTA)",
     "group_name": "PAINTS",
-    "purchase_rate": 1311.7099609375,
+    "purchase_rate": 1246.5,
     "sale_rate": 1440.0,
     "hsn_code": "32082090",
     "unit": "Nos"
@@ -112098,8 +112098,8 @@
   {
     "item_name": "PLA 8PIN 240V AC",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 306.79998779296875,
-    "sale_rate": 380.0,
+    "purchase_rate": 330.3999938964844,
+    "sale_rate": 390.0,
     "hsn_code": "85364900",
     "unit": "Nos"
   },
@@ -116138,7 +116138,7 @@
   {
     "item_name": "POP 50KG (AGARAM)",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 628.3330078125,
+    "purchase_rate": 653.3499755859375,
     "sale_rate": 750.0,
     "hsn_code": "25202010",
     "unit": "Bags"
@@ -129650,8 +129650,8 @@
   {
     "item_name": "SA 16A 3POLE ON - OFF SWITCH",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 438.07000732421875,
-    "sale_rate": 480.0,
+    "purchase_rate": 732.2490234375,
+    "sale_rate": 820.0,
     "hsn_code": "85365010",
     "unit": "Nos"
   },
@@ -134922,7 +134922,7 @@
   {
     "item_name": "SC BOX 60X8 STAR SCREW (200PS)WHITE",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 190.0,
+    "purchase_rate": 170.0,
     "sale_rate": 320.0,
     "hsn_code": "73181500",
     "unit": "Box"
