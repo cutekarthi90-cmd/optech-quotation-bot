@@ -8683,7 +8683,7 @@
     "item_name": "AS EB10-10LT (GLSY-ENAMEL)-ASIAN",
     "group_name": "PAINTS",
     "purchase_rate": 2272.0,
-    "sale_rate": 2390.0,
+    "sale_rate": 2985.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -11570,8 +11570,8 @@
   {
     "item_name": "AS MEL GLOSSY 1LT (ASIAN)+",
     "group_name": "PAINTS",
-    "purchase_rate": 354.239990234375,
-    "sale_rate": 370.0,
+    "purchase_rate": 367.68798828125,
+    "sale_rate": 385.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -12498,8 +12498,8 @@
   {
     "item_name": "AS PU EX GLSY 4LT (ASIAN)",
     "group_name": "PAINTS",
-    "purchase_rate": 3302.469970703125,
-    "sale_rate": 3475.0,
+    "purchase_rate": 3661.18603515625,
+    "sale_rate": 3855.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -12522,8 +12522,8 @@
   {
     "item_name": "AS PU EX MAT 4LT (ASIAN)+",
     "group_name": "PAINTS",
-    "purchase_rate": 3397.75,
-    "sale_rate": 3580.0,
+    "purchase_rate": 3577.111083984375,
+    "sale_rate": 3765.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -12538,8 +12538,8 @@
   {
     "item_name": "AS PU EX SEALER 1LT (ASIAN)+",
     "group_name": "PAINTS",
-    "purchase_rate": 797.030029296875,
-    "sale_rate": 840.0,
+    "purchase_rate": 878.864013671875,
+    "sale_rate": 925.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -13306,8 +13306,8 @@
   {
     "item_name": "AS RB3-10LT ROYAL EML (ASIAN)",
     "group_name": "PAINTS",
-    "purchase_rate": 5880.76611328125,
-    "sale_rate": 6190.0,
+    "purchase_rate": 6048.916015625,
+    "sale_rate": 6370.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -13322,8 +13322,8 @@
   {
     "item_name": "AS RB3-20LT ROYAL EML (ASIAN)",
     "group_name": "PAINTS",
-    "purchase_rate": 11714.4501953125,
-    "sale_rate": 12330.0,
+    "purchase_rate": 12050.75,
+    "sale_rate": 12685.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -15194,8 +15194,8 @@
   {
     "item_name": "AS TOUCH WOOD GLSY 4LT (2IN1)-ASIAN+",
     "group_name": "PAINTS",
-    "purchase_rate": 1237.583984375,
-    "sale_rate": 1300.0,
+    "purchase_rate": 1291.3919677734375,
+    "sale_rate": 1360.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
