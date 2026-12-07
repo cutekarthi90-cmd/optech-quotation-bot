@@ -25690,7 +25690,7 @@
   {
     "item_name": "BO 4 X 1/2 BOLT (GI)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 122.0,
+    "purchase_rate": 119.9000015258789,
     "sale_rate": 135.0,
     "hsn_code": "73181500",
     "unit": "Kg"
@@ -26010,7 +26010,7 @@
   {
     "item_name": "BO 6\" X 1\" BOLT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 121.0,
+    "purchase_rate": 119.98999786376953,
     "sale_rate": 135.0,
     "hsn_code": "73181500",
     "unit": "Kg"
@@ -86866,7 +86866,7 @@
   {
     "item_name": "LE PILLAR COCK (ECO- 1YRS) LEO",
     "group_name": "PLUMBING",
-    "purchase_rate": 140.39999389648438,
+    "purchase_rate": 145.77999877929688,
     "sale_rate": 180.0,
     "hsn_code": "39174000",
     "unit": "Nos"
@@ -94202,8 +94202,8 @@
   {
     "item_name": "MAMUTI (BLUE)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 100.0,
-    "sale_rate": 130.0,
+    "purchase_rate": 110.0,
+    "sale_rate": 140.0,
     "hsn_code": "82015000",
     "unit": "Nos"
   },
@@ -144762,7 +144762,7 @@
   {
     "item_name": "SS BO 2 X 1/2 BOLT (304)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 30.459999084472656,
+    "purchase_rate": 30.690000534057617,
     "sale_rate": 37.0,
     "hsn_code": "73181500",
     "unit": "Nos"
@@ -144858,8 +144858,8 @@
   {
     "item_name": "SS BO 2 X 5/8 BOLT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 48.959999084472656,
-    "sale_rate": 60.0,
+    "purchase_rate": 52.220001220703125,
+    "sale_rate": 62.0,
     "hsn_code": "73181500",
     "unit": "Nos"
   },
@@ -145418,7 +145418,7 @@
   {
     "item_name": "SS BO 5 X 1/2 BOLT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 49.310001373291016,
+    "purchase_rate": 57.959999084472656,
     "sale_rate": 70.0,
     "hsn_code": "73181500",
     "unit": "Nos"
@@ -156778,7 +156778,7 @@
   {
     "item_name": "TVS 3\" X 3/4\"  BOLT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 63.04999923706055,
+    "purchase_rate": 66.91000366210938,
     "sale_rate": 85.0,
     "hsn_code": "73181500",
     "unit": "Nos"
@@ -156842,8 +156842,8 @@
   {
     "item_name": "TVS 3/4\" NUT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 18.280000686645508,
-    "sale_rate": 24.0,
+    "purchase_rate": 20.399999618530273,
+    "sale_rate": 25.0,
     "hsn_code": "73181500",
     "unit": "Nos"
   },
