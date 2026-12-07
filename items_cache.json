@@ -1362,7 +1362,7 @@
   {
     "item_name": "ABRO BRIGHT CHROME SPRAY PAINT (SP-318)",
     "group_name": "PAINTS",
-    "purchase_rate": 165.0,
+    "purchase_rate": 166.2030029296875,
     "sale_rate": 200.0,
     "hsn_code": "32082090",
     "unit": "Nos"
@@ -1490,8 +1490,8 @@
   {
     "item_name": "ABRO GOLDEN BROWN SPRAY PAINT (SP-143)",
     "group_name": "PAINTS",
-    "purchase_rate": 150.99000549316406,
-    "sale_rate": 200.0,
+    "purchase_rate": 129.60299682617188,
+    "sale_rate": 170.0,
     "hsn_code": "32082090",
     "unit": "Nos"
   },
@@ -7674,8 +7674,8 @@
   {
     "item_name": "AS BITUMINOUS BLACK 20LT - (ASIAN)",
     "group_name": "PAINTS",
-    "purchase_rate": 3935.0,
-    "sale_rate": 4200.0,
+    "purchase_rate": 4038.431884765625,
+    "sale_rate": 4400.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -11987,7 +11987,7 @@
     "item_name": "AS PR 20LT EXT PRIMER (ADV) ASIAN",
     "group_name": "PAINTS",
     "purchase_rate": 3487.43896484375,
-    "sale_rate": 3400.0,
+    "sale_rate": 3500.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -11995,7 +11995,7 @@
     "item_name": "AS PR 20LT EXT PRIMER (NRML) ASIAN-K",
     "group_name": "PAINTS",
     "purchase_rate": 3542.5,
-    "sale_rate": 3400.0,
+    "sale_rate": 3500.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -57908,7 +57908,7 @@
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 1400.0,
     "sale_rate": 1850.0,
-    "hsn_code": "",
+    "hsn_code": "69101000",
     "unit": "Set"
   },
   {
@@ -173412,7 +173412,7 @@
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 350.0,
     "sale_rate": 500.0,
-    "hsn_code": "",
+    "hsn_code": "69101000",
     "unit": "Nos"
   },
   {
