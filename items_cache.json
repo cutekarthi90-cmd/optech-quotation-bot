@@ -578,7 +578,7 @@
   {
     "item_name": "2TON X 3MTR LIFTING BELT KANVEE",
     "group_name": "Acessoires",
-    "purchase_rate": 383.94000244140625,
+    "purchase_rate": 356.260009765625,
     "sale_rate": 550.0,
     "hsn_code": "59113190",
     "unit": "Nos"
@@ -8290,8 +8290,8 @@
   {
     "item_name": "AS DAMP PROOF 20LT (ASIAN) ULTRA",
     "group_name": "PAINTS",
-    "purchase_rate": 6524.22021484375,
-    "sale_rate": 6850.0,
+    "purchase_rate": 6703.580078125,
+    "sale_rate": 7060.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -16802,7 +16802,7 @@
   {
     "item_name": "AST 1\" ELBOW-HVY (ASTRAL)",
     "group_name": "PLUMBING",
-    "purchase_rate": 13.1899995803833,
+    "purchase_rate": 13.6899995803833,
     "sale_rate": 20.0,
     "hsn_code": "39174000",
     "unit": "Nos"
@@ -16922,8 +16922,8 @@
   {
     "item_name": "AST 1/2\" TEE (ASTRAL)",
     "group_name": "PLUMBING",
-    "purchase_rate": 6.369999885559082,
-    "sale_rate": 12.0,
+    "purchase_rate": 9.119999885559082,
+    "sale_rate": 15.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
@@ -17442,8 +17442,8 @@
   {
     "item_name": "AST 3\" DUMMY (PLAIN-ASTRAL)",
     "group_name": "PLUMBING",
-    "purchase_rate": 39.119998931884766,
-    "sale_rate": 50.0,
+    "purchase_rate": 43.97999954223633,
+    "sale_rate": 60.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
@@ -35306,8 +35306,8 @@
   {
     "item_name": "CHAIN SAW BAR 16\" (BULLET)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 267.44000244140625,
-    "sale_rate": 350.0,
+    "purchase_rate": 333.58599853515625,
+    "sale_rate": 370.0,
     "hsn_code": "84679100",
     "unit": "Nos"
   },
@@ -38682,7 +38682,7 @@
   {
     "item_name": "CORE BIT 16MM 2IN1 BULLET",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 346.6400146484375,
+    "purchase_rate": 320.45001220703125,
     "sale_rate": 440.0,
     "hsn_code": "82079090",
     "unit": "Nos"
@@ -42066,8 +42066,8 @@
   {
     "item_name": "CRI 1 SQMM FLEX WIRE(YEL) (90MTR-COIL)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 1811.699951171875,
-    "sale_rate": 1910.0,
+    "purchase_rate": 1782.0,
+    "sale_rate": 1900.0,
     "hsn_code": "85446020",
     "unit": "COIL"
   },
@@ -42394,8 +42394,8 @@
   {
     "item_name": "CRI 4 SQMM FLEX WIRE (45MTR-COIL)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 3359.8798828125,
-    "sale_rate": 3530.0,
+    "purchase_rate": 3304.800048828125,
+    "sale_rate": 3510.0,
     "hsn_code": "85442010",
     "unit": "COIL"
   },
@@ -42530,7 +42530,7 @@
   {
     "item_name": "CRI 7/20 VIR (MTR)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 83.27999877929688,
+    "purchase_rate": 81.98999786376953,
     "sale_rate": 93.0,
     "hsn_code": "85446090",
     "unit": "Meter"
@@ -47074,7 +47074,7 @@
   {
     "item_name": "DR 17 X 280 ( POINT) BULLET",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 92.6989974975586,
+    "purchase_rate": 95.44000244140625,
     "sale_rate": 150.0,
     "hsn_code": "82079090",
     "unit": "Nos"
@@ -49394,7 +49394,7 @@
   {
     "item_name": "DR 8MM TOTEM DRILL BIT (HSS)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 240.5500030517578,
+    "purchase_rate": 225.9499969482422,
     "sale_rate": 290.0,
     "hsn_code": "82075000",
     "unit": "Nos"
@@ -54346,8 +54346,8 @@
   {
     "item_name": "EMR 80NO EMERY ROLL (MTR)",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 35.599998474121094,
-    "sale_rate": 43.0,
+    "purchase_rate": 45.959999084472656,
+    "sale_rate": 48.0,
     "hsn_code": "68052010",
     "unit": "Meter"
   },
@@ -54834,8 +54834,8 @@
   {
     "item_name": "END MILL 12MM  CUTTER",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 316.5400085449219,
-    "sale_rate": 390.0,
+    "purchase_rate": 251.08999633789062,
+    "sale_rate": 360.0,
     "hsn_code": "82077010",
     "unit": "Nos"
   },
@@ -72730,7 +72730,7 @@
   {
     "item_name": "GUM BOOT 15\" (CONCRETE) ATLANTIC",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 361.69000244140625,
+    "purchase_rate": 321.1199951171875,
     "sale_rate": 500.0,
     "hsn_code": "64019110",
     "unit": "Nos"
@@ -75618,7 +75618,7 @@
   {
     "item_name": "HIFI 6A 1WAY SWITCH",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 20.0,
+    "purchase_rate": 19.0,
     "sale_rate": 25.0,
     "hsn_code": "85365020",
     "unit": "Nos"
@@ -75634,8 +75634,8 @@
   {
     "item_name": "HIFI 6A 5PIN SOCKET",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 38.38999938964844,
-    "sale_rate": 45.0,
+    "purchase_rate": 41.279998779296875,
+    "sale_rate": 50.0,
     "hsn_code": "85366910",
     "unit": "Nos"
   },
@@ -80698,7 +80698,7 @@
   {
     "item_name": "JB HINCH BIT 35MM",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 119.98999786376953,
+    "purchase_rate": 124.98999786376953,
     "sale_rate": 200.0,
     "hsn_code": "82074090",
     "unit": "Nos"
@@ -83482,8 +83482,8 @@
   {
     "item_name": "KU 1 SQ X 2 CORE (KUNDAN) ROLL 100MTR",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 4679.169921875,
-    "sale_rate": 4920.0,
+    "purchase_rate": 4561.0,
+    "sale_rate": 4900.0,
     "hsn_code": "85446020",
     "unit": "Roll"
   },
@@ -87306,8 +87306,8 @@
   {
     "item_name": "LEG 12W DB BOX",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 2295.0,
-    "sale_rate": 2640.0,
+    "purchase_rate": 2593.5,
+    "sale_rate": 2850.0,
     "hsn_code": "85371000",
     "unit": "Nos"
   },
@@ -116538,8 +116538,8 @@
   {
     "item_name": "PPR  2 X 1 1/2  REDUCER",
     "group_name": "PLUMBING",
-    "purchase_rate": 79.88999938964844,
-    "sale_rate": 100.0,
+    "purchase_rate": 101.9800033569336,
+    "sale_rate": 120.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -116922,8 +116922,8 @@
   {
     "item_name": "PPR 11/2\" COUPLING",
     "group_name": "PLUMBING",
-    "purchase_rate": 46.720001220703125,
-    "sale_rate": 60.0,
+    "purchase_rate": 50.970001220703125,
+    "sale_rate": 70.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
@@ -117386,7 +117386,7 @@
   {
     "item_name": "PPR 3/4\" CLAMP",
     "group_name": "PLUMBING",
-    "purchase_rate": 7.320000171661377,
+    "purchase_rate": 9.34000015258789,
     "sale_rate": 15.0,
     "hsn_code": "39174000",
     "unit": "Nos"
@@ -117394,7 +117394,7 @@
   {
     "item_name": "PPR 3/4\" COUPLING",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 11.32800006866455,
+    "purchase_rate": 12.350000381469727,
     "sale_rate": 25.0,
     "hsn_code": "39174000",
     "unit": "Nos"
@@ -117410,8 +117410,8 @@
   {
     "item_name": "PPR 3/4\" ELBOW",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 14.920000076293945,
-    "sale_rate": 25.0,
+    "purchase_rate": 16.280000686645508,
+    "sale_rate": 26.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
@@ -117432,6 +117432,14 @@
     "unit": "LENGTH"
   },
   {
+    "item_name": "PPR 3/4\" PIPE PN16 3LAYER (3MTR)",
+    "group_name": "PLUMBING",
+    "purchase_rate": 250.6300048828125,
+    "sale_rate": 280.0,
+    "hsn_code": "39174000",
+    "unit": "LENGTH"
+  },
+  {
     "item_name": "PPR 3/4\" SHOE",
     "group_name": "PLUMBING",
     "purchase_rate": 40.18000030517578,
@@ -117442,7 +117450,7 @@
   {
     "item_name": "PPR 3/4\" TEE",
     "group_name": "PLUMBING",
-    "purchase_rate": 24.01300048828125,
+    "purchase_rate": 26.190000534057617,
     "sale_rate": 35.0,
     "hsn_code": "39174000",
     "unit": "Nos"
@@ -117458,8 +117466,8 @@
   {
     "item_name": "PPR 3/4\" X 1/2\" BRASS ELBOW",
     "group_name": "PLUMBING",
-    "purchase_rate": 74.93000030517578,
-    "sale_rate": 100.0,
+    "purchase_rate": 115.4000015258789,
+    "sale_rate": 130.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
@@ -139794,7 +139802,7 @@
   {
     "item_name": "SP 38NO  SINGLE END SPANNER (TAPARIA)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 268.3599853515625,
+    "purchase_rate": 264.1000061035156,
     "sale_rate": 320.0,
     "hsn_code": "82041110",
     "unit": "Nos"
@@ -155026,7 +155034,7 @@
   {
     "item_name": "TUNGSTEN ROD 2.4MM",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 396.010009765625,
+    "purchase_rate": 391.2799987792969,
     "sale_rate": 480.0,
     "hsn_code": "81019400",
     "unit": "Nos"
@@ -164130,8 +164138,8 @@
   {
     "item_name": "UPVC 1\" FLANGE (ASTRAL)",
     "group_name": "PLUMBING",
-    "purchase_rate": 156.11000061035156,
-    "sale_rate": 180.0,
+    "purchase_rate": 202.7100067138672,
+    "sale_rate": 230.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
