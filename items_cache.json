@@ -3218,7 +3218,7 @@
   {
     "item_name": "AIR NOZZLE (SINGLE)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 97.02999877929688,
+    "purchase_rate": 78.20999908447266,
     "sale_rate": 120.0,
     "hsn_code": "90262000",
     "unit": "Nos"
@@ -23154,7 +23154,7 @@
   {
     "item_name": "BL 4\" GRINDING WHEEL (POLYMAK)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 33.79999923706055,
+    "purchase_rate": 35.22999954223633,
     "sale_rate": 40.0,
     "hsn_code": "68042210",
     "unit": "Nos"
@@ -28347,7 +28347,7 @@
     "item_name": "BR 3NO ROUND BRUSH (PADMASHRI)",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 13.994999885559082,
-    "sale_rate": 20.0,
+    "sale_rate": 30.0,
     "hsn_code": "96033010",
     "unit": "Nos"
   },
@@ -38722,8 +38722,8 @@
   {
     "item_name": "CORE BIT 19MM (GRANITE) 2IN 1 BLUE (BULLET)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 358.114013671875,
-    "sale_rate": 440.0,
+    "purchase_rate": 369.8399963378906,
+    "sale_rate": 460.0,
     "hsn_code": "82079090",
     "unit": "Nos"
   },
@@ -42202,8 +42202,8 @@
   {
     "item_name": "CRI 1SQ WIRE (45MTR)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 909.0,
-    "sale_rate": 970.0,
+    "purchase_rate": 881.4000244140625,
+    "sale_rate": 950.0,
     "hsn_code": "85442010",
     "unit": "COIL"
   },
@@ -42290,8 +42290,8 @@
   {
     "item_name": "CRI 2.5SQ WIRE (45MTR)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 2221.199951171875,
-    "sale_rate": 2380.0,
+    "purchase_rate": 2153.39990234375,
+    "sale_rate": 2340.0,
     "hsn_code": "85442010",
     "unit": "COIL"
   },
@@ -48026,7 +48026,7 @@
   {
     "item_name": "DR 3.5MM TOTEM DRILL BIT (HSS)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 44.22999954223633,
+    "purchase_rate": 41.54999923706055,
     "sale_rate": 55.0,
     "hsn_code": "82075000",
     "unit": "Nos"
@@ -48346,7 +48346,7 @@
   {
     "item_name": "DR 310 X 22 DRILL BIT (TAPARIA)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 551.5999755859375,
+    "purchase_rate": 542.8400268554688,
     "sale_rate": 650.0,
     "hsn_code": "82075000",
     "unit": "Nos"
@@ -53434,8 +53434,8 @@
   {
     "item_name": "EMD 36NO EMERY DISC 5\" (ALCON)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 51.0,
-    "sale_rate": 56.0,
+    "purchase_rate": 52.0,
+    "sale_rate": 58.0,
     "hsn_code": "68052010",
     "unit": "Nos"
   },
@@ -65314,8 +65314,8 @@
   {
     "item_name": "FY ANGLE HOLDER (FYBROS)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 24.389999389648438,
-    "sale_rate": 35.0,
+    "purchase_rate": 28.31999969482422,
+    "sale_rate": 40.0,
     "hsn_code": "85366110",
     "unit": "Nos"
   },
@@ -65602,8 +65602,8 @@
   {
     "item_name": "FY ROTARY  DB (FYBROS)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 637.9000244140625,
-    "sale_rate": 750.0,
+    "purchase_rate": 756.7340087890625,
+    "sale_rate": 870.0,
     "hsn_code": "85371000",
     "unit": "Nos"
   },
@@ -76612,7 +76612,7 @@
     "group_name": "PLUMBING",
     "purchase_rate": 178.9199981689453,
     "sale_rate": 240.0,
-    "hsn_code": "84818010",
+    "hsn_code": "73071110",
     "unit": "Nos"
   },
   {
@@ -81514,8 +81514,8 @@
   {
     "item_name": "JO EWC WHITE (SET)",
     "group_name": "PLUMBING",
-    "purchase_rate": 3287.989990234375,
-    "sale_rate": 3700.0,
+    "purchase_rate": 3474.159912109375,
+    "sale_rate": 3850.0,
     "hsn_code": "69101000",
     "unit": "Nos"
   },
@@ -89970,8 +89970,8 @@
   {
     "item_name": "LU 150SQ MM LUGS (COPPER-ROUND)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 274.1400146484375,
-    "sale_rate": 320.0,
+    "purchase_rate": 127.55000305175781,
+    "sale_rate": 280.0,
     "hsn_code": "85369090",
     "unit": "Nos"
   },
@@ -90218,7 +90218,7 @@
   {
     "item_name": "LU 25SQ MM LUGS (COPPER-PIN)X",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 23.1200008392334,
+    "purchase_rate": 25.959999084472656,
     "sale_rate": 35.0,
     "hsn_code": "85369090",
     "unit": "Nos"
@@ -90426,7 +90426,7 @@
   {
     "item_name": "LU 50SQ LUG COPPER PIN TYPE",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 55.459999084472656,
+    "purchase_rate": 46.720001220703125,
     "sale_rate": 70.0,
     "hsn_code": "85369090",
     "unit": "Nos"
@@ -91242,8 +91242,8 @@
   {
     "item_name": "M HOOK 6NO (BOX) 200PS",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 102.0,
-    "sale_rate": 210.0,
+    "purchase_rate": 228.0,
+    "sale_rate": 320.0,
     "hsn_code": "73181500",
     "unit": "Box"
   },
@@ -103947,7 +103947,7 @@
     "item_name": "NC 1LTR NC THINNER (SHEENLAC) SP58",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 205.30799865722656,
-    "sale_rate": 240.0,
+    "sale_rate": 250.0,
     "hsn_code": "38140010",
     "unit": "Nos"
   },
@@ -122434,8 +122434,8 @@
   {
     "item_name": "PW SPARE INLET C7402 (PARRYWARE)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 170.0,
-    "sale_rate": 230.0,
+    "purchase_rate": 225.25,
+    "sale_rate": 260.0,
     "hsn_code": "39229000",
     "unit": "Nos"
   },
@@ -129690,8 +129690,8 @@
   {
     "item_name": "SA 16A 3POLE ON - OFF SWITCH",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 732.2490234375,
-    "sale_rate": 820.0,
+    "purchase_rate": 472.0589904785156,
+    "sale_rate": 620.0,
     "hsn_code": "85365010",
     "unit": "Nos"
   },
@@ -130530,8 +130530,8 @@
   {
     "item_name": "Sanai Kal 8\" X 1\" (black/)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 715.5599975585938,
-    "sale_rate": 800.0,
+    "purchase_rate": 722.8800048828125,
+    "sale_rate": 820.0,
     "hsn_code": "68042220",
     "unit": "Nos"
   },
@@ -139098,8 +139098,8 @@
   {
     "item_name": "SP 19NO IMPACT DEEP SOCKET 1/2\" KINGTONY",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 367.3900146484375,
-    "sale_rate": 430.0,
+    "purchase_rate": 397.82000732421875,
+    "sale_rate": 470.0,
     "hsn_code": "82042000",
     "unit": "Nos"
   },
@@ -140898,7 +140898,7 @@
   {
     "item_name": "SP DRILL MACHINE SOCKET ADAPTOR 1/2\"",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 64.5459976196289,
+    "purchase_rate": 66.88999938964844,
     "sale_rate": 120.0,
     "hsn_code": "82077090",
     "unit": "Nos"
@@ -143402,8 +143402,8 @@
   {
     "item_name": "SS 16MM HOLESAW (BIPCO)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 177.57000732421875,
-    "sale_rate": 250.0,
+    "purchase_rate": 231.85000610351562,
+    "sale_rate": 300.0,
     "hsn_code": "82075000",
     "unit": "Nos"
   },
@@ -163922,8 +163922,8 @@
   {
     "item_name": "UPVC 1 1/4\" SHOE (ASHIRVAD)",
     "group_name": "PLUMBING",
-    "purchase_rate": 34.0,
-    "sale_rate": 40.0,
+    "purchase_rate": 34.29999923706055,
+    "sale_rate": 45.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -165066,8 +165066,8 @@
   {
     "item_name": "UPVC 2\" X 1 1/2\" REDUCER",
     "group_name": "PLUMBING",
-    "purchase_rate": 69.44999694824219,
-    "sale_rate": 76.0,
+    "purchase_rate": 73.30999755859375,
+    "sale_rate": 83.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -177474,7 +177474,7 @@
   {
     "item_name": "WI 19 PG-19 WIRING GLAND PVC",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 6.619999885559082,
+    "purchase_rate": 8.399999618530273,
     "sale_rate": 20.0,
     "hsn_code": "39173100",
     "unit": "Nos"
@@ -177594,7 +177594,7 @@
   {
     "item_name": "WI 9 PG-9 WIRING GLAND PVC",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 3.440000057220459,
+    "purchase_rate": 3.819999933242798,
     "sale_rate": 15.0,
     "hsn_code": "39173100",
     "unit": "Nos"
@@ -178834,8 +178834,8 @@
   {
     "item_name": "WT FLOAT VALVE1/2\"",
     "group_name": "PLUMBING",
-    "purchase_rate": 217.33999633789062,
-    "sale_rate": 260.0,
+    "purchase_rate": 226.7899932861328,
+    "sale_rate": 280.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
