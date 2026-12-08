@@ -115168,6 +115168,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "PO 10K POTENTIOMETER",
+    "group_name": "ELECTRICALS",
+    "purchase_rate": 118.0,
+    "sale_rate": 150.0,
+    "hsn_code": "85334010",
+    "unit": "Nos"
+  },
+  {
     "item_name": "PO 10SQ  X 4C (POLYCAB)",
     "group_name": "ELECTRICALS",
     "purchase_rate": 797.6799926757812,
