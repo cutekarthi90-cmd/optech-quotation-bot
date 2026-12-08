@@ -7268,7 +7268,7 @@
     "group_name": "PAINTS",
     "purchase_rate": 2924.0,
     "sale_rate": 3220.0,
-    "hsn_code": "",
+    "hsn_code": "32091090",
     "unit": "Nos"
   },
   {
@@ -7276,7 +7276,7 @@
     "group_name": "PAINTS",
     "purchase_rate": 2063.0,
     "sale_rate": 2270.0,
-    "hsn_code": "",
+    "hsn_code": "32091090",
     "unit": "Nos"
   },
   {
@@ -14644,7 +14644,7 @@
     "group_name": "PAINTS",
     "purchase_rate": 626.0,
     "sale_rate": 690.0,
-    "hsn_code": "",
+    "hsn_code": "32091090",
     "unit": "Nos"
   },
   {
@@ -43578,7 +43578,7 @@
   {
     "item_name": "DDL 1KG (15NO=1BUCKET)",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 89.62100219726562,
+    "purchase_rate": 90.80000305175781,
     "sale_rate": 100.0,
     "hsn_code": "35061000",
     "unit": "Pocket"
@@ -55266,8 +55266,8 @@
   {
     "item_name": "EPOXY BLACK 1LTR (MRF) +",
     "group_name": "PAINTS",
-    "purchase_rate": 541.1900024414062,
-    "sale_rate": 600.0,
+    "purchase_rate": 632.9650268554688,
+    "sale_rate": 695.0,
     "hsn_code": "32089090",
     "unit": "Nos"
   },
@@ -97058,8 +97058,8 @@
   {
     "item_name": "MRF 4-BASE-MTL CT-1LT (MAT)",
     "group_name": "PAINTS",
-    "purchase_rate": 925.97998046875,
-    "sale_rate": 1020.0,
+    "purchase_rate": 937.4249877929688,
+    "sale_rate": 1030.0,
     "hsn_code": "32082090",
     "unit": "Nos"
   },
@@ -97106,8 +97106,8 @@
   {
     "item_name": "MRF 7-BASE-MTL CT-1LT (METALIC)",
     "group_name": "PAINTS",
-    "purchase_rate": 948.875,
-    "sale_rate": 1045.0,
+    "purchase_rate": 960.3200073242188,
+    "sale_rate": 1060.0,
     "hsn_code": "32082090",
     "unit": "Nos"
   },
@@ -98650,8 +98650,8 @@
   {
     "item_name": "MRF G1-1LT DUROTHANE-GLSY ENAMEL (PU) HUES",
     "group_name": "PAINTS",
-    "purchase_rate": 652.4199829101562,
-    "sale_rate": 720.0,
+    "purchase_rate": 663.8699951171875,
+    "sale_rate": 730.0,
     "hsn_code": "32082090",
     "unit": "Nos"
   },
@@ -98666,8 +98666,8 @@
   {
     "item_name": "MRF G2-1LT DUROTHANE-GLSY ENAMEL (PU) HUES",
     "group_name": "PAINTS",
-    "purchase_rate": 652.5,
-    "sale_rate": 720.0,
+    "purchase_rate": 663.8699951171875,
+    "sale_rate": 730.0,
     "hsn_code": "32082090",
     "unit": "Nos"
   },
@@ -166240,7 +166240,7 @@
     "unit": "Nos"
   },
   {
-    "item_name": "UPVC PASTE 118ML TIN",
+    "item_name": "UPVC PASTE 100ML TIN",
     "group_name": "PLUMBING",
     "purchase_rate": 103.19000244140625,
     "sale_rate": 120.0,
@@ -166722,8 +166722,8 @@
   {
     "item_name": "VANI PAINT REMOVER 1LT",
     "group_name": "PAINTS",
-    "purchase_rate": 283.20001220703125,
-    "sale_rate": 325.0,
+    "purchase_rate": 330.3999938964844,
+    "sale_rate": 365.0,
     "hsn_code": "38140010",
     "unit": "Nos"
   },
