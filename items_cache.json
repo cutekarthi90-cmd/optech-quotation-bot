@@ -38290,8 +38290,8 @@
   {
     "item_name": "COOLING FAN 4\" (SQUARE)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 194.6999969482422,
-    "sale_rate": 280.0,
+    "purchase_rate": 213.10000610351562,
+    "sale_rate": 300.0,
     "hsn_code": "841459",
     "unit": "Nos"
   },
@@ -70074,7 +70074,7 @@
   {
     "item_name": "GLOVES PVC 14\" (SUPPORTED)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 177.0,
+    "purchase_rate": 170.0,
     "sale_rate": 200.0,
     "hsn_code": "40151100",
     "unit": "Pair"
@@ -72184,7 +72184,7 @@
     "unit": "Nos"
   },
   {
-    "item_name": "GRASS CUTTER TRIMMER 50MTR CLIF",
+    "item_name": "GRASS CUTTER TRIMMER CLIF",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 359.17999267578125,
     "sale_rate": 400.0,
@@ -80530,8 +80530,8 @@
   {
     "item_name": "JB AIR GUN (FULL SET)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 359.0,
-    "sale_rate": 510.0,
+    "purchase_rate": 390.0,
+    "sale_rate": 520.0,
     "hsn_code": "82055910",
     "unit": "Nos"
   },
@@ -81074,8 +81074,8 @@
   {
     "item_name": "JB RIVIT GUN (DOUBLE HOLD)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 500.0,
-    "sale_rate": 680.0,
+    "purchase_rate": 452.0,
+    "sale_rate": 650.0,
     "hsn_code": "82055990",
     "unit": "Nos"
   },
@@ -91346,8 +91346,8 @@
   {
     "item_name": "MA  ALUMINIUM 20LT (MAXBEN)",
     "group_name": "PAINTS",
-    "purchase_rate": 4298.72314453125,
-    "sale_rate": 4730.0,
+    "purchase_rate": 5007.0,
+    "sale_rate": 5500.0,
     "hsn_code": "32081010",
     "unit": "Nos"
   },
@@ -173163,7 +173163,7 @@
     "item_name": "WALL PACE 20LTR EXT.PRIMER (YEL)",
     "group_name": "PAINTS",
     "purchase_rate": 1654.3599853515625,
-    "sale_rate": 2050.0,
+    "sale_rate": 2100.0,
     "hsn_code": "32091010",
     "unit": "Drum"
   },
@@ -176544,7 +176544,15 @@
     "unit": "Nos"
   },
   {
-    "item_name": "WE SPARE MIG CONTACT TIP 0.8MM",
+    "item_name": "WE SPARE MIG CONTACT TIP M6 X 28 X 0.8MM",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 21.239999771118164,
+    "sale_rate": 40.0,
+    "hsn_code": "85159000",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "WE SPARE MIG CONTACT TIP M6 X 28 X 1.2MM",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 27.139999389648438,
     "sale_rate": 45.0,
@@ -176552,26 +176560,34 @@
     "unit": "Nos"
   },
   {
-    "item_name": "WE SPARE MIG CONTACT TIP 0.8MM  LONG (PANASO",
+    "item_name": "WE SPARE MIG CONTACT TIP M6 X 45 X 0.8MM",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 30.68000030517578,
-    "sale_rate": 45.0,
-    "hsn_code": "85159000",
-    "unit": "Nos"
-  },
-  {
-    "item_name": "WE SPARE MIG CONTACT TIP 1.2MM",
-    "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 27.100000381469727,
+    "purchase_rate": 21.239999771118164,
     "sale_rate": 40.0,
+    "hsn_code": "85158000",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "WE SPARE MIG CONTACT TIP M6 X 45 X 1.2\\MM",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 27.139999389648438,
+    "sale_rate": 45.0,
+    "hsn_code": "85158000",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "WE SPARE MIG CONTACT TIP M8  X 1.2MM",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 30.68000030517578,
+    "sale_rate": 50.0,
     "hsn_code": "85159000",
     "unit": "Nos"
   },
   {
-    "item_name": "WE SPARE MIG CONTACT TIP 1.2MM  LONG (PANASO",
+    "item_name": "WE SPARE MIG CONTACT TIP M8 X 0.8MM",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 30.68000030517578,
-    "sale_rate": 45.0,
+    "sale_rate": 50.0,
     "hsn_code": "85159000",
     "unit": "Nos"
   },
