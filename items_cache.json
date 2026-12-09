@@ -578,8 +578,8 @@
   {
     "item_name": "2TON X 3MTR LIFTING BELT KANVEE",
     "group_name": "Acessoires",
-    "purchase_rate": 356.260009765625,
-    "sale_rate": 550.0,
+    "purchase_rate": 383.8800048828125,
+    "sale_rate": 560.0,
     "hsn_code": "59113190",
     "unit": "Nos"
   },
@@ -12469,6 +12469,14 @@
     "purchase_rate": 3567.02001953125,
     "sale_rate": 3760.0,
     "hsn_code": "32082010",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "AS PU ENAMEL 1LT-RAL2004 (ASIAN)",
+    "group_name": "PAINTS",
+    "purchase_rate": 514.5700073242188,
+    "sale_rate": 575.0,
+    "hsn_code": "32089090",
     "unit": "Nos"
   },
   {
@@ -38474,7 +38482,7 @@
   {
     "item_name": "CORE BIT (A/C) 35MM",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 262.0,
+    "purchase_rate": 264.6000061035156,
     "sale_rate": 340.0,
     "hsn_code": "82075000",
     "unit": "Nos"
@@ -38514,7 +38522,7 @@
   {
     "item_name": "CORE BIT (A/C-HANDLE)300MM BULLET",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 248.6699981689453,
+    "purchase_rate": 242.9199981689453,
     "sale_rate": 460.0,
     "hsn_code": "82075000",
     "unit": "Nos"
@@ -42290,7 +42298,7 @@
   {
     "item_name": "CRI 2.5SQ WIRE (45MTR)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 2153.39990234375,
+    "purchase_rate": 2221.0,
     "sale_rate": 2340.0,
     "hsn_code": "85442010",
     "unit": "COIL"
@@ -48650,7 +48658,7 @@
   {
     "item_name": "DR 460X20 DRILLBIT(TAPARIA)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 609.5800170898438,
+    "purchase_rate": 599.9099731445312,
     "sale_rate": 720.0,
     "hsn_code": "82075000",
     "unit": "Nos"
@@ -55034,7 +55042,7 @@
   {
     "item_name": "EON (9NO) SAFETY SHOE PRIMA",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 262.5,
+    "purchase_rate": 273.0,
     "sale_rate": 400.0,
     "hsn_code": "64034000",
     "unit": "Pair"
@@ -71994,16 +72002,16 @@
   {
     "item_name": "GR 5/8 X 3/32 TRANSPARENT HOSE (ROLL30MTR)",
     "group_name": "PLUMBING",
-    "purchase_rate": 625.0,
-    "sale_rate": 720.0,
-    "hsn_code": "3917",
+    "purchase_rate": 974.8300170898438,
+    "sale_rate": 1100.0,
+    "hsn_code": "39172390",
     "unit": "Roll"
   },
   {
     "item_name": "GR 5/8\" TRANSPARENT HOSE (RAKSHA)",
     "group_name": "PLUMBING",
-    "purchase_rate": 9.109999656677246,
-    "sale_rate": 12.0,
+    "purchase_rate": 9.739999771118164,
+    "sale_rate": 13.0,
     "hsn_code": "39173290",
     "unit": "Feet"
   },
@@ -80034,8 +80042,8 @@
   {
     "item_name": "JA 6MM X 1/4 MALE CONNECTOR (JANATICS)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 39.650001525878906,
-    "sale_rate": 45.0,
+    "purchase_rate": 41.529998779296875,
+    "sale_rate": 46.0,
     "hsn_code": "84879000",
     "unit": "Nos"
   },
@@ -80258,8 +80266,8 @@
   {
     "item_name": "JA 8MM X6MM REDUCER(JANATICS)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 105.72000122070312,
-    "sale_rate": 115.0,
+    "purchase_rate": 110.44000244140625,
+    "sale_rate": 122.0,
     "hsn_code": "84879000",
     "unit": "Nos"
   },
@@ -83538,24 +83546,24 @@
   {
     "item_name": "KU 1.5 SQ X 3 CORE (KUNDAN) MTR",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 90.62000274658203,
-    "sale_rate": 99.0,
+    "purchase_rate": 88.3499984741211,
+    "sale_rate": 98.0,
     "hsn_code": "85446020",
     "unit": "Meter"
   },
   {
     "item_name": "KU 1.5 SQ X 3CORE (KUNDAN) ROLL 100MTR",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 9062.5703125,
-    "sale_rate": 9520.0,
+    "purchase_rate": 8835.2998046875,
+    "sale_rate": 9500.0,
     "hsn_code": "85446020",
     "unit": "Roll"
   },
   {
     "item_name": "KU 1.5 SQ X 4CORE (KUNDAN) ROLL 100MTR",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 11610.0,
-    "sale_rate": 12770.0,
+    "purchase_rate": 11576.8603515625,
+    "sale_rate": 12500.0,
     "hsn_code": "85446020",
     "unit": "COIL"
   },
@@ -83570,8 +83578,8 @@
   {
     "item_name": "KU 1.5SQ X 4C (KUNDAN) MTR",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 111.77999877929688,
-    "sale_rate": 120.0,
+    "purchase_rate": 115.76000213623047,
+    "sale_rate": 128.0,
     "hsn_code": "85446020",
     "unit": "Meter"
   },
@@ -96040,11 +96048,11 @@
     "unit": "Nos"
   },
   {
-    "item_name": "MOSQUITO BAT(NILA KISSAN)",
+    "item_name": "MOSQUITO BAT(SPIDER)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 350.0,
+    "purchase_rate": 419.989990234375,
     "sale_rate": 550.0,
-    "hsn_code": "",
+    "hsn_code": "85167920",
     "unit": "Nos"
   },
   {
@@ -101099,7 +101107,7 @@
     "item_name": "MS 2 1/2\" FLANGE (PS)",
     "group_name": "PLUMBING",
     "purchase_rate": 206.72999572753906,
-    "sale_rate": 240.0,
+    "sale_rate": 260.0,
     "hsn_code": "73079190",
     "unit": "Nos"
   },
@@ -147136,6 +147144,14 @@
     "unit": "Pocket"
   },
   {
+    "item_name": "STELLER 50W 2X2 PANEL LIGHT",
+    "group_name": "ELECTRICALS",
+    "purchase_rate": 1139.5899658203125,
+    "sale_rate": 1500.0,
+    "hsn_code": "940540",
+    "unit": "Nos"
+  },
+  {
     "item_name": "STENCIL- R509 (RAINBOW)",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 280.0,
@@ -152402,7 +152418,7 @@
   {
     "item_name": "TEFLON ROPE 10MM",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 1392.4000244140625,
+    "purchase_rate": 1628.4000244140625,
     "sale_rate": 2500.0,
     "hsn_code": "84841090",
     "unit": "Kg"
@@ -152410,7 +152426,7 @@
   {
     "item_name": "TEFLON ROPE 12 MM",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 1392.4000244140625,
+    "purchase_rate": 1628.4000244140625,
     "sale_rate": 2500.0,
     "hsn_code": "84841090",
     "unit": "Kg"
@@ -152418,15 +152434,15 @@
   {
     "item_name": "TEFLON ROPE 6MM",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 1510.4000244140625,
-    "sale_rate": 2800.0,
+    "purchase_rate": 1628.4000244140625,
+    "sale_rate": 2500.0,
     "hsn_code": "84841090",
     "unit": "Kg"
   },
   {
     "item_name": "TEFLON ROPE 8MM",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 1392.4000244140625,
+    "purchase_rate": 1628.4000244140625,
     "sale_rate": 2500.0,
     "hsn_code": "84841090",
     "unit": "Kg"
@@ -153834,7 +153850,7 @@
   {
     "item_name": "TIGER 10 NO LEOPARD",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 997.5,
+    "purchase_rate": 903.0,
     "sale_rate": 1200.0,
     "hsn_code": "64034000",
     "unit": "Nos"
@@ -153914,7 +153930,7 @@
   {
     "item_name": "TIGER 9 NO LEOPARD",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 997.5,
+    "purchase_rate": 903.0,
     "sale_rate": 1200.0,
     "hsn_code": "64034000",
     "unit": "Nos"
@@ -163762,8 +163778,8 @@
   {
     "item_name": "UPVC 1 1/2\" X 1\" R.BUSH (ASHIRVAD)",
     "group_name": "PLUMBING",
-    "purchase_rate": 27.389999389648438,
-    "sale_rate": 33.0,
+    "purchase_rate": 28.920000076293945,
+    "sale_rate": 35.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -164634,7 +164650,7 @@
   {
     "item_name": "UPVC 11/2\"X1/2\" RBUSH(ASHIRVAD)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 26.329999923706055,
+    "purchase_rate": 30.260000228881836,
     "sale_rate": 40.0,
     "hsn_code": "39172390",
     "unit": "Nos"
@@ -174578,7 +174594,7 @@
   {
     "item_name": "WE FEMALE CONNECTOR (BIG)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 95.91000366210938,
+    "purchase_rate": 102.12000274658203,
     "sale_rate": 200.0,
     "hsn_code": "85159000",
     "unit": "Set"
@@ -174834,7 +174850,7 @@
   {
     "item_name": "WE GAS CUTTING TOURCH (ASHA-LARGE)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 4638.8701171875,
+    "purchase_rate": 4093.0,
     "sale_rate": 5100.0,
     "hsn_code": "84688000",
     "unit": "Nos"
@@ -175218,7 +175234,7 @@
   {
     "item_name": "WE MALE CONNECTOR (BIG 35-50) SET",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 93.6500015258789,
+    "purchase_rate": 90.26000213623047,
     "sale_rate": 200.0,
     "hsn_code": "85151900",
     "unit": "Set"
