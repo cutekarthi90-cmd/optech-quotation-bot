@@ -2610,7 +2610,7 @@
   {
     "item_name": "AGM BLACK BERRY 1LT-EMULSION (AGARAM)",
     "group_name": "PAINTS",
-    "purchase_rate": 220.8300018310547,
+    "purchase_rate": 223.11099243164062,
     "sale_rate": 260.0,
     "hsn_code": "32099020",
     "unit": "Nos"
@@ -8154,8 +8154,8 @@
   {
     "item_name": "AS DAM SHEATH INT 20LT (NRML) ASIAN+",
     "group_name": "PAINTS",
-    "purchase_rate": 3452.679931640625,
-    "sale_rate": 3600.0,
+    "purchase_rate": 3542.360107421875,
+    "sale_rate": 3730.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -8242,8 +8242,8 @@
   {
     "item_name": "AS DAMP PROOF 10LT (ASIAN) - XTREME-NRML",
     "group_name": "PAINTS",
-    "purchase_rate": 3060.330078125,
-    "sale_rate": 3220.0,
+    "purchase_rate": 3150.010009765625,
+    "sale_rate": 3320.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -9282,8 +9282,8 @@
   {
     "item_name": "AS EN 1LT MINT GREEN (GLSY-ENAMEL)-ASIAN+",
     "group_name": "PAINTS",
-    "purchase_rate": 307.1499938964844,
-    "sale_rate": 325.0,
+    "purchase_rate": 316.12200927734375,
+    "sale_rate": 335.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -9832,10 +9832,10 @@
     "unit": "Nos"
   },
   {
-    "item_name": "AS EN 20LT PO RED (GLSY-ENAMEL)-ASIAN-PPG",
+    "item_name": "AS EN 20LT PO RED (GLSY-ENAMEL)-ASIAN-SPARC",
     "group_name": "PAINTS",
-    "purchase_rate": 4206.7001953125,
-    "sale_rate": 4570.0,
+    "purchase_rate": 4086.044921875,
+    "sale_rate": 4300.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -13962,8 +13962,8 @@
   {
     "item_name": "AS SA 1LT BROWN (SATIN-ENAMEL) ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 298.17999267578125,
-    "sale_rate": 320.0,
+    "purchase_rate": 345.26800537109375,
+    "sale_rate": 365.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -129138,8 +129138,8 @@
   {
     "item_name": "RU SKY-BLUE 4LT RUBBER PAINT-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 1745.64501953125,
-    "sale_rate": 1900.0,
+    "purchase_rate": 1771.698974609375,
+    "sale_rate": 1925.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -129178,8 +129178,8 @@
   {
     "item_name": "RU SMK-GREY 4LT RUBBER PAINT-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 1783.6409912109375,
-    "sale_rate": 1940.0,
+    "purchase_rate": 1809.6949462890625,
+    "sale_rate": 1970.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
