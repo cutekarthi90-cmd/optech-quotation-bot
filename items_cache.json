@@ -1058,8 +1058,8 @@
   {
     "item_name": "4TON X 4MTR LIFTING BELT KANVEE",
     "group_name": "Acessoires",
-    "purchase_rate": 819.0,
-    "sale_rate": 1250.0,
+    "purchase_rate": 968.0999755859375,
+    "sale_rate": 1300.0,
     "hsn_code": "59113190",
     "unit": "Nos"
   },
@@ -1138,7 +1138,7 @@
   {
     "item_name": "5TON X 3MTR LIFTING BELT KANVEE",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 880.8099975585938,
+    "purchase_rate": 819.8800048828125,
     "sale_rate": 1100.0,
     "hsn_code": "59113190",
     "unit": "Nos"
@@ -8834,8 +8834,8 @@
   {
     "item_name": "AS EB6-4LT (GLSY-ENAMEL)-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 1135.572998046875,
-    "sale_rate": 1195.0,
+    "purchase_rate": 1164.718994140625,
+    "sale_rate": 1225.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -43010,7 +43010,7 @@
   {
     "item_name": "CRIMMING PASTE",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 41.29999923706055,
+    "purchase_rate": 53.099998474121094,
     "sale_rate": 70.0,
     "hsn_code": "84679900",
     "unit": "Nos"
@@ -67314,7 +67314,7 @@
   {
     "item_name": "GI 1 1/2\" BEND",
     "group_name": "PLUMBING",
-    "purchase_rate": 83.06999969482422,
+    "purchase_rate": 86.79000091552734,
     "sale_rate": 100.0,
     "hsn_code": "73063090",
     "unit": "Nos"
@@ -67362,7 +67362,7 @@
   {
     "item_name": "GI 1 1/2\" H.NIPPLE",
     "group_name": "PLUMBING",
-    "purchase_rate": 83.66000366210938,
+    "purchase_rate": 87.91000366210938,
     "sale_rate": 120.0,
     "hsn_code": "73072200",
     "unit": "Nos"
@@ -69788,6 +69788,14 @@
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 4501.4599609375,
     "sale_rate": 5400.0,
+    "hsn_code": "84818030",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "GLOBE VALVE 40MM (SS)",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 3036.3701171875,
+    "sale_rate": 3400.0,
     "hsn_code": "84818030",
     "unit": "Nos"
   },
@@ -76690,8 +76698,8 @@
   {
     "item_name": "HO 3/4\" X 1/2\" R-BUSH (BRASS)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 81.125,
-    "sale_rate": 100.0,
+    "purchase_rate": 90.6240005493164,
+    "sale_rate": 110.0,
     "hsn_code": "74122012",
     "unit": "Nos"
   },
@@ -76770,8 +76778,8 @@
   {
     "item_name": "HO 3/8\" ELBOW BRASS",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 82.5999984741211,
-    "sale_rate": 110.0,
+    "purchase_rate": 132.16000366210938,
+    "sale_rate": 160.0,
     "hsn_code": "74122019",
     "unit": "Nos"
   },
@@ -85568,6 +85576,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "L& T 10HP STAR DELTA",
+    "group_name": "ELECTRICALS",
+    "purchase_rate": 14863.2802734375,
+    "sale_rate": 16600.0,
+    "hsn_code": "85369010",
+    "unit": "Nos"
+  },
+  {
     "item_name": "L&KEY  BSH 14 SOCKET 1/2\"",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 144.9600067138672,
@@ -87890,7 +87906,7 @@
   {
     "item_name": "LEX 32A 4P MCB (LEXIC) S",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 1716.0899658203125,
+    "purchase_rate": 1640.8399658203125,
     "sale_rate": 1890.0,
     "hsn_code": "85361090",
     "unit": "Nos"
@@ -89426,7 +89442,7 @@
   {
     "item_name": "LT 1.4A - 2.3A RELAY (MN2) CONTACTOR",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 1968.239990234375,
+    "purchase_rate": 1935.4300537109375,
     "sale_rate": 2170.0,
     "hsn_code": "85365010",
     "unit": "Nos"
@@ -89754,8 +89770,8 @@
   {
     "item_name": "LT RELAY 4-6.5",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 1083.239990234375,
-    "sale_rate": 1190.0,
+    "purchase_rate": 1201.7099609375,
+    "sale_rate": 1350.0,
     "hsn_code": "85364900",
     "unit": "Nos"
   },
@@ -98282,8 +98298,8 @@
   {
     "item_name": "MRF EN 1LT SMK GREY (PU-GLSY-SPECTA)",
     "group_name": "PAINTS",
-    "purchase_rate": 349.75,
-    "sale_rate": 385.0,
+    "purchase_rate": 342.2349853515625,
+    "sale_rate": 380.0,
     "hsn_code": "32082090",
     "unit": "Nos"
   },
@@ -104994,8 +105010,8 @@
   {
     "item_name": "NI 3 X 12 B.NIPPLE",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 251.33999633789062,
-    "sale_rate": 280.0,
+    "purchase_rate": 261.0899963378906,
+    "sale_rate": 300.0,
     "hsn_code": "73063090",
     "unit": "Nos"
   },
@@ -105130,16 +105146,16 @@
   {
     "item_name": "NI 4\" X 12\" B.NIPPLE",
     "group_name": "PLUMBING",
-    "purchase_rate": 379.9200134277344,
-    "sale_rate": 440.0,
+    "purchase_rate": 451.5,
+    "sale_rate": 540.0,
     "hsn_code": "73063090",
     "unit": "Nos"
   },
   {
     "item_name": "NI 4\" X 6\" B.NIPPLE",
     "group_name": "PLUMBING",
-    "purchase_rate": 195.25,
-    "sale_rate": 250.0,
+    "purchase_rate": 225.75,
+    "sale_rate": 290.0,
     "hsn_code": "73063090",
     "unit": "Nos"
   },
@@ -111234,7 +111250,7 @@
   {
     "item_name": "PI 6MM & 8MM PIPE CLIP",
     "group_name": "PLUMBING",
-    "purchase_rate": 9.25,
+    "purchase_rate": 9.90999984741211,
     "sale_rate": 13.0,
     "hsn_code": "73079990",
     "unit": "Nos"
@@ -125570,8 +125586,8 @@
   {
     "item_name": "RED POWDER (GORILLA-400GM) R.V +",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 72.86499786376953,
-    "sale_rate": 85.0,
+    "purchase_rate": 63.0,
+    "sale_rate": 80.0,
     "hsn_code": "34052000",
     "unit": "Pocket"
   },
@@ -129051,7 +129067,7 @@
     "item_name": "RU 8MM RUBBER SHEET(1MTR-14.5KG)",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 74.33999633789062,
-    "sale_rate": 110.0,
+    "sale_rate": 120.0,
     "hsn_code": "40082190",
     "unit": "Kg"
   },
@@ -144954,16 +144970,16 @@
   {
     "item_name": "SS BO 20 X 60MM (BOLT)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 104.0,
-    "sale_rate": 120.0,
+    "purchase_rate": 89.79000091552734,
+    "sale_rate": 110.0,
     "hsn_code": "73181500",
     "unit": "Nos"
   },
   {
     "item_name": "SS BO 20 X 75MM (BOLT)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 87.33999633789062,
-    "sale_rate": 115.0,
+    "purchase_rate": 104.36000061035156,
+    "sale_rate": 120.0,
     "hsn_code": "73181500",
     "unit": "Nos"
   },
@@ -145970,7 +145986,7 @@
   {
     "item_name": "SS NU 20MM (NUT)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 30.020000457763672,
+    "purchase_rate": 31.1200008392334,
     "sale_rate": 42.0,
     "hsn_code": "73181600",
     "unit": "Nos"
@@ -155658,8 +155674,8 @@
   {
     "item_name": "TVS 10MM X 65MM BOLT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 10.859999656677246,
-    "sale_rate": 17.0,
+    "purchase_rate": 14.970000267028809,
+    "sale_rate": 20.0,
     "hsn_code": "73181500",
     "unit": "Nos"
   },
@@ -156922,8 +156938,8 @@
   {
     "item_name": "TVS 3/8  NYLOCK NUT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 3.930000066757202,
-    "sale_rate": 6.0,
+    "purchase_rate": 5.190000057220459,
+    "sale_rate": 8.0,
     "hsn_code": "73181600",
     "unit": "Nos"
   },
@@ -157098,8 +157114,8 @@
   {
     "item_name": "TVS 4MM X 30MM BOLT (LKEY)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 4.53000020980835,
-    "sale_rate": 8.0,
+    "purchase_rate": 5.21999979019165,
+    "sale_rate": 9.0,
     "hsn_code": "73181500",
     "unit": "Nos"
   },
@@ -157466,8 +157482,8 @@
   {
     "item_name": "TVS 6MM X 50MM BOLT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 4.670000076293945,
-    "sale_rate": 7.0,
+    "purchase_rate": 4.831999778747559,
+    "sale_rate": 8.0,
     "hsn_code": "73181500",
     "unit": "Nos"
   },
@@ -157722,7 +157738,7 @@
   {
     "item_name": "TVS 8MM X 50MM BOLT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 4.900000095367432,
+    "purchase_rate": 5.059999942779541,
     "sale_rate": 10.0,
     "hsn_code": "73181500",
     "unit": "Nos"
@@ -157730,7 +157746,7 @@
   {
     "item_name": "TVS 8MM X 50MM BOLT (L&KEY)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 7.690000057220459,
+    "purchase_rate": 7.880000114440918,
     "sale_rate": 10.0,
     "hsn_code": "73181500",
     "unit": "Nos"
@@ -157802,7 +157818,7 @@
   {
     "item_name": "TW 3\" TRALLEY WHEEL (STRAIGHT)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 177.0,
+    "purchase_rate": 159.3000030517578,
     "sale_rate": 250.0,
     "hsn_code": "83022000",
     "unit": "Nos"
@@ -157818,8 +157834,8 @@
   {
     "item_name": "TW 3\" TRALLEY WHEEL (SWIVEL+ BRAKE)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 292.04998779296875,
-    "sale_rate": 380.0,
+    "purchase_rate": 256.5299987792969,
+    "sale_rate": 360.0,
     "hsn_code": "83022000",
     "unit": "Nos"
   },
@@ -164762,7 +164778,7 @@
   {
     "item_name": "UPVC 2 1/2\" MTA (PRINCE)",
     "group_name": "PLUMBING",
-    "purchase_rate": 68.31999969482422,
+    "purchase_rate": 70.76000213623047,
     "sale_rate": 100.0,
     "hsn_code": "39174000",
     "unit": "Nos"
@@ -165882,8 +165898,8 @@
   {
     "item_name": "UPVC 4\" BALLVALVE (ASTRAL)",
     "group_name": "PLUMBING",
-    "purchase_rate": 10015.6396484375,
-    "sale_rate": 11050.0,
+    "purchase_rate": 10139.2998046875,
+    "sale_rate": 11200.0,
     "hsn_code": "84818090",
     "unit": "Nos"
   },
@@ -165922,8 +165938,8 @@
   {
     "item_name": "UPVC 4\" ELBOW (PRINCE)",
     "group_name": "PLUMBING",
-    "purchase_rate": 313.5899963378906,
-    "sale_rate": 520.0,
+    "purchase_rate": 324.79998779296875,
+    "sale_rate": 530.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -165986,8 +166002,8 @@
   {
     "item_name": "UPVC 4\" TEE (PRINCE)",
     "group_name": "PLUMBING",
-    "purchase_rate": 534.22998046875,
-    "sale_rate": 810.0,
+    "purchase_rate": 553.3099975585938,
+    "sale_rate": 800.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -175952,6 +175968,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "WE ROD 10KG (LONG BEST ARC) 3.15X450MM",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 414.4159851074219,
+    "sale_rate": 435.0,
+    "hsn_code": "83111000",
+    "unit": "Pocket"
+  },
+  {
     "item_name": "WE ROD 10KG [ NO1 ] 3.15 X 350MM",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 211.8699951171875,
@@ -178898,7 +178922,7 @@
   {
     "item_name": "WT HELTHFAUCET (WATER TEC)",
     "group_name": "PLUMBING",
-    "purchase_rate": 447.29998779296875,
+    "purchase_rate": 444.0,
     "sale_rate": 520.0,
     "hsn_code": "39249010",
     "unit": "Nos"
@@ -178906,7 +178930,7 @@
   {
     "item_name": "WT LONG BODY 1/2\" (WATER TEC)",
     "group_name": "PLUMBING",
-    "purchase_rate": 299.239990234375,
+    "purchase_rate": 284.989990234375,
     "sale_rate": 360.0,
     "hsn_code": "39172190",
     "unit": "Nos"
@@ -179050,7 +179074,7 @@
   {
     "item_name": "WT WASHING MACHINE TAP (WATER TEC)",
     "group_name": "PLUMBING",
-    "purchase_rate": 324.45001220703125,
+    "purchase_rate": 308.989990234375,
     "sale_rate": 360.0,
     "hsn_code": "39172190",
     "unit": "Nos"
