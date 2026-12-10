@@ -14450,24 +14450,24 @@
   {
     "item_name": "AS SKPS GREY-1LT (1K-EPOXY) ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 344.1470031738281,
-    "sale_rate": 360.0,
+    "purchase_rate": 348.6310119628906,
+    "sale_rate": 365.0,
     "hsn_code": "32082010",
     "unit": "Nos"
   },
   {
     "item_name": "AS SKPS GREY-20LT (1K-EPOXY) ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 5313.5400390625,
-    "sale_rate": 5600.0,
+    "purchase_rate": 6501.7998046875,
+    "sale_rate": 6845.0,
     "hsn_code": "32082090",
     "unit": "Nos"
   },
   {
     "item_name": "AS SKPS GREY-4LT (1K-EPOXY) ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 1096.3380126953125,
-    "sale_rate": 1150.0,
+    "purchase_rate": 1342.9580078125,
+    "sale_rate": 1415.0,
     "hsn_code": "32082090",
     "unit": "Nos"
   },
@@ -56066,8 +56066,8 @@
   {
     "item_name": "EPOXY PRIMER GREY-500ML (MRF)",
     "group_name": "PAINTS",
-    "purchase_rate": 287.8599853515625,
-    "sale_rate": 315.0,
+    "purchase_rate": 297.5950012207031,
+    "sale_rate": 320.0,
     "hsn_code": "32082090",
     "unit": "Nos"
   },
@@ -98250,8 +98250,8 @@
   {
     "item_name": "MRF EN 1LT MINT GREEN (PU-GLSY-SPECTA)",
     "group_name": "PAINTS",
-    "purchase_rate": 362.8399963378906,
-    "sale_rate": 390.0,
+    "purchase_rate": 368.55999755859375,
+    "sale_rate": 405.0,
     "hsn_code": "32082090",
     "unit": "Nos"
   },
