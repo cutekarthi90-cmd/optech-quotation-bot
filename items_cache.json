@@ -6530,8 +6530,8 @@
   {
     "item_name": "AS AB21G-20LT APEX (ASIAN)-K",
     "group_name": "PAINTS",
-    "purchase_rate": 6229.39990234375,
-    "sale_rate": 6560.0,
+    "purchase_rate": 6408.7568359375,
+    "sale_rate": 6745.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -9898,8 +9898,8 @@
   {
     "item_name": "AS EN 4LT AD GREY (GLSY-ENAMEL)-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 1089.6099853515625,
-    "sale_rate": 1145.0,
+    "purchase_rate": 1125.4840087890625,
+    "sale_rate": 1185.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -92794,8 +92794,8 @@
   {
     "item_name": "MA EN 1LT FR BLUE (MAXBEN)+",
     "group_name": "PAINTS",
-    "purchase_rate": 258.9949951171875,
-    "sale_rate": 290.0,
+    "purchase_rate": 267.0889892578125,
+    "sale_rate": 295.0,
     "hsn_code": "32081010",
     "unit": "Nos"
   },
@@ -93002,8 +93002,8 @@
   {
     "item_name": "MA EN 4LT FR BLUE (MAXBEN)+",
     "group_name": "PAINTS",
-    "purchase_rate": 1006.6430053710938,
-    "sale_rate": 1100.0,
+    "purchase_rate": 1039.0179443359375,
+    "sale_rate": 1140.0,
     "hsn_code": "32081010",
     "unit": "Nos"
   },
@@ -93538,8 +93538,8 @@
   {
     "item_name": "MA SK 1LTR SKPS GREY (MAXBEN)",
     "group_name": "PAINTS",
-    "purchase_rate": 188.17599487304688,
-    "sale_rate": 210.0,
+    "purchase_rate": 196.27000427246094,
+    "sale_rate": 220.0,
     "hsn_code": "32081010",
     "unit": "Nos"
   },
@@ -104058,8 +104058,8 @@
   {
     "item_name": "NC 5LTR NC THINNER (SHEENLAC) NOROO-GY-105",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 885.0,
-    "sale_rate": 960.0,
+    "purchase_rate": 1116.25,
+    "sale_rate": 1225.0,
     "hsn_code": "38140010",
     "unit": "Nos"
   },
@@ -132915,7 +132915,7 @@
     "item_name": "SC 50 X 6 STAR SCREW",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 0.5299999713897705,
-    "sale_rate": 2.0,
+    "sale_rate": 1.0,
     "hsn_code": "73181500",
     "unit": "Nos"
   },
