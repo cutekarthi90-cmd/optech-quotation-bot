@@ -9930,8 +9930,8 @@
   {
     "item_name": "AS EN 4LT BLACK (GLSY-ENAMEL)-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 1076.1600341796875,
-    "sale_rate": 1145.0,
+    "purchase_rate": 1112.031982421875,
+    "sale_rate": 1170.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -10026,8 +10026,8 @@
   {
     "item_name": "AS EN 4LT GO BROWN (GLSY-ENAMEL)-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 1076.1600341796875,
-    "sale_rate": 1130.0,
+    "purchase_rate": 1112.031982421875,
+    "sale_rate": 1170.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -120762,7 +120762,7 @@
   {
     "item_name": "PU SEALENT GUN BCG-04 (GOLDEN BULLET)-600MM",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 710.0,
+    "purchase_rate": 730.9000244140625,
     "sale_rate": 880.0,
     "hsn_code": "82055990",
     "unit": "Nos"
