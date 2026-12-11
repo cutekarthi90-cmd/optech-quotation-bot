@@ -11258,8 +11258,8 @@
   {
     "item_name": "AS HQ20N-10LT ULTIMA (ASIAN)",
     "group_name": "PAINTS",
-    "purchase_rate": 5000.0,
-    "sale_rate": 5265.0,
+    "purchase_rate": 5157.72021484375,
+    "sale_rate": 5430.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -29674,8 +29674,8 @@
   {
     "item_name": "BR EN 20LT GO YELLOW (GLSY-ENAMEL) BERGER",
     "group_name": "PAINTS",
-    "purchase_rate": 5780.0,
-    "sale_rate": 6360.0,
+    "purchase_rate": 5474.60986328125,
+    "sale_rate": 6050.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -30154,8 +30154,8 @@
   {
     "item_name": "BR PO-20LT (PU-GLSY-ENAMEL) BERGER",
     "group_name": "PAINTS",
-    "purchase_rate": 6090.0,
-    "sale_rate": 6700.0,
+    "purchase_rate": 5958.0,
+    "sale_rate": 6600.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -51676,6 +51676,22 @@
     "group_name": "PAINTS",
     "purchase_rate": 623.280029296875,
     "sale_rate": 0.0,
+    "hsn_code": "32091010",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "DU POWER FLEX 4LTR (DULUX)",
+    "group_name": "PAINTS",
+    "purchase_rate": 0.0,
+    "sale_rate": 2760.0,
+    "hsn_code": "32091010",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "DU POWERFLEX 20LTR (DULUX)",
+    "group_name": "PAINTS",
+    "purchase_rate": 0.0,
+    "sale_rate": 11550.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
