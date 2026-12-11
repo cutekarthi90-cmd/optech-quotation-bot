@@ -69818,8 +69818,8 @@
   {
     "item_name": "GLOVES (SURGICAL) SET",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 3.0,
-    "sale_rate": 7.0,
+    "purchase_rate": 6.130000114440918,
+    "sale_rate": 10.0,
     "hsn_code": "40151900",
     "unit": "Pair"
   },
@@ -70202,7 +70202,7 @@
   {
     "item_name": "GLOVES SURGERY EXAMINATION LATEX WHITE",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 300.8999938964844,
+    "purchase_rate": 306.79998779296875,
     "sale_rate": 360.0,
     "hsn_code": "40151900",
     "unit": "Box"
@@ -76458,8 +76458,8 @@
   {
     "item_name": "HO 1/4\" ELBOW (BRASS)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 51.91999816894531,
-    "sale_rate": 80.0,
+    "purchase_rate": 83.06999969482422,
+    "sale_rate": 100.0,
     "hsn_code": "74122012",
     "unit": "Nos"
   },
