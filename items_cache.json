@@ -162,8 +162,8 @@
   {
     "item_name": "1/2\" NRV (YASH) VERTICAL",
     "group_name": "PLUMBING",
-    "purchase_rate": 150.52000427246094,
-    "sale_rate": 220.0,
+    "purchase_rate": 238.0,
+    "sale_rate": 270.0,
     "hsn_code": "84818090",
     "unit": "Nos"
   },
@@ -49163,7 +49163,7 @@
     "item_name": "DR 6MM TOTEM DRILL BIT (HSS)",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 77.29000091552734,
-    "sale_rate": 100.0,
+    "sale_rate": 130.0,
     "hsn_code": "82075000",
     "unit": "Nos"
   },
@@ -66258,7 +66258,7 @@
   {
     "item_name": "GARDEN NET 12MM (ROLL-10MTR) 4FEET (MED)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 934.989990234375,
+    "purchase_rate": 980.0,
     "sale_rate": 1450.0,
     "hsn_code": "73143900",
     "unit": "Roll"
@@ -76466,8 +76466,8 @@
   {
     "item_name": "HO 1/4\" H-NIPPLE (BRASS)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 25.309999465942383,
-    "sale_rate": 40.0,
+    "purchase_rate": 28.31999969482422,
+    "sale_rate": 45.0,
     "hsn_code": "74122019",
     "unit": "Nos"
   },
@@ -76482,8 +76482,8 @@
   {
     "item_name": "HO 1/4\" TEE (BRASS)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 89.19999694824219,
-    "sale_rate": 130.0,
+    "purchase_rate": 101.94999694824219,
+    "sale_rate": 140.0,
     "hsn_code": "74122012",
     "unit": "Nos"
   },
@@ -100858,7 +100858,7 @@
   {
     "item_name": "MS 1/2\" COUPLING",
     "group_name": "PLUMBING",
-    "purchase_rate": 30.5,
+    "purchase_rate": 33.0989990234375,
     "sale_rate": 50.0,
     "hsn_code": "73079990",
     "unit": "Nos"
@@ -100866,7 +100866,7 @@
   {
     "item_name": "MS 1/2\" DUMMY (OUTER THREAD)",
     "group_name": "PLUMBING",
-    "purchase_rate": 12.979999542236328,
+    "purchase_rate": 14.270000457763672,
     "sale_rate": 35.0,
     "hsn_code": "73079990",
     "unit": "Nos"
@@ -108050,7 +108050,7 @@
   {
     "item_name": "NUT ANGLE GRINDER - 4\" SWASTIK",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 25.0,
+    "purchase_rate": 22.489999771118164,
     "sale_rate": 40.0,
     "hsn_code": "8467",
     "unit": "Nos"
@@ -115410,8 +115410,8 @@
   {
     "item_name": "PO 25SQ X 4C ALUMINIUM (POLYCAB)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 215.22000122070312,
-    "sale_rate": 240.0,
+    "purchase_rate": 219.47999572753906,
+    "sale_rate": 245.0,
     "hsn_code": "85446090",
     "unit": "Meter"
   },
@@ -140314,8 +140314,8 @@
   {
     "item_name": "SP BOX SPANNER SET 1/2\" 24PCS BAUM",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 2726.0,
-    "sale_rate": 3000.0,
+    "purchase_rate": 2763.260009765625,
+    "sale_rate": 3100.0,
     "hsn_code": "82059090",
     "unit": "Nos"
   },
@@ -165466,7 +165466,7 @@
   {
     "item_name": "UPVC 3\" MTA (PRINCE)",
     "group_name": "PLUMBING",
-    "purchase_rate": 154.35000610351562,
+    "purchase_rate": 131.64999389648438,
     "sale_rate": 190.0,
     "hsn_code": "39174000",
     "unit": "Nos"
@@ -165970,7 +165970,7 @@
   {
     "item_name": "UPVC 4\" MTA (PRINCE)",
     "group_name": "PLUMBING",
-    "purchase_rate": 173.60000610351562,
+    "purchase_rate": 179.7899932861328,
     "sale_rate": 250.0,
     "hsn_code": "39172390",
     "unit": "Nos"
@@ -174738,8 +174738,8 @@
   {
     "item_name": "WE FILLER ROD 309 1.6MM  (SUPERON) SS-MS",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 507.3999938964844,
-    "sale_rate": 630.0,
+    "purchase_rate": 483.79998779296875,
+    "sale_rate": 610.0,
     "hsn_code": "72230010",
     "unit": "Kg"
   },
