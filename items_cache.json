@@ -34698,7 +34698,7 @@
   {
     "item_name": "CHAIN 1/2\" (3MTR) NRML EXCEL",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 606.52001953125,
+    "purchase_rate": 621.3800048828125,
     "sale_rate": 870.0,
     "hsn_code": "73151100",
     "unit": "Nos"
@@ -35138,7 +35138,7 @@
   {
     "item_name": "CHAIN LINK 1\" (SINGLE)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 73.08000183105469,
+    "purchase_rate": 71.30000305175781,
     "sale_rate": 100.0,
     "hsn_code": "73151100",
     "unit": "Nos"
@@ -39066,7 +39066,7 @@
   {
     "item_name": "CORE BIT 6.5MM (SILVER BULLET)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 131.4499969482422,
+    "purchase_rate": 139.5399932861328,
     "sale_rate": 200.0,
     "hsn_code": "82075000",
     "unit": "Nos"
@@ -47050,8 +47050,8 @@
   {
     "item_name": "DR 16MM X 1.5 TAP SET HVY HSS (TOTEM)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 2259.929931640625,
-    "sale_rate": 2350.0,
+    "purchase_rate": 2332.780029296875,
+    "sale_rate": 2450.0,
     "hsn_code": "82074090",
     "unit": "Nos"
   },
@@ -47946,8 +47946,8 @@
   {
     "item_name": "DR 2MM TOTEM DRILL BIT (HSS)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 19.229999542236328,
-    "sale_rate": 30.0,
+    "purchase_rate": 27.829999923706055,
+    "sale_rate": 40.0,
     "hsn_code": "82075000",
     "unit": "Nos"
   },
@@ -48986,7 +48986,7 @@
   {
     "item_name": "DR 5MM MULTI USE BIT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 50.209999084472656,
+    "purchase_rate": 51.43000030517578,
     "sale_rate": 80.0,
     "hsn_code": "82075000",
     "unit": "Nos"
@@ -49146,7 +49146,7 @@
   {
     "item_name": "DR 6MM MULTI USE BIT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 55.560001373291016,
+    "purchase_rate": 56.9109992980957,
     "sale_rate": 90.0,
     "hsn_code": "82075000",
     "unit": "Nos"
@@ -49218,7 +49218,7 @@
   {
     "item_name": "DR 6MM X 1 CST TAP SET (TOTEM)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 200.7100067138672,
+    "purchase_rate": 209.55999755859375,
     "sale_rate": 240.0,
     "hsn_code": "82075000",
     "unit": "Nos"
@@ -120747,7 +120747,7 @@
     "item_name": "PU SEALENT GUN BCG-04 (GOLDEN BULLET)-600MM",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 710.0,
-    "sale_rate": 850.0,
+    "sale_rate": 880.0,
     "hsn_code": "82055990",
     "unit": "Nos"
   },
@@ -139298,7 +139298,7 @@
   {
     "item_name": "SP 22NO IMPACT DEEP SOCKET 1/2\" TAPARIA",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 179.97000122070312,
+    "purchase_rate": 190.60000610351562,
     "sale_rate": 270.0,
     "hsn_code": "82042000",
     "unit": "Nos"
@@ -144234,8 +144234,8 @@
   {
     "item_name": "SS 75MM HOLESAW (BULLET)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 692.4000244140625,
-    "sale_rate": 810.0,
+    "purchase_rate": 838.8599853515625,
+    "sale_rate": 940.0,
     "hsn_code": "82075000",
     "unit": "Nos"
   },
@@ -148506,8 +148506,8 @@
   {
     "item_name": "SU RUBBER SUTHIYAL 50MM",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 139.60000610351562,
-    "sale_rate": 170.0,
+    "purchase_rate": 175.25999450683594,
+    "sale_rate": 200.0,
     "hsn_code": "82052000",
     "unit": "Nos"
   },
@@ -163840,6 +163840,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "UPVC 1 1/4 Y STAINER",
+    "group_name": "PLUMBING",
+    "purchase_rate": 1473.5799560546875,
+    "sale_rate": 1700.0,
+    "hsn_code": "39172390",
+    "unit": "Nos"
+  },
+  {
     "item_name": "UPVC 1 1/4\" BALL VALVE (ASHIRVAD)",
     "group_name": "PLUMBING",
     "purchase_rate": 428.2900085449219,
@@ -171386,8 +171394,8 @@
   {
     "item_name": "VP 10 X 2B PULLEY",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 1118.6400146484375,
-    "sale_rate": 1230.0,
+    "purchase_rate": 1159.699951171875,
+    "sale_rate": 1300.0,
     "hsn_code": "84835090",
     "unit": "Nos"
   },
@@ -173701,14 +173709,6 @@
     "purchase_rate": 1260.1810302734375,
     "sale_rate": 1490.0,
     "hsn_code": "84818030",
-    "unit": "Nos"
-  },
-  {
-    "item_name": "WATER FILTER 11/4\" UPVC",
-    "group_name": "PLUMBING",
-    "purchase_rate": 1473.5799560546875,
-    "sale_rate": 1700.0,
-    "hsn_code": "39172390",
     "unit": "Nos"
   },
   {
