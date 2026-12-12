@@ -6314,8 +6314,8 @@
   {
     "item_name": "AS 5KG PATTI AGRILIC (PASTE)+",
     "group_name": "PAINTS",
-    "purchase_rate": 385.6199951171875,
-    "sale_rate": 400.0,
+    "purchase_rate": 391.22900390625,
+    "sale_rate": 410.0,
     "hsn_code": "32141000",
     "unit": "Nos"
   },
@@ -6722,8 +6722,8 @@
   {
     "item_name": "AS AC2G-10LT ACE EML (ASIAN) K",
     "group_name": "PAINTS",
-    "purchase_rate": 1996.5,
-    "sale_rate": 2100.0,
+    "purchase_rate": 2052.551025390625,
+    "sale_rate": 2160.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -7610,8 +7610,8 @@
   {
     "item_name": "AS AV2-20LT APEX ADV (ASIAN) K",
     "group_name": "PAINTS",
-    "purchase_rate": 6356.06982421875,
-    "sale_rate": 6690.0,
+    "purchase_rate": 6535.43017578125,
+    "sale_rate": 6880.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
