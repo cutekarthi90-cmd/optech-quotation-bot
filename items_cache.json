@@ -5858,8 +5858,8 @@
   {
     "item_name": "AS 200ML ALUMINIYUM PAINT (ASIAN) 3MANGOS",
     "group_name": "PAINTS",
-    "purchase_rate": 82.94999694824219,
-    "sale_rate": 90.0,
+    "purchase_rate": 92.48300170898438,
+    "sale_rate": 100.0,
     "hsn_code": "32089090",
     "unit": "Nos"
   },
@@ -6346,8 +6346,8 @@
   {
     "item_name": "AS AB11S-1LT APEX (ASIAN)+",
     "group_name": "PAINTS",
-    "purchase_rate": 349.75,
-    "sale_rate": 370.0,
+    "purchase_rate": 358.7200012207031,
+    "sale_rate": 380.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -6930,8 +6930,8 @@
   {
     "item_name": "AS ACE 4LT WHITE (ASIAN) NRML+",
     "group_name": "PAINTS",
-    "purchase_rate": 827.2999877929688,
-    "sale_rate": 870.0,
+    "purchase_rate": 849.718017578125,
+    "sale_rate": 895.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -9114,8 +9114,8 @@
   {
     "item_name": "AS EN 1LT BB WHITE (GLSY-ENAMEL)-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 307.1499938964844,
-    "sale_rate": 325.0,
+    "purchase_rate": 316.12200927734375,
+    "sale_rate": 335.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -9394,16 +9394,16 @@
   {
     "item_name": "AS EN 1LT SMK GREY (GLSY-ENAMEL)-ASIAN+",
     "group_name": "PAINTS",
-    "purchase_rate": 280.25,
-    "sale_rate": 295.0,
+    "purchase_rate": 289.2179870605469,
+    "sale_rate": 305.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
   {
     "item_name": "AS EN 1LT TK BROWN (GLSY-ENAMEL)-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 280.25,
-    "sale_rate": 295.0,
+    "purchase_rate": 289.2179870605469,
+    "sale_rate": 305.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -11170,8 +11170,8 @@
   {
     "item_name": "AS HQ16-1LT ULTIMA (ASIAN)+",
     "group_name": "PAINTS",
-    "purchase_rate": 688.2899780273438,
-    "sale_rate": 725.0,
+    "purchase_rate": 703.9879760742188,
+    "sale_rate": 740.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -13826,8 +13826,8 @@
   {
     "item_name": "AS RS 1LT PHIROZI (GLSY-ENAMEL)-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 282.49200439453125,
-    "sale_rate": 300.0,
+    "purchase_rate": 297.06500244140625,
+    "sale_rate": 310.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -13876,6 +13876,14 @@
     "group_name": "PAINTS",
     "purchase_rate": 1114.2740478515625,
     "sale_rate": 1170.0,
+    "hsn_code": "32089021",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "AS RS 4LT PHIROZI (GLSY-ENAMEL)-ASIAN",
+    "group_name": "PAINTS",
+    "purchase_rate": 1159.114013671875,
+    "sale_rate": 1220.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -14258,8 +14266,8 @@
   {
     "item_name": "AS SE-20-4LT (SATIN-ENAMEL) ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 1189.3809814453125,
-    "sale_rate": 1250.0,
+    "purchase_rate": 1234.220947265625,
+    "sale_rate": 1300.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -56680,6 +56688,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "EPOXY SM GREY 4LTR (ASIAN) - 2 PACK",
+    "group_name": "PAINTS",
+    "purchase_rate": 1159.114013671875,
+    "sale_rate": 1350.0,
+    "hsn_code": "32089090",
+    "unit": "Nos"
+  },
+  {
     "item_name": "EPOXY SM GREY 4LTR (ASIAN) 0246 +",
     "group_name": "PAINTS",
     "purchase_rate": 1845.52001953125,
@@ -56938,8 +56954,8 @@
   {
     "item_name": "EPOXY WHITE 4LTR (ASIAN)+",
     "group_name": "PAINTS",
-    "purchase_rate": 1771.698974609375,
-    "sale_rate": 1925.0,
+    "purchase_rate": 1797.7540283203125,
+    "sale_rate": 1960.0,
     "hsn_code": "32089090",
     "unit": "Nos"
   },
@@ -78515,7 +78531,7 @@
     "item_name": "I/C WHITE BASIN (HINDUSTAN)",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 380.0,
-    "sale_rate": 520.0,
+    "sale_rate": 700.0,
     "hsn_code": "69101000",
     "unit": "Nos"
   },
@@ -97082,16 +97098,16 @@
   {
     "item_name": "MRF 3-BASE-MTL CT-1LT (GLSY)",
     "group_name": "PAINTS",
-    "purchase_rate": 793.2100219726562,
-    "sale_rate": 875.0,
+    "purchase_rate": 804.6500244140625,
+    "sale_rate": 885.115,
     "hsn_code": "32082090",
     "unit": "Nos"
   },
   {
     "item_name": "MRF 3-BASE-MTL CT-4LT (GLSY)",
     "group_name": "PAINTS",
-    "purchase_rate": 3117.0,
-    "sale_rate": 3430.0,
+    "purchase_rate": 3162.530029296875,
+    "sale_rate": 3478.783,
     "hsn_code": "32082090",
     "unit": "Nos"
   },
