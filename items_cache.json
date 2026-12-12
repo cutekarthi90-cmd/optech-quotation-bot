@@ -19946,7 +19946,7 @@
   {
     "item_name": "BA 21/2 PVC BALLVALVE (KUSHAL)",
     "group_name": "PLUMBING",
-    "purchase_rate": 194.38999938964844,
+    "purchase_rate": 208.39999389648438,
     "sale_rate": 380.0,
     "hsn_code": "39174000",
     "unit": "Nos"
@@ -20010,7 +20010,7 @@
   {
     "item_name": "BA 3\" PVC BALLVALVE (KUSHAL)",
     "group_name": "PLUMBING",
-    "purchase_rate": 299.9700012207031,
+    "purchase_rate": 319.6000061035156,
     "sale_rate": 470.0,
     "hsn_code": "39174000",
     "unit": "Nos"
@@ -24618,7 +24618,7 @@
   {
     "item_name": "BO 1 1/2 X 3/8 BOLT (CIPL)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 126.0,
+    "purchase_rate": 112.0,
     "sale_rate": 135.0,
     "hsn_code": "73181500",
     "unit": "Kg"
@@ -25330,8 +25330,8 @@
   {
     "item_name": "BO 2 X 5/8TH BOLT (GI)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 122.0,
-    "sale_rate": 135.0,
+    "purchase_rate": 124.0,
+    "sale_rate": 140.0,
     "hsn_code": "73181500",
     "unit": "Kg"
   },
@@ -25506,8 +25506,8 @@
   {
     "item_name": "BO 3 1/2 X 5/8 BOLT (GI)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 122.0,
-    "sale_rate": 135.0,
+    "purchase_rate": 124.0,
+    "sale_rate": 140.0,
     "hsn_code": "73181500",
     "unit": "Kg"
   },
@@ -25626,8 +25626,8 @@
   {
     "item_name": "BO 3 X 5/8 BOLT (GI)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 116.01000213623047,
-    "sale_rate": 128.0,
+    "purchase_rate": 124.0,
+    "sale_rate": 140.0,
     "hsn_code": "73181500",
     "unit": "Kg"
   },
@@ -25650,8 +25650,8 @@
   {
     "item_name": "BO 3/4 X 1/4 BOLT (GI)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 124.0,
-    "sale_rate": 145.0,
+    "purchase_rate": 138.0,
+    "sale_rate": 155.0,
     "hsn_code": "73181500",
     "unit": "Kg"
   },
@@ -25786,7 +25786,7 @@
   {
     "item_name": "BO 4 X 5/8 BOLT (GI)+",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 122.0,
+    "purchase_rate": 124.0,
     "sale_rate": 140.0,
     "hsn_code": "73181500",
     "unit": "Kg"
@@ -74826,7 +74826,7 @@
   {
     "item_name": "HEAD LAMP ANDSLITE",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 375.0,
+    "purchase_rate": 395.0,
     "sale_rate": 480.0,
     "hsn_code": "85122010",
     "unit": "Nos"
@@ -107682,7 +107682,7 @@
   {
     "item_name": "NU 1\" DF NUT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 140.0,
+    "purchase_rate": 138.0,
     "sale_rate": 160.0,
     "hsn_code": "73181600",
     "unit": "Kg"
@@ -107994,7 +107994,7 @@
   {
     "item_name": "NU 5/8 NUT (GI)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 132.0,
+    "purchase_rate": 130.0,
     "sale_rate": 147.0,
     "hsn_code": "73181600",
     "unit": "Kg"
@@ -136994,7 +136994,7 @@
   {
     "item_name": "SHEET METAL (0.25MM) (170GM/SQFEET)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 22.5,
+    "purchase_rate": 23.02199935913086,
     "sale_rate": 27.0,
     "hsn_code": "72104100",
     "unit": "SqrFeet"
@@ -149682,8 +149682,8 @@
   {
     "item_name": "TA 30MTR FREEMENS TAPE (FIBER)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 326.55999755859375,
-    "sale_rate": 400.0,
+    "purchase_rate": 343.0,
+    "sale_rate": 420.0,
     "hsn_code": "90178010",
     "unit": "Nos"
   },
@@ -164538,8 +164538,8 @@
   {
     "item_name": "UPVC 1/2\" BEND (ASHIRVAD)",
     "group_name": "PLUMBING",
-    "purchase_rate": 17.520000457763672,
-    "sale_rate": 25.0,
+    "purchase_rate": 23.0,
+    "sale_rate": 30.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -165682,8 +165682,8 @@
   {
     "item_name": "UPVC 3/4\" CLAMP (ASHIRVAD)",
     "group_name": "PLUMBING",
-    "purchase_rate": 14.649999618530273,
-    "sale_rate": 18.0,
+    "purchase_rate": 15.470000267028809,
+    "sale_rate": 19.0,
     "hsn_code": "83089099",
     "unit": "Nos"
   },
@@ -172642,7 +172642,7 @@
   {
     "item_name": "WA 1/2\" WASER (MS)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 110.0,
+    "purchase_rate": 108.0,
     "sale_rate": 125.0,
     "hsn_code": "73182100",
     "unit": "Kg"
@@ -172874,8 +172874,8 @@
   {
     "item_name": "WA 3/4\" WASER (GI)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 114.0,
-    "sale_rate": 130.0,
+    "purchase_rate": 129.0,
+    "sale_rate": 145.0,
     "hsn_code": "73181500",
     "unit": "Kg"
   },
@@ -172986,8 +172986,8 @@
   {
     "item_name": "WA 5/8\" WASER (GI)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 118.0,
-    "sale_rate": 135.0,
+    "purchase_rate": 129.0,
+    "sale_rate": 145.0,
     "hsn_code": "73182100",
     "unit": "Kg"
   },
@@ -173714,7 +173714,7 @@
   {
     "item_name": "WATER FILTER 1\" UPVC",
     "group_name": "PLUMBING",
-    "purchase_rate": 864.3200073242188,
+    "purchase_rate": 740.0,
     "sale_rate": 1000.0,
     "hsn_code": "39172390",
     "unit": "Nos"
@@ -175410,7 +175410,7 @@
   {
     "item_name": "WE NOZZLE 6NO (CERAMIC NOZZLE IMPORTED TYPE)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 33.040000915527344,
+    "purchase_rate": 26.0,
     "sale_rate": 50.0,
     "hsn_code": "85159000",
     "unit": "Nos"
@@ -175874,7 +175874,7 @@
   {
     "item_name": "WE ROD (C.I) MACHINABLE 10KG-PKT-1KG",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 1630.760009765625,
+    "purchase_rate": 1510.0,
     "sale_rate": 1800.0,
     "hsn_code": "83111000",
     "unit": "Kg"
