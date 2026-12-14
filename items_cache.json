@@ -52208,14 +52208,6 @@
     "unit": "Nos"
   },
   {
-    "item_name": "DUCO MILKY WHITE 1LTR",
-    "group_name": "PAINTS",
-    "purchase_rate": 695.0,
-    "sale_rate": 765.0,
-    "hsn_code": "32089021",
-    "unit": "Nos"
-  },
-  {
     "item_name": "DUCO OX.BLUE-1LT",
     "group_name": "PAINTS",
     "purchase_rate": 850.0,
@@ -52312,22 +52304,6 @@
     "unit": "Nos"
   },
   {
-    "item_name": "DUCO REGENT WHITE 1LTR",
-    "group_name": "PAINTS",
-    "purchase_rate": 552.0,
-    "sale_rate": 610.0,
-    "hsn_code": "32089021",
-    "unit": "Nos"
-  },
-  {
-    "item_name": "DUCO REGENT WHITE 4LTR",
-    "group_name": "PAINTS",
-    "purchase_rate": 1850.77001953125,
-    "sale_rate": 2050.0,
-    "hsn_code": "32089021",
-    "unit": "Nos"
-  },
-  {
     "item_name": "DUCO SATELITE BLUE GREY 1LT (03-9384)",
     "group_name": "PAINTS",
     "purchase_rate": 771.25,
@@ -52380,6 +52356,30 @@
     "group_name": "PAINTS",
     "purchase_rate": 771.25,
     "sale_rate": 850.0,
+    "hsn_code": "32089021",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "DUCO WHITE 1LTR (MILKY)",
+    "group_name": "PAINTS",
+    "purchase_rate": 695.0,
+    "sale_rate": 765.0,
+    "hsn_code": "32089021",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "DUCO WHITE 1LTR (REGENT)",
+    "group_name": "PAINTS",
+    "purchase_rate": 552.0,
+    "sale_rate": 610.0,
+    "hsn_code": "32089021",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "DUCO WHITE 4LTR (REGENT)",
+    "group_name": "PAINTS",
+    "purchase_rate": 1850.77001953125,
+    "sale_rate": 2050.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -66523,7 +66523,7 @@
     "item_name": "GASKET 2\" METALLIC",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 42.150001525878906,
-    "sale_rate": 45.0,
+    "sale_rate": 60.0,
     "hsn_code": "68129922",
     "unit": "Nos"
   },
@@ -83563,7 +83563,7 @@
     "item_name": "KU 1 SQ X 2 CORE (KUNDAN) MTR",
     "group_name": "ELECTRICALS",
     "purchase_rate": 46.790000915527344,
-    "sale_rate": 51.0,
+    "sale_rate": 46.0,
     "hsn_code": "85446020",
     "unit": "Meter"
   },
@@ -83571,7 +83571,7 @@
     "item_name": "KU 1 SQ X 2 CORE (KUNDAN) ROLL 100MTR",
     "group_name": "ELECTRICALS",
     "purchase_rate": 4561.0,
-    "sale_rate": 4900.0,
+    "sale_rate": 4600.0,
     "hsn_code": "85446020",
     "unit": "Roll"
   },
@@ -83579,7 +83579,7 @@
     "item_name": "KU 1.5 SQ X 2 CORE (KUNDAN) MTR",
     "group_name": "ELECTRICALS",
     "purchase_rate": 63.47999954223633,
-    "sale_rate": 67.0,
+    "sale_rate": 62.5,
     "hsn_code": "85446020",
     "unit": "Meter"
   },
@@ -83587,7 +83587,7 @@
     "item_name": "KU 1.5 SQ X 2 CORE (KUNDAN) ROLL-100MTR",
     "group_name": "ELECTRICALS",
     "purchase_rate": 6188.27001953125,
-    "sale_rate": 6670.0,
+    "sale_rate": 6250.0,
     "hsn_code": "85446020",
     "unit": "Roll"
   },
@@ -83595,7 +83595,7 @@
     "item_name": "KU 1.5 SQ X 3 CORE (KUNDAN) MTR",
     "group_name": "ELECTRICALS",
     "purchase_rate": 88.3499984741211,
-    "sale_rate": 93.0,
+    "sale_rate": 89.5,
     "hsn_code": "85446020",
     "unit": "Meter"
   },
@@ -83603,7 +83603,7 @@
     "item_name": "KU 1.5 SQ X 3CORE (KUNDAN) ROLL 100MTR",
     "group_name": "ELECTRICALS",
     "purchase_rate": 8835.2998046875,
-    "sale_rate": 9500.0,
+    "sale_rate": 8950.0,
     "hsn_code": "85446020",
     "unit": "Roll"
   },
@@ -83611,7 +83611,7 @@
     "item_name": "KU 1.5 SQ X 4CORE (KUNDAN) ROLL 100MTR",
     "group_name": "ELECTRICALS",
     "purchase_rate": 11576.8603515625,
-    "sale_rate": 12500.0,
+    "sale_rate": 11630.0,
     "hsn_code": "85446020",
     "unit": "COIL"
   },
@@ -83627,7 +83627,7 @@
     "item_name": "KU 1.5SQ X 4C (KUNDAN) MTR",
     "group_name": "ELECTRICALS",
     "purchase_rate": 115.76000213623047,
-    "sale_rate": 122.0,
+    "sale_rate": 117.0,
     "hsn_code": "85446020",
     "unit": "Meter"
   },
@@ -83755,7 +83755,7 @@
     "item_name": "KU 1SQ X 3CORE (KUNDAN) MTR",
     "group_name": "ELECTRICALS",
     "purchase_rate": 65.0199966430664,
-    "sale_rate": 72.0,
+    "sale_rate": 65.5,
     "hsn_code": "85446020",
     "unit": "Meter"
   },
@@ -83763,7 +83763,7 @@
     "item_name": "KU 1SQ X 3CORE (KUNDAN) ROLL-100MTR",
     "group_name": "ELECTRICALS",
     "purchase_rate": 6502.6201171875,
-    "sale_rate": 6830.0,
+    "sale_rate": 6550.0,
     "hsn_code": "85446020",
     "unit": "COIL"
   },
@@ -83779,7 +83779,7 @@
     "item_name": "KU 1SQ X 4C (KUNDAN) MTR",
     "group_name": "ELECTRICALS",
     "purchase_rate": 84.06999969482422,
-    "sale_rate": 93.0,
+    "sale_rate": 90.0,
     "hsn_code": "85446020",
     "unit": "Meter"
   },
@@ -83795,7 +83795,7 @@
     "item_name": "KU 2.5 SQ X 2 CORE (KUNDAN) MTR",
     "group_name": "ELECTRICALS",
     "purchase_rate": 106.33999633789062,
-    "sale_rate": 116.0,
+    "sale_rate": 104.0,
     "hsn_code": "85446020",
     "unit": "Meter"
   },
@@ -83803,7 +83803,7 @@
     "item_name": "KU 2.5 SQ X 2 CORE (KUNDAN) ROLL 100MTR",
     "group_name": "ELECTRICALS",
     "purchase_rate": 10362.5,
-    "sale_rate": 11000.0,
+    "sale_rate": 10400.0,
     "hsn_code": "85446020",
     "unit": "Roll"
   },
@@ -83811,7 +83811,7 @@
     "item_name": "KU 2.5 SQ X 3 CORE (KUNDAN) MTR",
     "group_name": "ELECTRICALS",
     "purchase_rate": 145.75999450683594,
-    "sale_rate": 153.0,
+    "sale_rate": 146.0,
     "hsn_code": "85446020",
     "unit": "Meter"
   },
@@ -83819,7 +83819,7 @@
     "item_name": "KU 2.5 SQ X 3 CORE (KUNDAN) ROLL 100MTR",
     "group_name": "ELECTRICALS",
     "purchase_rate": 14209.5595703125,
-    "sale_rate": 15310.0,
+    "sale_rate": 14300.0,
     "hsn_code": "85446020",
     "unit": "Roll"
   },
@@ -83931,7 +83931,7 @@
     "item_name": "KU 4SQ X 2 CORE (KUNDAN) MTR",
     "group_name": "ELECTRICALS",
     "purchase_rate": 162.1699981689453,
-    "sale_rate": 178.0,
+    "sale_rate": 164.0,
     "hsn_code": "85446020",
     "unit": "Meter"
   },
@@ -83939,7 +83939,7 @@
     "item_name": "KU 4SQ X 2 CORE (KUNDAN) ROLL 100MTR",
     "group_name": "ELECTRICALS",
     "purchase_rate": 16217.0,
-    "sale_rate": 17100.0,
+    "sale_rate": 16350.0,
     "hsn_code": "85446020",
     "unit": "Nos"
   },
@@ -83947,7 +83947,7 @@
     "item_name": "KU 4SQ X 3 CORE (KUNDAN) MTR",
     "group_name": "ELECTRICALS",
     "purchase_rate": 218.67999267578125,
-    "sale_rate": 250.0,
+    "sale_rate": 234.0,
     "hsn_code": "85446020",
     "unit": "Meter"
   },
@@ -83955,15 +83955,15 @@
     "item_name": "KU 4SQ X 3 CORE (KUNDAN) ROLL 100MTR",
     "group_name": "ELECTRICALS",
     "purchase_rate": 23231.25,
-    "sale_rate": 24400.0,
+    "sale_rate": 23300.0,
     "hsn_code": "85446020",
     "unit": "Roll"
   },
   {
     "item_name": "KU 4SQ X 4CORE ROUND CABLE (KUNDAN) 100MTR-ROLL",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 31254.12890625,
-    "sale_rate": 32850.0,
+    "purchase_rate": 31254.130859375,
+    "sale_rate": 31350.0,
     "hsn_code": "85446020",
     "unit": "Roll"
   },
@@ -83971,7 +83971,7 @@
     "item_name": "KU 4SQ X 4CORE ROUND CABLE (KUNDAN) MTR",
     "group_name": "ELECTRICALS",
     "purchase_rate": 312.5400085449219,
-    "sale_rate": 345.0,
+    "sale_rate": 314.0,
     "hsn_code": "85446020",
     "unit": "Meter"
   },
@@ -84011,7 +84011,7 @@
     "item_name": "KU 6 SQ X 4CORE (KUNDAN) MTR",
     "group_name": "ELECTRICALS",
     "purchase_rate": 477.29998779296875,
-    "sale_rate": 525.0,
+    "sale_rate": 479.0,
     "hsn_code": "85446020",
     "unit": "Meter"
   },
@@ -84019,7 +84019,7 @@
     "item_name": "KU 6 SQ X 4CORE (KUNDAN) ROLL",
     "group_name": "ELECTRICALS",
     "purchase_rate": 47730.51953125,
-    "sale_rate": 50120.0,
+    "sale_rate": 47850.0,
     "hsn_code": "85446020",
     "unit": "Roll"
   },
@@ -144707,7 +144707,7 @@
     "item_name": "SS BO 12 X 75MM (BOLT)",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 26.489999771118164,
-    "sale_rate": 45.0,
+    "sale_rate": 34.0,
     "hsn_code": "73181500",
     "unit": "Nos"
   },
