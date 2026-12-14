@@ -9394,8 +9394,8 @@
   {
     "item_name": "AS EN 1LT SMK GREY (GLSY-ENAMEL)-ASIAN+",
     "group_name": "PAINTS",
-    "purchase_rate": 289.2179870605469,
-    "sale_rate": 305.0,
+    "purchase_rate": 350.87298583984375,
+    "sale_rate": 370.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -15434,8 +15434,8 @@
   {
     "item_name": "AS TRAC 4LT WHITE-SPARC (NRML) ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 447.27899169921875,
-    "sale_rate": 470.0,
+    "purchase_rate": 469.6990051269531,
+    "sale_rate": 495.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -18981,6 +18981,14 @@
     "purchase_rate": 0.0,
     "sale_rate": 0.0,
     "hsn_code": "",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "AUTO START",
+    "group_name": "ELECTRICALS",
+    "purchase_rate": 743.4000244140625,
+    "sale_rate": 850.0,
+    "hsn_code": "85363000",
     "unit": "Nos"
   },
   {
@@ -33410,8 +33418,8 @@
   {
     "item_name": "CE 2\" 65MTR CELLO TAPE (PS)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 36.380001068115234,
-    "sale_rate": 50.0,
+    "purchase_rate": 47.52000045776367,
+    "sale_rate": 60.0,
     "hsn_code": "39199090",
     "unit": "Nos"
   },
@@ -42026,7 +42034,7 @@
   {
     "item_name": "CRACK X PASTE 1KG (DR FIX IT)",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 365.5379943847656,
+    "purchase_rate": 383.82000732421875,
     "sale_rate": 420.0,
     "hsn_code": "32141000",
     "unit": "Kg"
@@ -43490,8 +43498,8 @@
   {
     "item_name": "DAMP GUARD 1KG (DR FIX IT)",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 506.8500061035156,
-    "sale_rate": 560.0,
+    "purchase_rate": 532.197998046875,
+    "sale_rate": 585.0,
     "hsn_code": "32141000",
     "unit": "Kg"
   },
@@ -89490,8 +89498,8 @@
   {
     "item_name": "LT 100A MCCB 4POLE",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 2786.679931640625,
-    "sale_rate": 3080.0,
+    "purchase_rate": 3706.969970703125,
+    "sale_rate": 4200.0,
     "hsn_code": "85362030",
     "unit": "Nos"
   },
@@ -89682,8 +89690,8 @@
   {
     "item_name": "LT 9A MNX  CONTACTOR",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 771.719970703125,
-    "sale_rate": 880.0,
+    "purchase_rate": 1079.1099853515625,
+    "sale_rate": 1200.0,
     "hsn_code": "85365010",
     "unit": "Nos"
   },
@@ -120290,7 +120298,7 @@
   {
     "item_name": "PR AUTO START WITH PREVENTER",
     "group_name": "PLUMBING",
-    "purchase_rate": 944.0,
+    "purchase_rate": 925.0,
     "sale_rate": 1050.0,
     "hsn_code": "85044090",
     "unit": "Nos"
@@ -148586,7 +148594,7 @@
   {
     "item_name": "SUB METER SINGLE PHASE",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 531.0,
+    "purchase_rate": 483.79998779296875,
     "sale_rate": 600.0,
     "hsn_code": "90289010",
     "unit": "Nos"
@@ -148845,6 +148853,22 @@
     "purchase_rate": 276.20001220703125,
     "sale_rate": 330.0,
     "hsn_code": "320910",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "SURGE PROTECTOR 1 PHASE",
+    "group_name": "ELECTRICALS",
+    "purchase_rate": 1180.0,
+    "sale_rate": 1350.0,
+    "hsn_code": "85363000",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "SURGE PROTECTOR 3 PHASE",
+    "group_name": "ELECTRICALS",
+    "purchase_rate": 2643.199951171875,
+    "sale_rate": 3050.0,
+    "hsn_code": "85363000",
     "unit": "Nos"
   },
   {
