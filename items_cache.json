@@ -21970,8 +21970,8 @@
   {
     "item_name": "BENCH VICE 4 X 4 1/2 SINGLE RIB (JP)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 2270.199951171875,
-    "sale_rate": 2650.0,
+    "purchase_rate": 2352.75,
+    "sale_rate": 2680.0,
     "hsn_code": "90230090",
     "unit": "Nos"
   },
@@ -37018,7 +37018,7 @@
   {
     "item_name": "CO 10MFD CONDENSOR (HAVELLS)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 57.0,
+    "purchase_rate": 58.0,
     "sale_rate": 90.0,
     "hsn_code": "85322100",
     "unit": "Nos"
@@ -38426,7 +38426,7 @@
   {
     "item_name": "CORE BIT  6.5MM (BULLET)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 231.6999969482422,
+    "purchase_rate": 235.77000427246094,
     "sale_rate": 310.0,
     "hsn_code": "82079090",
     "unit": "Nos"
@@ -47026,8 +47026,8 @@
   {
     "item_name": "DR 16MM TOTEM DRILL BIT (HSS)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 816.9219970703125,
-    "sale_rate": 950.0,
+    "purchase_rate": 1135.5400390625,
+    "sale_rate": 1250.0,
     "hsn_code": "82075000",
     "unit": "Nos"
   },
@@ -55562,8 +55562,8 @@
   {
     "item_name": "EPOXY GOLDEN YELLOW 4LTR (ASIAN) NRML-PPG",
     "group_name": "PAINTS",
-    "purchase_rate": 1981.219970703125,
-    "sale_rate": 2150.0,
+    "purchase_rate": 2007.2740478515625,
+    "sale_rate": 2180.0,
     "hsn_code": "32089090",
     "unit": "Nos"
   },
@@ -63714,7 +63714,7 @@
   {
     "item_name": "FOOT VALVE 1 1/2\" (GK) PVC-FLAP",
     "group_name": "PLUMBING",
-    "purchase_rate": 39.040000915527344,
+    "purchase_rate": 38.5,
     "sale_rate": 80.0,
     "hsn_code": "39174000",
     "unit": "Nos"
@@ -63778,7 +63778,7 @@
   {
     "item_name": "FOOT VALVE 1\" (DIANA)",
     "group_name": "PLUMBING",
-    "purchase_rate": 73.83999633789062,
+    "purchase_rate": 72.80000305175781,
     "sale_rate": 100.0,
     "hsn_code": "84811000",
     "unit": "Nos"
@@ -63930,8 +63930,8 @@
   {
     "item_name": "FOOT VALVE 3\" (PRASANT) PVC",
     "group_name": "PLUMBING",
-    "purchase_rate": 228.1999969482422,
-    "sale_rate": 300.0,
+    "purchase_rate": 292.6000061035156,
+    "sale_rate": 350.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
@@ -73538,8 +73538,8 @@
   {
     "item_name": "HA AC BOX (HAVELLS)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 560.0,
-    "sale_rate": 700.0,
+    "purchase_rate": 650.0,
+    "sale_rate": 720.0,
     "hsn_code": "85362030",
     "unit": "Nos"
   },
@@ -144258,8 +144258,8 @@
   {
     "item_name": "SS 70MM HOLESAW (BULLET)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 634.2999877929688,
-    "sale_rate": 700.0,
+    "purchase_rate": 754.0999755859375,
+    "sale_rate": 850.0,
     "hsn_code": "82075000",
     "unit": "Nos"
   },
@@ -158138,10 +158138,10 @@
   {
     "item_name": "U BOLT 2 1/2\"",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 140.0,
-    "sale_rate": 190.0,
+    "purchase_rate": 16.09000015258789,
+    "sale_rate": 25.0,
     "hsn_code": "73181500",
-    "unit": "Kg"
+    "unit": "Nos"
   },
   {
     "item_name": "U BOLT 2\"",
@@ -173618,7 +173618,7 @@
   {
     "item_name": "WASTE COUPLING 1 1/4\" X 4\" (AMSAR)",
     "group_name": "PLUMBING",
-    "purchase_rate": 122.11000061035156,
+    "purchase_rate": 116.9000015258789,
     "sale_rate": 150.0,
     "hsn_code": "73241000",
     "unit": "Nos"
