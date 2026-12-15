@@ -32850,8 +32850,8 @@
   {
     "item_name": "CAR WASER BT-1000 (210BAR) BTALI",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 5157.77978515625,
-    "sale_rate": 5650.0,
+    "purchase_rate": 5258.0,
+    "sale_rate": 5800.0,
     "hsn_code": "84243000",
     "unit": "Nos"
   },
@@ -92616,14 +92616,6 @@
     "unit": "Nos"
   },
   {
-    "item_name": "MA DRILLING MACHINE 2-26 BLUE (BULLET )",
-    "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 2821.31005859375,
-    "sale_rate": 3600.0,
-    "hsn_code": "84671110",
-    "unit": "Nos"
-  },
-  {
     "item_name": "MA DRILLING MACHINE 2-26 GREEN (BULLET",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 2656.56005859375,
@@ -92637,6 +92629,14 @@
     "purchase_rate": 13263.0,
     "sale_rate": 15400.0,
     "hsn_code": "84672100",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "MA DRILLING MACHINE 2-262 BLUE (BULLET )",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 2821.31005859375,
+    "sale_rate": 3600.0,
+    "hsn_code": "84671110",
     "unit": "Nos"
   },
   {
@@ -143066,7 +143066,7 @@
   {
     "item_name": "SS 1/2\" X 3\" B.NIPPLE",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 85.66000366210938,
+    "purchase_rate": 62.29999923706055,
     "sale_rate": 100.0,
     "hsn_code": "73072900",
     "unit": "Nos"
@@ -153690,7 +153690,7 @@
   {
     "item_name": "THREAD ROD 6MM 1MTR (GI)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 118.0,
+    "purchase_rate": 123.9000015258789,
     "sale_rate": 145.0,
     "hsn_code": "73181900",
     "unit": "Kg"
