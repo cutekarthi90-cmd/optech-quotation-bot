@@ -69604,7 +69604,7 @@
     "group_name": "ELECTRICALS",
     "purchase_rate": 485.0,
     "sale_rate": 690.0,
-    "hsn_code": "9405",
+    "hsn_code": "940540",
     "unit": "Nos"
   },
   {
@@ -103611,8 +103611,8 @@
     "item_name": "NA 1/2\" X 20 HEAD LESS NAIL",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 156.0,
-    "sale_rate": 190.0,
-    "hsn_code": "7317",
+    "sale_rate": 200.0,
+    "hsn_code": "73170013",
     "unit": "Kg"
   },
   {
@@ -129788,7 +129788,7 @@
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 170.0,
     "sale_rate": 250.0,
-    "hsn_code": "3209",
+    "hsn_code": "32069000",
     "unit": "Nos"
   },
   {
