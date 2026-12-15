@@ -6067,7 +6067,7 @@
     "item_name": "AS 40KG PATTI POWDER (ASIAN) XY",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 928.18798828125,
-    "sale_rate": 700.0,
+    "sale_rate": 775.0,
     "hsn_code": "32141000",
     "unit": "Bags"
   },
@@ -99498,8 +99498,8 @@
   {
     "item_name": "MRF PR 10LT SELLO 2IN1-PRIMER",
     "group_name": "PAINTS",
-    "purchase_rate": 1304.8399658203125,
-    "sale_rate": 1450.0,
+    "purchase_rate": 1257.916015625,
+    "sale_rate": 1400.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -99546,7 +99546,7 @@
   {
     "item_name": "MRF PR 1LT SELLO 2IN1-PRIMER",
     "group_name": "PAINTS",
-    "purchase_rate": 136.2100067138672,
+    "purchase_rate": 131.62899780273438,
     "sale_rate": 160.0,
     "hsn_code": "32091090",
     "unit": "Nos"
@@ -104106,8 +104106,8 @@
   {
     "item_name": "NC 5LTR NC THINNER (SHEENLAC) DX13",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 951.0679931640625,
-    "sale_rate": 1050.0,
+    "purchase_rate": 986.5,
+    "sale_rate": 1100.0,
     "hsn_code": "38140010",
     "unit": "Nos"
   },
@@ -129202,8 +129202,8 @@
   {
     "item_name": "RU SKY BLUE 20LT RUBBER PAINT-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 7028.173828125,
-    "sale_rate": 7640.0,
+    "purchase_rate": 7722.9580078125,
+    "sale_rate": 8400.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -129282,8 +129282,8 @@
   {
     "item_name": "RU WHITE 20LT RUBBER PAINT-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 8576.240234375,
-    "sale_rate": 9320.0,
+    "purchase_rate": 8706.5146484375,
+    "sale_rate": 9470.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -147459,7 +147459,7 @@
     "item_name": "STRECH FLIM 6\"",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 259.6000061035156,
-    "sale_rate": 285.0,
+    "sale_rate": 290.0,
     "hsn_code": "39201019",
     "unit": "Kg"
   },
