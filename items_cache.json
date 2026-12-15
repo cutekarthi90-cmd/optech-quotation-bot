@@ -6906,7 +6906,7 @@
   {
     "item_name": "AS ACE 20LT-SPARC WHITE (ASIAN)",
     "group_name": "PAINTS",
-    "purchase_rate": 2466.199951171875,
+    "purchase_rate": 2533.4599609375,
     "sale_rate": 2665.0,
     "hsn_code": "32091010",
     "unit": "Nos"
@@ -8842,8 +8842,8 @@
   {
     "item_name": "AS EB6-500ML (GLSY-ENAMEL)-ASIAN+",
     "group_name": "PAINTS",
-    "purchase_rate": 147.97000122070312,
-    "sale_rate": 155.0,
+    "purchase_rate": 152.45599365234375,
+    "sale_rate": 160.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -9338,8 +9338,8 @@
   {
     "item_name": "AS EN 1LT PO RED (GLSY-ENAMEL)-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 307.1499938964844,
-    "sale_rate": 325.0,
+    "purchase_rate": 316.12200927734375,
+    "sale_rate": 335.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -12234,8 +12234,8 @@
   {
     "item_name": "AS PRE EML 20LT WHITE (NRML) ASIAN-+",
     "group_name": "PAINTS",
-    "purchase_rate": 6384.10009765625,
-    "sale_rate": 6720.0,
+    "purchase_rate": 6720.39501953125,
+    "sale_rate": 7075.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -13906,8 +13906,8 @@
   {
     "item_name": "AS RS 500ML BLACK (GLSY-ENAMEL)-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 155.25900268554688,
-    "sale_rate": 165.0,
+    "purchase_rate": 162.5449981689453,
+    "sale_rate": 170.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -15306,8 +15306,8 @@
   {
     "item_name": "AS TRAC 10LTR WHITE-SPARC (NRML) ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 1070.5550537109375,
-    "sale_rate": 1125.0,
+    "purchase_rate": 1104.18505859375,
+    "sale_rate": 1160.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -15402,8 +15402,8 @@
   {
     "item_name": "AS TRAC 20LT WHITE-SPARC (NRML) ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 2057.034912109375,
-    "sale_rate": 2170.0,
+    "purchase_rate": 2124.294921875,
+    "sale_rate": 2235.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -55554,7 +55554,7 @@
   {
     "item_name": "EPOXY GOLDEN YELLOW 4LTR (ASIAN) - 2 PACK",
     "group_name": "PAINTS",
-    "purchase_rate": 1280.1800537109375,
+    "purchase_rate": 1325.02197265625,
     "sale_rate": 1400.0,
     "hsn_code": "32089021",
     "unit": "Nos"
@@ -98026,8 +98026,8 @@
   {
     "item_name": "MRF CS-YEL-4LT (CAMPUS)-EXT",
     "group_name": "PAINTS",
-    "purchase_rate": 713.3380126953125,
-    "sale_rate": 785.0,
+    "purchase_rate": 824.0,
+    "sale_rate": 910.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
