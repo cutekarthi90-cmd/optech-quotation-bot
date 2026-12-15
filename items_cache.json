@@ -94874,8 +94874,8 @@
   {
     "item_name": "MASKING TAPE (BUNDLE) ABRO 3\" (3123)",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 130.0,
-    "sale_rate": 150.0,
+    "purchase_rate": 136.0,
+    "sale_rate": 160.0,
     "hsn_code": "48114100",
     "unit": "Nos"
   },
@@ -102835,7 +102835,7 @@
     "item_name": "MY DUMMY (MYLINC)",
     "group_name": "ELECTRICALS",
     "purchase_rate": 28.0,
-    "sale_rate": 40.0,
+    "sale_rate": 32.0,
     "hsn_code": "85389000",
     "unit": "Nos"
   },
@@ -117456,6 +117456,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "PPR 3\" ELBOW",
+    "group_name": "PLUMBING",
+    "purchase_rate": 1200.0,
+    "sale_rate": 1590.0,
+    "hsn_code": "39172390",
+    "unit": "Nos"
+  },
+  {
     "item_name": "PPR 3\" FLANGE",
     "group_name": "PLUMBING",
     "purchase_rate": 412.114990234375,
@@ -117688,6 +117696,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "PPR 4\" ELBOW",
+    "group_name": "PLUMBING",
+    "purchase_rate": 1000.0,
+    "sale_rate": 1015.0,
+    "hsn_code": "39172390",
+    "unit": "Nos"
+  },
+  {
     "item_name": "PPR 4\" FLANGE",
     "group_name": "PLUMBING",
     "purchase_rate": 590.5900268554688,
@@ -117716,6 +117732,22 @@
     "group_name": "PLUMBING",
     "purchase_rate": 3270.0,
     "sale_rate": 3800.0,
+    "hsn_code": "39172390",
+    "unit": "LENGTH"
+  },
+  {
+    "item_name": "PPR 4\" SHOE",
+    "group_name": "PLUMBING",
+    "purchase_rate": 1200.0,
+    "sale_rate": 1350.0,
+    "hsn_code": "39172390",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "PPR 4\" TEE",
+    "group_name": "PLUMBING",
+    "purchase_rate": 1050.0,
+    "sale_rate": 1190.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
