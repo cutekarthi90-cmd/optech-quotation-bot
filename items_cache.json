@@ -9026,8 +9026,8 @@
   {
     "item_name": "AS EN 10LT BR WHITE (GLSY-ENAMEL)-ASIAN+",
     "group_name": "PAINTS",
-    "purchase_rate": 2791.2900390625,
-    "sale_rate": 2940.0,
+    "purchase_rate": 2880.969970703125,
+    "sale_rate": 3030.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -9074,8 +9074,8 @@
   {
     "item_name": "AS EN 10LT SMK GREY (GLSY-ENAMEL)-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 2676.947998046875,
-    "sale_rate": 2820.0,
+    "purchase_rate": 2721.7900390625,
+    "sale_rate": 2865.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -34725,6 +34725,14 @@
     "purchase_rate": 1652.0,
     "sale_rate": 1850.0,
     "hsn_code": "73151100",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "CHAIN 1/2\" X 29\" TEETH  (DUPLEX)",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 870.0,
+    "sale_rate": 1070.0,
+    "hsn_code": "84839000",
     "unit": "Nos"
   },
   {
