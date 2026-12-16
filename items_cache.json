@@ -4458,8 +4458,8 @@
   {
     "item_name": "AQUA BEST 1HP SELF PRIMING",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 3400.0,
-    "sale_rate": 3750.0,
+    "purchase_rate": 3599.989990234375,
+    "sale_rate": 3960.0,
     "hsn_code": "84137010",
     "unit": "Nos"
   },
@@ -7938,8 +7938,8 @@
   {
     "item_name": "AS BW22-4LT  PRE EML (ASIAN)",
     "group_name": "PAINTS",
-    "purchase_rate": 846.3300170898438,
-    "sale_rate": 890.0,
+    "purchase_rate": 1268.969970703125,
+    "sale_rate": 1335.0,
     "hsn_code": "3209",
     "unit": "Nos"
   },
@@ -7954,8 +7954,8 @@
   {
     "item_name": "AS BW22N-4LT  PRE EML (ASIAN) +",
     "group_name": "PAINTS",
-    "purchase_rate": 1228.615966796875,
-    "sale_rate": 1300.0,
+    "purchase_rate": 1268.969970703125,
+    "sale_rate": 1335.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -9866,8 +9866,8 @@
   {
     "item_name": "AS EN 20LT SKY BLUE (GLSY-ENAMEL)-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 5146.509765625,
-    "sale_rate": 5420.0,
+    "purchase_rate": 5325.8701171875,
+    "sale_rate": 5610.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -22216,6 +22216,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "BERGER ENAMEL TORPRDO RAL 7035-20LT",
+    "group_name": "PAINTS",
+    "purchase_rate": 7080.0,
+    "sale_rate": 7800.0,
+    "hsn_code": "32089021",
+    "unit": "Nos"
+  },
+  {
     "item_name": "BERGER EPOXY GREY PRIMER 20LT",
     "group_name": "BERGER",
     "purchase_rate": 3712.0,
@@ -31426,9 +31434,9 @@
   {
     "item_name": "BUR A2 BUR CUTTING TOOL",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 269.0400085449219,
-    "sale_rate": 380.0,
-    "hsn_code": "82077010",
+    "purchase_rate": 472.0,
+    "sale_rate": 550.0,
+    "hsn_code": "82079090",
     "unit": "Nos"
   },
   {
@@ -34730,7 +34738,7 @@
   {
     "item_name": "CHAIN 1/2\" X 29\" TEETH  (DUPLEX)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 870.0,
+    "purchase_rate": 846.9400024414062,
     "sale_rate": 1070.0,
     "hsn_code": "84839000",
     "unit": "Nos"
@@ -44170,8 +44178,8 @@
   {
     "item_name": "DIE A11 GRINDING WHEEL (PINK)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 24.780000686645508,
-    "sale_rate": 40.0,
+    "purchase_rate": 25.959999084472656,
+    "sale_rate": 50.0,
     "hsn_code": "68042190",
     "unit": "Nos"
   },
@@ -44256,6 +44264,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "DIE A36 GRINDING WHEEL (PINK)\\",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 25.959999084472656,
+    "sale_rate": 50.0,
+    "hsn_code": "68042210",
+    "unit": "Nos"
+  },
+  {
     "item_name": "DIE A38 GRINDING WHEEL  BLACK FINE",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 21.239999771118164,
@@ -44266,8 +44282,8 @@
   {
     "item_name": "DIE A38 GRINDING WHEEL (PINK)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 22.5,
-    "sale_rate": 40.0,
+    "purchase_rate": 25.959999084472656,
+    "sale_rate": 50.0,
     "hsn_code": "68042190",
     "unit": "Nos"
   },
@@ -62968,6 +62984,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "FLASH SILVER-1LT -OIL BASE",
+    "group_name": "PAINTS",
+    "purchase_rate": 473.0,
+    "sale_rate": 550.0,
+    "hsn_code": "32082090",
+    "unit": "Nos"
+  },
+  {
     "item_name": "FLEX BOX 3 X 4M (ANCHOR)",
     "group_name": "ELECTRICALS",
     "purchase_rate": 303.17999267578125,
@@ -68698,7 +68722,7 @@
   {
     "item_name": "GI PIPE 1 1/2\" (TNT-B)",
     "group_name": "PLUMBING",
-    "purchase_rate": 2526.739990234375,
+    "purchase_rate": 2465.110107421875,
     "sale_rate": 2790.0,
     "hsn_code": "73061011",
     "unit": "LENGTH"
@@ -68746,7 +68770,7 @@
   {
     "item_name": "GI PIPE 1\" (TNT-B)",
     "group_name": "PLUMBING",
-    "purchase_rate": 1551.9200439453125,
+    "purchase_rate": 1514.0799560546875,
     "sale_rate": 1710.0,
     "hsn_code": "73063090",
     "unit": "LENGTH"
@@ -68794,7 +68818,7 @@
   {
     "item_name": "GI PIPE 2\"",
     "group_name": "PLUMBING",
-    "purchase_rate": 3180.93994140625,
+    "purchase_rate": 3103.35009765625,
     "sale_rate": 3500.0,
     "hsn_code": "73061011",
     "unit": "LENGTH"
@@ -69693,6 +69717,14 @@
     "purchase_rate": 100.0,
     "sale_rate": 136.5,
     "hsn_code": "",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "GLASS DRILL BIT 50MM JB",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 224.0399932861328,
+    "sale_rate": 300.0,
+    "hsn_code": "82075000",
     "unit": "Nos"
   },
   {
@@ -74856,11 +74888,19 @@
     "unit": "Meter"
   },
   {
-    "item_name": "HDPE PIPE 112\" 6KG",
+    "item_name": "HDPE PIPE 11/2\" 6KG",
     "group_name": "PLUMBING",
     "purchase_rate": 99.36000061035156,
     "sale_rate": 110.0,
     "hsn_code": "3917",
+    "unit": "Meter"
+  },
+  {
+    "item_name": "HDPE PIPE 2\" 4KG",
+    "group_name": "PLUMBING",
+    "purchase_rate": 123.83999633789062,
+    "sale_rate": 140.0,
+    "hsn_code": "39172110",
     "unit": "Meter"
   },
   {
@@ -92658,8 +92698,8 @@
   {
     "item_name": "MA DRILLING MACHINE 2-262 BLUE (BULLET )",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 2821.31005859375,
-    "sale_rate": 3600.0,
+    "purchase_rate": 3375.719970703125,
+    "sale_rate": 3750.0,
     "hsn_code": "84671110",
     "unit": "Nos"
   },
@@ -94746,7 +94786,7 @@
   {
     "item_name": "MARKER PEN (CD)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 8.0,
+    "purchase_rate": 7.0,
     "sale_rate": 10.0,
     "hsn_code": "96081092",
     "unit": "Nos"
@@ -94754,7 +94794,7 @@
   {
     "item_name": "MARKER PEN (PAINT)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 32.5,
+    "purchase_rate": 36.599998474121094,
     "sale_rate": 50.0,
     "hsn_code": "96081092",
     "unit": "Nos"
@@ -94762,7 +94802,7 @@
   {
     "item_name": "MARKER PEN (PERMANENT)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 14.0,
+    "purchase_rate": 12.5,
     "sale_rate": 20.0,
     "hsn_code": "96081092",
     "unit": "Nos"
@@ -113234,8 +113274,8 @@
   {
     "item_name": "PLATO PILLAR COCK FUSION (U201)",
     "group_name": "PLUMBING",
-    "purchase_rate": 1479.719970703125,
-    "sale_rate": 1630.0,
+    "purchase_rate": 1596.5400390625,
+    "sale_rate": 1780.0,
     "hsn_code": "84818090",
     "unit": "Nos"
   },
@@ -130586,8 +130626,8 @@
   {
     "item_name": "SANAI KAL 10\" X 1\"",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 1113.1199951171875,
-    "sale_rate": 1300.0,
+    "purchase_rate": 1226.1700439453125,
+    "sale_rate": 1400.0,
     "hsn_code": "68042220",
     "unit": "Nos"
   },
@@ -132450,8 +132490,8 @@
   {
     "item_name": "SC 3/4\" NEEDLE SCREW (20MM) C/S",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 3.0999999046325684,
-    "sale_rate": 4.0,
+    "purchase_rate": 3.9000000953674316,
+    "sale_rate": 5.0,
     "hsn_code": "73181500",
     "unit": "Nos"
   },
@@ -134130,7 +134170,7 @@
   {
     "item_name": "SC BOX 19 X 8 STAR SCREW (1000NO) WHT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 310.0,
+    "purchase_rate": 320.0,
     "sale_rate": 420.0,
     "hsn_code": "73181500",
     "unit": "Box"
@@ -135594,8 +135634,8 @@
   {
     "item_name": "SCH RELAY 1.6A-2.5A SCHNIDER",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 1295.4599609375,
-    "sale_rate": 1500.0,
+    "purchase_rate": 1981.1610107421875,
+    "sale_rate": 2300.0,
     "hsn_code": "85364900",
     "unit": "Nos"
   },
@@ -135618,8 +135658,8 @@
   {
     "item_name": "SCH RELAY 2.5A-4A SCHNIDER",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 1295.4599609375,
-    "sale_rate": 1500.0,
+    "purchase_rate": 1981.1600341796875,
+    "sale_rate": 2500.0,
     "hsn_code": "85364900",
     "unit": "Nos"
   },
@@ -135643,7 +135683,7 @@
     "item_name": "SCH RELAY 7A-10A SCHNIDER",
     "group_name": "ELECTRICALS",
     "purchase_rate": 2222.760009765625,
-    "sale_rate": 2500.0,
+    "sale_rate": 2600.0,
     "hsn_code": "85364900",
     "unit": "Nos"
   },
@@ -138426,7 +138466,7 @@
   {
     "item_name": "SLATE PENCIL (BOX)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 7.0,
+    "purchase_rate": 6.0,
     "sale_rate": 10.0,
     "hsn_code": "96099010",
     "unit": "Box"
@@ -138786,8 +138826,8 @@
   {
     "item_name": "SP 10MM T SPANNER (VENUS)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 109.73999786376953,
-    "sale_rate": 170.0,
+    "purchase_rate": 115.05000305175781,
+    "sale_rate": 180.0,
     "hsn_code": "82042000",
     "unit": "Nos"
   },
@@ -138858,8 +138898,8 @@
   {
     "item_name": "SP 11MM T SPANNER (VENUS)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 109.1500015258789,
-    "sale_rate": 160.0,
+    "purchase_rate": 120.36000061035156,
+    "sale_rate": 190.0,
     "hsn_code": "82042000",
     "unit": "Nos"
   },
@@ -140282,8 +140322,8 @@
   {
     "item_name": "SP 8MM T SPANNER (VENUS)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 94.98999786376953,
-    "sale_rate": 130.0,
+    "purchase_rate": 104.43000030517578,
+    "sale_rate": 140.0,
     "hsn_code": "82042000",
     "unit": "Nos"
   },
@@ -150802,7 +150842,7 @@
   {
     "item_name": "TAP 905 I  2 IN 1 SCREW DRIVER (TAPARIA)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 71.69000244140625,
+    "purchase_rate": 69.5,
     "sale_rate": 90.0,
     "hsn_code": "84242000",
     "unit": "Nos"
@@ -163986,8 +164026,8 @@
   {
     "item_name": "UPVC 1 1/2\" Y STRAINER",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 1103.300048828125,
-    "sale_rate": 1300.0,
+    "purchase_rate": 1200.5899658203125,
+    "sale_rate": 1350.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -164058,8 +164098,8 @@
   {
     "item_name": "UPVC 1 1/4\" DUMMY (ASHIRVAD)",
     "group_name": "PLUMBING",
-    "purchase_rate": 24.540000915527344,
-    "sale_rate": 30.0,
+    "purchase_rate": 26.899999618530273,
+    "sale_rate": 32.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -171066,7 +171106,7 @@
   {
     "item_name": "VI 1\" 10KG PVC PIPE (VIJAY)",
     "group_name": "PLUMBING",
-    "purchase_rate": 153.83999633789062,
+    "purchase_rate": 152.0399932861328,
     "sale_rate": 170.0,
     "hsn_code": "39172390",
     "unit": "LENGTH"
@@ -171106,8 +171146,8 @@
   {
     "item_name": "VI 2 1/2\" 4KG PVC PIPE (VIJAY)",
     "group_name": "PLUMBING",
-    "purchase_rate": 444.6000061035156,
-    "sale_rate": 490.0,
+    "purchase_rate": 431.75,
+    "sale_rate": 485.0,
     "hsn_code": "39172390",
     "unit": "LENGTH"
   },
@@ -171202,8 +171242,8 @@
   {
     "item_name": "VI 5\" 6KG PVC PIPE (VIJAY)",
     "group_name": "PLUMBING",
-    "purchase_rate": 1966.0,
-    "sale_rate": 2165.0,
+    "purchase_rate": 2101.679931640625,
+    "sale_rate": 2320.0,
     "hsn_code": "39174000",
     "unit": "LENGTH"
   },
@@ -171850,8 +171890,8 @@
   {
     "item_name": "VP 3 X 1B PULLEY (SOLID)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 175.89999389648438,
-    "sale_rate": 280.0,
+    "purchase_rate": 207.52999877929688,
+    "sale_rate": 290.0,
     "hsn_code": "84835090",
     "unit": "Nos"
   },
@@ -177634,7 +177674,7 @@
   {
     "item_name": "WI 1\" 1.5MM PIPE (VIJAY)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 64.76000213623047,
+    "purchase_rate": 64.0,
     "sale_rate": 72.0,
     "hsn_code": "39172390",
     "unit": "LENGTH"
