@@ -114,7 +114,7 @@
   {
     "item_name": "1\" NRV (YASH) HORIZONTAL",
     "group_name": "PLUMBING",
-    "purchase_rate": 631.1900024414062,
+    "purchase_rate": 622.2899780273438,
     "sale_rate": 690.0,
     "hsn_code": "84818090",
     "unit": "Nos"
@@ -202,8 +202,8 @@
   {
     "item_name": "11/2\" NRV FLANGE DISC",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 475.0,
-    "sale_rate": 570.0,
+    "purchase_rate": 602.6799926757812,
+    "sale_rate": 700.0,
     "hsn_code": "84813000",
     "unit": "Nos"
   },
@@ -4228,7 +4228,7 @@
     "group_name": "PAINTS",
     "purchase_rate": 5785.75,
     "sale_rate": 6560.0,
-    "hsn_code": "3209",
+    "hsn_code": "32091010",
     "unit": "Nos"
   },
   {
@@ -8794,8 +8794,8 @@
   {
     "item_name": "AS EB20-4LT (GLSY-ENAMEL)-ASIAN+",
     "group_name": "PAINTS",
-    "purchase_rate": 1030.0,
-    "sale_rate": 1085.0,
+    "purchase_rate": 1057.10205078125,
+    "sale_rate": 1110.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -15476,7 +15476,7 @@
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 497.7239990234375,
     "sale_rate": 525.0,
-    "hsn_code": "32149000",
+    "hsn_code": "32141000",
     "unit": "Nos"
   },
   {
@@ -15874,8 +15874,8 @@
   {
     "item_name": "AS UP-20-4LT (ASIAN)",
     "group_name": "PAINTS",
-    "purchase_rate": 2104.116943359375,
-    "sale_rate": 2215.0,
+    "purchase_rate": 2166.889892578125,
+    "sale_rate": 2280.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -42282,8 +42282,8 @@
   {
     "item_name": "CRI 2.5 SQ FLEX WIRE (90-MTR COIL)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 4355.39013671875,
-    "sale_rate": 4600.0,
+    "purchase_rate": 4222.2001953125,
+    "sale_rate": 4570.0,
     "hsn_code": "85446020",
     "unit": "COIL"
   },
@@ -68432,6 +68432,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "GI 4\" H.NIPPLE (C.I)",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 164.5,
+    "sale_rate": 260.0,
+    "hsn_code": "73071110",
+    "unit": "Nos"
+  },
+  {
     "item_name": "GI 4\" TEE",
     "group_name": "PLUMBING",
     "purchase_rate": 778.6229858398438,
@@ -73090,7 +73098,7 @@
   {
     "item_name": "HA 12W LED (HALONIX)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 84.0,
+    "purchase_rate": 72.0,
     "sale_rate": 120.0,
     "hsn_code": "94054090",
     "unit": "Nos"
@@ -73282,7 +73290,7 @@
   {
     "item_name": "HA 30W LED (HALONIX)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 240.0,
+    "purchase_rate": 230.0,
     "sale_rate": 350.0,
     "hsn_code": "94054090",
     "unit": "Nos"
@@ -73410,7 +73418,7 @@
   {
     "item_name": "HA 40W LED BULB(HALONIX )",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 359.989990234375,
+    "purchase_rate": 349.989990234375,
     "sale_rate": 450.0,
     "hsn_code": "94054090",
     "unit": "Nos"
@@ -73450,7 +73458,7 @@
   {
     "item_name": "HA 50W HALONIX BULB",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 489.989990234375,
+    "purchase_rate": 480.0,
     "sale_rate": 560.0,
     "hsn_code": "94054090",
     "unit": "Nos"
@@ -75578,8 +75586,8 @@
   {
     "item_name": "HIFI 16A SOCKET",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 93.5999984741211,
-    "sale_rate": 110.0,
+    "purchase_rate": 99.83999633789062,
+    "sale_rate": 115.0,
     "hsn_code": "85366910",
     "unit": "Nos"
   },
@@ -75610,8 +75618,8 @@
   {
     "item_name": "HIFI 20A 1WAY SWITCH WITH INDICATOR",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 71.04000091552734,
-    "sale_rate": 90.0,
+    "purchase_rate": 76.79000091552734,
+    "sale_rate": 95.0,
     "hsn_code": "85366910",
     "unit": "Nos"
   },
@@ -85194,7 +85202,7 @@
   {
     "item_name": "L & KEY SET (TAPARIA-LONG) KBHM 9",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 485.44000244140625,
+    "purchase_rate": 477.7300109863281,
     "sale_rate": 550.0,
     "hsn_code": "82041120",
     "unit": "Nos"
@@ -100602,7 +100610,7 @@
   {
     "item_name": "MS 1 1/4\" BEND (WELD TYPE)",
     "group_name": "PLUMBING",
-    "purchase_rate": 38.349998474121094,
+    "purchase_rate": 41.40999984741211,
     "sale_rate": 60.0,
     "hsn_code": "73079390",
     "unit": "Nos"
@@ -108114,7 +108122,7 @@
   {
     "item_name": "NU 8MM CF NUT(GI)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 130.97999572753906,
+    "purchase_rate": 132.16000366210938,
     "sale_rate": 145.0,
     "hsn_code": "73181600",
     "unit": "Kg"
@@ -111202,7 +111210,7 @@
   {
     "item_name": "PI 3/4\" PIPE CLIP (SS)",
     "group_name": "PLUMBING",
-    "purchase_rate": 28.31999969482422,
+    "purchase_rate": 25.479999542236328,
     "sale_rate": 40.0,
     "hsn_code": "73079990",
     "unit": "Nos"
@@ -116524,8 +116532,8 @@
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 478.0199890136719,
     "sale_rate": 800.0,
-    "hsn_code": "3916",
-    "unit": "Nos"
+    "hsn_code": "39161010",
+    "unit": "Feet"
   },
   {
     "item_name": "PP 31/4 \" ROD",
@@ -120595,7 +120603,7 @@
     "item_name": "PR SADDLE 6\" X 1/2\" (PRINCE)",
     "group_name": "PLUMBING",
     "purchase_rate": 138.8000030517578,
-    "sale_rate": 280.0,
+    "sale_rate": 180.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
@@ -124826,7 +124834,7 @@
   {
     "item_name": "RASAMATTAM TAPARIA (SLM-1012-1FEET)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 346.4200134277344,
+    "purchase_rate": 340.9200134277344,
     "sale_rate": 400.0,
     "hsn_code": "90153010",
     "unit": "Nos"
@@ -126082,8 +126090,8 @@
   {
     "item_name": "RIVIT 1/2 X 3/16 (POP RIVIT) PENTAGON",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 0.824999988079071,
-    "sale_rate": 1.3,
+    "purchase_rate": 1.059999942779541,
+    "sale_rate": 1.5,
     "hsn_code": "76161000",
     "unit": "Nos"
   },
@@ -126266,8 +126274,8 @@
   {
     "item_name": "RIVIT 3/8 X 5/32 (POP RIVIT)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 0.625,
-    "sale_rate": 1.0,
+    "purchase_rate": 0.7080000042915344,
+    "sale_rate": 1.25,
     "hsn_code": "76161000",
     "unit": "Nos"
   },
@@ -140850,7 +140858,7 @@
   {
     "item_name": "SP DE 30 X 32 SPANER (TAPARIA) DOUBLE END",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 124.13999938964844,
+    "purchase_rate": 129.49000549316406,
     "sale_rate": 160.0,
     "hsn_code": "82041110",
     "unit": "Nos"
@@ -145370,7 +145378,7 @@
   {
     "item_name": "SS BO 3 X 5/8 BOLT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 64.62000274658203,
+    "purchase_rate": 68.87999725341797,
     "sale_rate": 85.0,
     "hsn_code": "73181500",
     "unit": "Nos"
@@ -146250,7 +146258,7 @@
   {
     "item_name": "SS NU 6MM (NUT)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 0.9599999785423279,
+    "purchase_rate": 1.2200000286102295,
     "sale_rate": 3.5,
     "hsn_code": "73181600",
     "unit": "Nos"
@@ -146818,7 +146826,7 @@
   {
     "item_name": "ST 20W STREET LIGHT (LEDURE)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 498.989990234375,
+    "purchase_rate": 514.989990234375,
     "sale_rate": 750.0,
     "hsn_code": "94054090",
     "unit": "Nos"
@@ -146858,7 +146866,7 @@
   {
     "item_name": "ST 30W LED STREET LIGHT (LEDURE)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 619.9000244140625,
+    "purchase_rate": 639.989990234375,
     "sale_rate": 980.0,
     "hsn_code": "94054090",
     "unit": "Nos"
@@ -156946,7 +156954,7 @@
   {
     "item_name": "TVS 21/2\" X 5/8\"  BOLT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 31.93000030517578,
+    "purchase_rate": 32.90999984741211,
     "sale_rate": 40.0,
     "hsn_code": "73181500",
     "unit": "Nos"
@@ -164946,7 +164954,7 @@
   {
     "item_name": "UPVC 2 1/2\" ELBOW (PRINCE)",
     "group_name": "PLUMBING",
-    "purchase_rate": 126.0,
+    "purchase_rate": 115.98999786376953,
     "sale_rate": 150.0,
     "hsn_code": "39174000",
     "unit": "Nos"
@@ -166074,8 +166082,8 @@
   {
     "item_name": "UPVC 4 \" FTA (PRINCE)",
     "group_name": "PLUMBING",
-    "purchase_rate": 127.93000030517578,
-    "sale_rate": 200.0,
+    "purchase_rate": 189.0800018310547,
+    "sale_rate": 230.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
@@ -175202,7 +175210,7 @@
   {
     "item_name": "WE GLASS (BLACK-ATHERMAL)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 14.15999984741211,
+    "purchase_rate": 15.34000015258789,
     "sale_rate": 25.0,
     "hsn_code": "70200090",
     "unit": "Nos"
