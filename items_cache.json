@@ -6058,7 +6058,7 @@
   {
     "item_name": "AS 40KG PATTI POWDER (ASIAN) NRML-K",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 923.7000122070312,
+    "purchase_rate": 968.5490112304688,
     "sale_rate": 850.0,
     "hsn_code": "32141000",
     "unit": "Bags"
@@ -8059,7 +8059,7 @@
     "item_name": "AS CRACK SEAL 360GM (ASIAN) - ADV",
     "group_name": "PAINTS",
     "purchase_rate": 134.52000427246094,
-    "sale_rate": 140.0,
+    "sale_rate": 155.0,
     "hsn_code": "32149090",
     "unit": "Nos"
   },
@@ -27346,7 +27346,7 @@
   {
     "item_name": "BR 1KG BRILLA WALL CARE",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 43.0,
+    "purchase_rate": 41.5,
     "sale_rate": 45.0,
     "hsn_code": "32141000",
     "unit": "Kg"
@@ -28946,8 +28946,8 @@
   {
     "item_name": "BR 50KG BRILLA WHITE CEMENT",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 1105.0,
-    "sale_rate": 1130.0,
+    "purchase_rate": 1210.0,
+    "sale_rate": 1150.0,
     "hsn_code": "25232100",
     "unit": "Nos"
   },
@@ -97242,8 +97242,8 @@
   {
     "item_name": "MRF 6-BASE-MTL CT-4LT (METALIC)",
     "group_name": "PAINTS",
-    "purchase_rate": 3682.179931640625,
-    "sale_rate": 4050.0,
+    "purchase_rate": 3727.9599609375,
+    "sale_rate": 4100.0,
     "hsn_code": "32082090",
     "unit": "Nos"
   },
@@ -98834,8 +98834,8 @@
   {
     "item_name": "MRF G3-1LT DUROTHANE-GLSY ENAMEL (PU) HUES",
     "group_name": "PAINTS",
-    "purchase_rate": 652.4000244140625,
-    "sale_rate": 720.0,
+    "purchase_rate": 663.8679809570312,
+    "sale_rate": 730.0,
     "hsn_code": "32082090",
     "unit": "Nos"
   },
@@ -103428,6 +103428,14 @@
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 122.0,
     "sale_rate": 160.0,
+    "hsn_code": "32141000",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "MYK TILES CLEANER -500ML (1BOX=20PS)",
+    "group_name": "PAINT ACCESORIES",
+    "purchase_rate": 80.00399780273438,
+    "sale_rate": 100.0,
     "hsn_code": "32141000",
     "unit": "Nos"
   },
@@ -132323,7 +132331,7 @@
     "item_name": "SC 3\" SCRUBBER (BALAJI)",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 27.33300018310547,
-    "sale_rate": 40.0,
+    "sale_rate": 45.0,
     "hsn_code": "82089090",
     "unit": "Nos"
   },
@@ -175195,7 +175203,7 @@
     "item_name": "WE GAS WELDING TORCH(MONKEY TORCH)",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 1557.5999755859375,
-    "sale_rate": 2100.0,
+    "sale_rate": 2000.0,
     "hsn_code": "84681000",
     "unit": "Nos"
   },
