@@ -7498,8 +7498,8 @@
   {
     "item_name": "AS AV11-1LT APEX ADV (ASIAN)",
     "group_name": "PAINTS",
-    "purchase_rate": 330.70001220703125,
-    "sale_rate": 350.0,
+    "purchase_rate": 358.7200012207031,
+    "sale_rate": 380.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -8706,8 +8706,8 @@
   {
     "item_name": "AS EB10-4LT (GLSY-ENAMEL)-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 1110.9110107421875,
-    "sale_rate": 1170.0,
+    "purchase_rate": 1100.822021484375,
+    "sale_rate": 1160.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -14890,8 +14890,8 @@
   {
     "item_name": "AS TE2-4LT TRAC EML (ASIAN)+",
     "group_name": "PAINTS",
-    "purchase_rate": 721.9240112304688,
-    "sale_rate": 760.0,
+    "purchase_rate": 735.3759765625,
+    "sale_rate": 775.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
