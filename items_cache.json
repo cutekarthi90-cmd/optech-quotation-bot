@@ -26242,7 +26242,7 @@
   {
     "item_name": "BO 8 X 1/2 BOLT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 116.0,
+    "purchase_rate": 118.0,
     "sale_rate": 130.0,
     "hsn_code": "73181500",
     "unit": "Kg"
@@ -117394,8 +117394,8 @@
   {
     "item_name": "PPR 2 \" COUPLING",
     "group_name": "PLUMBING",
-    "purchase_rate": 87.61000061035156,
-    "sale_rate": 120.0,
+    "purchase_rate": 95.58000183105469,
+    "sale_rate": 130.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -117522,8 +117522,8 @@
   {
     "item_name": "PPR 3\" COUPLING",
     "group_name": "PLUMBING",
-    "purchase_rate": 251.92999267578125,
-    "sale_rate": 310.0,
+    "purchase_rate": 302.30999755859375,
+    "sale_rate": 330.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -117546,16 +117546,16 @@
   {
     "item_name": "PPR 3\" FLANGE",
     "group_name": "PLUMBING",
-    "purchase_rate": 412.114990234375,
-    "sale_rate": 480.0,
+    "purchase_rate": 448.8699951171875,
+    "sale_rate": 510.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
   {
     "item_name": "PPR 3\" FLANGE CORE",
     "group_name": "PLUMBING",
-    "purchase_rate": 88.91000366210938,
-    "sale_rate": 110.0,
+    "purchase_rate": 96.98999786376953,
+    "sale_rate": 120.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -117586,8 +117586,8 @@
   {
     "item_name": "PPR 3\" X 2\" REDUCER",
     "group_name": "PLUMBING",
-    "purchase_rate": 466.6300048828125,
-    "sale_rate": 540.0,
+    "purchase_rate": 509.04998779296875,
+    "sale_rate": 580.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
@@ -117754,16 +117754,16 @@
   {
     "item_name": "PPR 4 \" X   2\" REDUCER",
     "group_name": "PLUMBING",
-    "purchase_rate": 667.1719970703125,
-    "sale_rate": 770.0,
+    "purchase_rate": 727.823974609375,
+    "sale_rate": 840.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
   {
     "item_name": "PPR 4\" COUPLING",
     "group_name": "PLUMBING",
-    "purchase_rate": 499.0,
-    "sale_rate": 575.0,
+    "purchase_rate": 637.2000122070312,
+    "sale_rate": 730.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -117778,8 +117778,8 @@
   {
     "item_name": "PPR 4\" ELBOW",
     "group_name": "PLUMBING",
-    "purchase_rate": 1000.0,
-    "sale_rate": 1015.0,
+    "purchase_rate": 1198.75,
+    "sale_rate": 1300.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -117794,8 +117794,8 @@
   {
     "item_name": "PPR 4\" FLANGE CORE",
     "group_name": "PLUMBING",
-    "purchase_rate": 138.88999938964844,
-    "sale_rate": 160.0,
+    "purchase_rate": 151.51199340820312,
+    "sale_rate": 180.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
@@ -117826,8 +117826,8 @@
   {
     "item_name": "PPR 4\" TEE",
     "group_name": "PLUMBING",
-    "purchase_rate": 1050.0,
-    "sale_rate": 1190.0,
+    "purchase_rate": 1076.43994140625,
+    "sale_rate": 1200.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -126146,7 +126146,7 @@
   {
     "item_name": "RIVIT 1/2\" X 1/4\"",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 115.0,
+    "purchase_rate": 102.0,
     "sale_rate": 150.0,
     "hsn_code": "73181190",
     "unit": "Kg"
