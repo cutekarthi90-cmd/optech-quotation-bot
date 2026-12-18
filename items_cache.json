@@ -6082,7 +6082,7 @@
   {
     "item_name": "AS 40KG WATER PROOF PATTI POWDER (ASIAN)",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 1703.9200439453125,
+    "purchase_rate": 1065.0,
     "sale_rate": 1300.0,
     "hsn_code": "32141000",
     "unit": "Nos"
@@ -15419,7 +15419,7 @@
     "item_name": "AS TRAC 4LT WHITE (ADV) ASIAN",
     "group_name": "PAINTS",
     "purchase_rate": 623.2760009765625,
-    "sale_rate": 660.0,
+    "sale_rate": 775.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -46195,7 +46195,7 @@
     "item_name": "DR 1/4\" TAPSET (HSS) BSP TOTEM",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 1408.0,
-    "sale_rate": 1620.0,
+    "sale_rate": 1700.0,
     "hsn_code": "82074090",
     "unit": "Nos"
   },
@@ -95114,7 +95114,7 @@
   {
     "item_name": "MATTAKOL  2 1/2\" X 1 1/2\" (LENGTH 12FT) HVY",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 1632.4000244140625,
+    "purchase_rate": 1600.0,
     "sale_rate": 1850.0,
     "hsn_code": "76042100",
     "unit": "LENGTH"
@@ -101570,7 +101570,7 @@
   {
     "item_name": "MS 3\" FLANGE (CLASS 150)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 337.0,
+    "purchase_rate": 346.9200134277344,
     "sale_rate": 460.0,
     "hsn_code": "73079190",
     "unit": "Nos"
@@ -110770,8 +110770,8 @@
   {
     "item_name": "PI 1 1/2\" PIPE CLIP (SS)",
     "group_name": "PLUMBING",
-    "purchase_rate": 34.689998626708984,
-    "sale_rate": 55.0,
+    "purchase_rate": 22.459999084472656,
+    "sale_rate": 40.0,
     "hsn_code": "73079990",
     "unit": "Nos"
   },
@@ -111058,8 +111058,8 @@
   {
     "item_name": "PI 2\" PIPE CLIP  (SS)",
     "group_name": "PLUMBING",
-    "purchase_rate": 37.189998626708984,
-    "sale_rate": 60.0,
+    "purchase_rate": 32.279998779296875,
+    "sale_rate": 50.0,
     "hsn_code": "73079990",
     "unit": "Nos"
   },
@@ -111378,8 +111378,8 @@
   {
     "item_name": "PI 6MM & 8MM PIPE CLIP (SS)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 21.062999725341797,
-    "sale_rate": 32.0,
+    "purchase_rate": 29.260000228881836,
+    "sale_rate": 35.0,
     "hsn_code": "73079990",
     "unit": "Nos"
   },
