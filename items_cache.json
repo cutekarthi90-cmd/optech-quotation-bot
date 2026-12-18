@@ -4858,8 +4858,8 @@
   {
     "item_name": "ARALDITE 1KG",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 1455.5,
-    "sale_rate": 1600.0,
+    "purchase_rate": 1484.4100341796875,
+    "sale_rate": 1640.0,
     "hsn_code": "35069190",
     "unit": "Kg"
   },
@@ -8090,8 +8090,8 @@
   {
     "item_name": "AS CRACK SEAL 900GM (ASIAN)-NRML",
     "group_name": "PAINTS",
-    "purchase_rate": 329.5740051269531,
-    "sale_rate": 345.0,
+    "purchase_rate": 335.1789855957031,
+    "sale_rate": 350.0,
     "hsn_code": "32149090",
     "unit": "Nos"
   },
@@ -9610,8 +9610,8 @@
   {
     "item_name": "AS EN 20LT BR WHITE (GLSY-ENAMEL)-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 5442.4599609375,
-    "sale_rate": 5730.0,
+    "purchase_rate": 5621.81005859375,
+    "sale_rate": 5920.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -17866,7 +17866,7 @@
   {
     "item_name": "AST 4\" ELBOW (HVY) ASTRAL",
     "group_name": "PLUMBING",
-    "purchase_rate": 169.60000610351562,
+    "purchase_rate": 167.47000122070312,
     "sale_rate": 190.0,
     "hsn_code": "39174000",
     "unit": "Nos"
@@ -19344,10 +19344,10 @@
     "unit": "Nos"
   },
   {
-    "item_name": "BA 1 1/4\" PVC BALL VALVE (TH) ASCON",
+    "item_name": "BA 1 1/4\" PVC BALL VALVE (TH) FLO",
     "group_name": "PLUMBING",
-    "purchase_rate": 100.33000183105469,
-    "sale_rate": 140.0,
+    "purchase_rate": 170.38999938964844,
+    "sale_rate": 200.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
@@ -19690,7 +19690,7 @@
   {
     "item_name": "BA 1/2\" PVC BALL VALVE (THR)FLO",
     "group_name": "PLUMBING",
-    "purchase_rate": 48.22999954223633,
+    "purchase_rate": 52.79999923706055,
     "sale_rate": 80.0,
     "hsn_code": "39174000",
     "unit": "Nos"
@@ -59074,7 +59074,7 @@
   {
     "item_name": "FE 100ML FEVICOL SR",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 61.66999816894531,
+    "purchase_rate": 64.20999908447266,
     "sale_rate": 75.0,
     "hsn_code": "35061000",
     "unit": "Nos"
@@ -59282,7 +59282,7 @@
   {
     "item_name": "FE 200ML FEVICOL SR",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 112.13999938964844,
+    "purchase_rate": 114.91999816894531,
     "sale_rate": 130.0,
     "hsn_code": "35061000",
     "unit": "Nos"
@@ -59386,8 +59386,8 @@
   {
     "item_name": "FE 2LT FEVICAL HEAT-X",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 1040.989990234375,
-    "sale_rate": 1150.0,
+    "purchase_rate": 1068.739990234375,
+    "sale_rate": 1175.0,
     "hsn_code": "35061000",
     "unit": "Nos"
   },
@@ -59466,8 +59466,8 @@
   {
     "item_name": "FE 500ML FEVICOL SR 998",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 245.07000732421875,
-    "sale_rate": 270.0,
+    "purchase_rate": 252.01300048828125,
+    "sale_rate": 280.0,
     "hsn_code": "35061000",
     "unit": "Nos"
   },
@@ -65954,8 +65954,8 @@
   {
     "item_name": "G HOSE 1/2\" X 3/32 TRANSPARENT HOSE (ROLL30MTR)",
     "group_name": "PLUMBING",
-    "purchase_rate": 710.7000122070312,
-    "sale_rate": 900.0,
+    "purchase_rate": 829.97998046875,
+    "sale_rate": 950.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -68706,7 +68706,7 @@
   {
     "item_name": "GI PATTA 25 X 3 FLAT",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 115.63999938964844,
+    "purchase_rate": 112.0999984741211,
     "sale_rate": 150.0,
     "hsn_code": "72123090",
     "unit": "Kg"
@@ -88066,8 +88066,8 @@
   {
     "item_name": "LEX 40A 3P MCB (LEXIC) S",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 1667.31005859375,
-    "sale_rate": 1840.0,
+    "purchase_rate": 1833.1400146484375,
+    "sale_rate": 2050.0,
     "hsn_code": "853610",
     "unit": "Nos"
   },
@@ -116608,6 +116608,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "PP BUILDERS BOND",
+    "group_name": "PLUMBING",
+    "purchase_rate": 218.99000549316406,
+    "sale_rate": 260.0,
+    "hsn_code": "35069100",
+    "unit": "Nos"
+  },
+  {
     "item_name": "PP CONCRETE EPOXY (A+B) 495GM",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 291.70001220703125,
@@ -116621,6 +116629,14 @@
     "purchase_rate": 75.75,
     "sale_rate": 100.0,
     "hsn_code": "350691",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "PP ELASTOSEAL 345G",
+    "group_name": "PLUMBING",
+    "purchase_rate": 202.0,
+    "sale_rate": 250.0,
+    "hsn_code": "35069100",
     "unit": "Nos"
   },
   {
@@ -128818,7 +128834,7 @@
   {
     "item_name": "RR 3LTR WATER HEATER",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 2400.0,
+    "purchase_rate": 2449.89990234375,
     "sale_rate": 2700.0,
     "hsn_code": "85161000",
     "unit": "Nos"
@@ -163850,8 +163866,8 @@
   {
     "item_name": "UPVC 1 1/2\" BEND (ASHIRVAD)",
     "group_name": "PLUMBING",
-    "purchase_rate": 133.1739959716797,
-    "sale_rate": 146.0,
+    "purchase_rate": 140.57000732421875,
+    "sale_rate": 160.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -174752,6 +174768,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "WE CUTTING ROD 4MM/5MM",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 448.3999938964844,
+    "sale_rate": 520.0,
+    "hsn_code": "83111000",
+    "unit": "Pocket"
+  },
+  {
     "item_name": "WE DIVIDER (GAS CUTTING)",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 212.39999389648438,
@@ -176778,8 +176802,8 @@
   {
     "item_name": "WE SPARE LFT THR/RGT THR NUT & NIPPLE",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 49.27000045776367,
-    "sale_rate": 70.0,
+    "purchase_rate": 79.76000213623047,
+    "sale_rate": 100.0,
     "hsn_code": "84689000",
     "unit": "Nos"
   },
@@ -177442,7 +177466,7 @@
   {
     "item_name": "WELDON PRIMER P70 500ML",
     "group_name": "PLUMBING",
-    "purchase_rate": 550.197998046875,
+    "purchase_rate": 556.739990234375,
     "sale_rate": 620.0,
     "hsn_code": "35069999",
     "unit": "Nos"
