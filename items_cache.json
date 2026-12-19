@@ -35074,7 +35074,7 @@
   {
     "item_name": "CHAIN 5/8\" X 32",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 563.6799926757812,
+    "purchase_rate": 552.72998046875,
     "sale_rate": 650.0,
     "hsn_code": "84839000",
     "unit": "Nos"
@@ -46194,8 +46194,8 @@
   {
     "item_name": "DR 1/4\" TAPSET (HSS) BSP TOTEM",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 1408.0,
-    "sale_rate": 1700.0,
+    "purchase_rate": 1674.1300048828125,
+    "sale_rate": 1850.0,
     "hsn_code": "82074090",
     "unit": "Nos"
   },
@@ -89696,6 +89696,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "LT 100A 2P  MCCB",
+    "group_name": "ELECTRICALS",
+    "purchase_rate": 2231.0,
+    "sale_rate": 3000.0,
+    "hsn_code": "85362020",
+    "unit": "Nos"
+  },
+  {
     "item_name": "LT 100A 4P 30MA RCCB",
     "group_name": "ELECTRICALS",
     "purchase_rate": 3814.0,
@@ -122290,8 +122298,8 @@
   {
     "item_name": "PVC MESH 4\" (50MTR)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 131.0,
-    "sale_rate": 240.0,
+    "purchase_rate": 177.0,
+    "sale_rate": 260.0,
     "hsn_code": "70199000",
     "unit": "Nos"
   },
@@ -130994,8 +131002,8 @@
   {
     "item_name": "Sanai Kal 8\" X 3/4\" (WHITE)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 703.9400024414062,
-    "sale_rate": 780.0,
+    "purchase_rate": 773.510009765625,
+    "sale_rate": 870.0,
     "hsn_code": "68042220",
     "unit": "Nos"
   },
@@ -164746,8 +164754,8 @@
   {
     "item_name": "UPVC 1\" UNION (ASHIRVAD)",
     "group_name": "PLUMBING",
-    "purchase_rate": 56.06999969482422,
-    "sale_rate": 62.0,
+    "purchase_rate": 59.18000030517578,
+    "sale_rate": 65.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -165458,8 +165466,8 @@
   {
     "item_name": "UPVC 2\" TANK NIPPLE (ASHIRVAD)",
     "group_name": "PLUMBING",
-    "purchase_rate": 141.74000549316406,
-    "sale_rate": 155.0,
+    "purchase_rate": 155.3699951171875,
+    "sale_rate": 170.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
