@@ -6074,7 +6074,7 @@
   {
     "item_name": "AS 40KG PLASTER COAT (ASIAN)-K",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 1400.1290283203125,
+    "purchase_rate": 1444.968994140625,
     "sale_rate": 1250.0,
     "hsn_code": "25232100",
     "unit": "Bags"
@@ -8328,6 +8328,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "AS DAMP PROOF 4LT (ASIAN) ADV-SUPFLX",
+    "group_name": "PAINTS",
+    "purchase_rate": 1268.9720458984375,
+    "sale_rate": 1335.0,
+    "hsn_code": "32091010",
+    "unit": "Nos"
+  },
+  {
     "item_name": "AS DAMP PROOF 4LT (ASIAN) GREY",
     "group_name": "PAINTS",
     "purchase_rate": 1277.93994140625,
@@ -8340,14 +8348,6 @@
     "group_name": "PAINTS",
     "purchase_rate": 1248.7900390625,
     "sale_rate": 1315.0,
-    "hsn_code": "32091010",
-    "unit": "Nos"
-  },
-  {
-    "item_name": "AS DAMP PROOF 4LT (ASIAN) SUPFLX",
-    "group_name": "PAINTS",
-    "purchase_rate": 1268.9720458984375,
-    "sale_rate": 1335.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
