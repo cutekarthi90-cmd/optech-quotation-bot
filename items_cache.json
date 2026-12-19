@@ -76106,7 +76106,7 @@
   {
     "item_name": "HIGH HEAT BLACK (250-300-TARA) 1LTR",
     "group_name": "PAINTS",
-    "purchase_rate": 431.5849914550781,
+    "purchase_rate": 422.9530029296875,
     "sale_rate": 550.0,
     "hsn_code": "32089021",
     "unit": "Nos"
@@ -152354,7 +152354,7 @@
   {
     "item_name": "TARA JADE GREEN 1LT ( METALIC)",
     "group_name": "PAINTS",
-    "purchase_rate": 450.6600036621094,
+    "purchase_rate": 419.6570129394531,
     "sale_rate": 495.0,
     "hsn_code": "32089021",
     "unit": "Nos"
@@ -174149,6 +174149,14 @@
     "purchase_rate": 2641.0,
     "sale_rate": 3200.0,
     "hsn_code": "84249000",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "WATER FILTER 21/2\" FLANGE END",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 3624.0,
+    "sale_rate": 4550.0,
+    "hsn_code": "84818030",
     "unit": "Nos"
   },
   {
