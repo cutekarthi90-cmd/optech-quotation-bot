@@ -8472,6 +8472,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "AS DI 20KG (ASIAN-WATER)-DISTEMPER-XY",
+    "group_name": "PAINTS",
+    "purchase_rate": 897.9199829101562,
+    "sale_rate": 1150.0,
+    "hsn_code": "32100010",
+    "unit": "Nos"
+  },
+  {
     "item_name": "AS DI 20KG AQUA LOCK AL-1 ASIAN-",
     "group_name": "PAINTS",
     "purchase_rate": 1347.43994140625,
@@ -8637,14 +8645,6 @@
     "purchase_rate": 504.3299865722656,
     "sale_rate": 540.0,
     "hsn_code": "32139000",
-    "unit": "Nos"
-  },
-  {
-    "item_name": "AS DISTEMPER 20KG (ASIAN-WATER) XY",
-    "group_name": "PAINTS",
-    "purchase_rate": 897.9199829101562,
-    "sale_rate": 1150.0,
-    "hsn_code": "32100010",
     "unit": "Nos"
   },
   {
@@ -15386,8 +15386,8 @@
   {
     "item_name": "AS TRAC 20LT WHITE (NRML) ASIAN+",
     "group_name": "PAINTS",
-    "purchase_rate": 3314.7939453125,
-    "sale_rate": 3490.0,
+    "purchase_rate": 3382.06005859375,
+    "sale_rate": 3560.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -54658,7 +54658,7 @@
   {
     "item_name": "EMW 180NO EMERY PAPER (WTR) AJAX",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 14.729999542236328,
+    "purchase_rate": 15.170000076293945,
     "sale_rate": 18.0,
     "hsn_code": "68052010",
     "unit": "Nos"
