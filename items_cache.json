@@ -45738,8 +45738,8 @@
   {
     "item_name": "DR (M-35) 2.5MM TOTEM DRILL BIT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 39.66999816894531,
-    "sale_rate": 55.0,
+    "purchase_rate": 48.38999938964844,
+    "sale_rate": 60.0,
     "hsn_code": "82075000",
     "unit": "Nos"
   },
@@ -47106,8 +47106,8 @@
   {
     "item_name": "DR 16MM X 2 DIE SET (TOTEM) 1 1/2 OD",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 268.3599853515625,
-    "sale_rate": 320.0,
+    "purchase_rate": 281.739990234375,
+    "sale_rate": 330.0,
     "hsn_code": "82075000",
     "unit": "Nos"
   },
@@ -92498,8 +92498,8 @@
   {
     "item_name": "MA DEMOLISION MACHINE 11KG (DZG10)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 12743.08984375,
-    "sale_rate": 14300.0,
+    "purchase_rate": 15471.5595703125,
+    "sale_rate": 17000.0,
     "hsn_code": "84671120",
     "unit": "Nos"
   },
@@ -111626,7 +111626,7 @@
   {
     "item_name": "PICHU KATTI",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 164.99000549316406,
+    "purchase_rate": 146.82000732421875,
     "sale_rate": 185.0,
     "hsn_code": "27132000",
     "unit": "Kg"
@@ -142026,7 +142026,7 @@
   {
     "item_name": "SP SET-VMR-8 (RINGS) VENUS",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 453.7099914550781,
+    "purchase_rate": 476.1300048828125,
     "sale_rate": 600.0,
     "hsn_code": "82041110",
     "unit": "Nos"
@@ -143842,8 +143842,8 @@
   {
     "item_name": "SS 19MM HOLE SAW (BULLET)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 188.47000122070312,
-    "sale_rate": 240.0,
+    "purchase_rate": 191.72999572753906,
+    "sale_rate": 250.0,
     "hsn_code": "82075000",
     "unit": "Nos"
   },
@@ -172066,8 +172066,8 @@
   {
     "item_name": "VP 21/2 X 2B PULLEY",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 162.10000610351562,
-    "sale_rate": 200.0,
+    "purchase_rate": 234.61000061035156,
+    "sale_rate": 350.0,
     "hsn_code": "84835090",
     "unit": "Nos"
   },
