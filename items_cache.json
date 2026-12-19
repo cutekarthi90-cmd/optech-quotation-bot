@@ -5506,8 +5506,8 @@
   {
     "item_name": "AS 1LT ALUMI PAINT (ASIAN) 3MANGOS",
     "group_name": "PAINTS",
-    "purchase_rate": 393.4700012207031,
-    "sale_rate": 415.0,
+    "purchase_rate": 404.67999267578125,
+    "sale_rate": 425.0,
     "hsn_code": "32089090",
     "unit": "Nos"
   },
@@ -18306,8 +18306,8 @@
   {
     "item_name": "AST 8\" X 6\" R BUSH (ASTRAL)",
     "group_name": "PLUMBING",
-    "purchase_rate": 298.6600036621094,
-    "sale_rate": 520.0,
+    "purchase_rate": 462.0,
+    "sale_rate": 570.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -42130,8 +42130,8 @@
   {
     "item_name": "CRI 1 SQMM FLEX WIRE(YEL) (90MTR-COIL)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 1782.0,
-    "sale_rate": 1900.0,
+    "purchase_rate": 1727.4000244140625,
+    "sale_rate": 1850.0,
     "hsn_code": "85446020",
     "unit": "COIL"
   },
@@ -42146,8 +42146,8 @@
   {
     "item_name": "CRI 1.5 SQ FLEX WIRE (90MTR-COIL)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 2688.0,
-    "sale_rate": 2890.0,
+    "purchase_rate": 2605.800048828125,
+    "sale_rate": 2790.0,
     "hsn_code": "85446020",
     "unit": "COIL"
   },
@@ -42283,7 +42283,7 @@
     "item_name": "CRI 2.5 SQ FLEX WIRE (90-MTR COIL)",
     "group_name": "ELECTRICALS",
     "purchase_rate": 4222.2001953125,
-    "sale_rate": 4570.0,
+    "sale_rate": 4530.0,
     "hsn_code": "85446020",
     "unit": "COIL"
   },
@@ -42330,8 +42330,8 @@
   {
     "item_name": "CRI 2.5SQ WIRE (45MTR)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 2221.0,
-    "sale_rate": 2340.0,
+    "purchase_rate": 2153.39990234375,
+    "sale_rate": 2320.0,
     "hsn_code": "85442010",
     "unit": "COIL"
   },
@@ -44594,7 +44594,7 @@
   {
     "item_name": "DIGITAL MULTI METER (DIGITAL)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 351.4599914550781,
+    "purchase_rate": 356.6600036621094,
     "sale_rate": 580.0,
     "hsn_code": "90308990",
     "unit": "Nos"
@@ -47989,6 +47989,14 @@
     "purchase_rate": 27.829999923706055,
     "sale_rate": 40.0,
     "hsn_code": "82075000",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "DR 2MM X 0.40 CS TAPSET TOTEM",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 285.4599914550781,
+    "sale_rate": 385.0,
+    "hsn_code": "82074090",
     "unit": "Nos"
   },
   {
@@ -65040,6 +65048,14 @@
     "unit": "Kg"
   },
   {
+    "item_name": "FUSIBLE PLUG 3/4\" (ZOLOTO)",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 1871.949951171875,
+    "sale_rate": 2200.0,
+    "hsn_code": "84814000",
+    "unit": "Nos"
+  },
+  {
     "item_name": "FUSION 2 IN 1 WALL MIXER (PLATO)",
     "group_name": "PLUMBING",
     "purchase_rate": 2475.0,
@@ -78605,6 +78621,134 @@
     "purchase_rate": 380.0,
     "sale_rate": 700.0,
     "hsn_code": "69101000",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "IBR 1 \" FLANGE (CLASS 150)",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 203.89999389648438,
+    "sale_rate": 300.0,
+    "hsn_code": "73079190",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "IBR 1 1/2\" BEND (WELDABLE)",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 160.0800018310547,
+    "sale_rate": 230.0,
+    "hsn_code": "73079190",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "IBR 1 1/2\" FLANGE",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 407.79998779296875,
+    "sale_rate": 520.0,
+    "hsn_code": "73079190",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "IBR 1 1/2\" FLANGE (CLASS 150)",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 389.3999938964844,
+    "sale_rate": 490.0,
+    "hsn_code": "73079190",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "IBR 1\" BEND (WELDABLE)",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 99.12000274658203,
+    "sale_rate": 130.0,
+    "hsn_code": "73079190",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "IBR 1\" FLANGE",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 230.8000030517578,
+    "sale_rate": 330.0,
+    "hsn_code": "73079190",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "IBR 2 1/2\" BEND (WELDABLE)",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 389.3999938964844,
+    "sale_rate": 490.0,
+    "hsn_code": "73079190",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "IBR 2 1/2\" FLANGE",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 868.0,
+    "sale_rate": 1000.0,
+    "hsn_code": "73079190",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "IBR 2 1/2\" FLANGE (CLASS 150)",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 824.1119995117188,
+    "sale_rate": 980.0,
+    "hsn_code": "73079190",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "IBR 2\" BEND (WELDABLE)",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 203.89999389648438,
+    "sale_rate": 320.0,
+    "hsn_code": "73079190",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "IBR 2\" FLANGE",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 522.5,
+    "sale_rate": 630.0,
+    "hsn_code": "73079190",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "IBR 2\" FLANGE (CLASS 150)",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 470.1099853515625,
+    "sale_rate": 600.0,
+    "hsn_code": "73079190",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "IBR 3\" BEND (WELDABLE)",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 601.7999877929688,
+    "sale_rate": 720.0,
+    "hsn_code": "73079190",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "IBR 3\" FLANGE",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 974.2000122070312,
+    "sale_rate": 1160.0,
+    "hsn_code": "73079190",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "IBR 3\" FLANGE (CLASS 150)",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 903.4000244140625,
+    "sale_rate": 1050.0,
+    "hsn_code": "73079190",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "IBR 4\" BEND (WELDABLE)",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 885.0,
+    "sale_rate": 1050.0,
+    "hsn_code": "73079190",
     "unit": "Nos"
   },
   {
@@ -103075,7 +103219,7 @@
     "item_name": "MYK BLACK-5KG (DUO) EPOXY-MIDNIGHT",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 2950.0,
-    "sale_rate": 3250.0,
+    "sale_rate": 3300.0,
     "hsn_code": "32141000",
     "unit": "Nos"
   },
@@ -103283,7 +103427,7 @@
     "item_name": "MYK IVORY-5KG (DUO) EPOXY - SILK",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 2950.0,
-    "sale_rate": 3250.0,
+    "sale_rate": 3300.0,
     "hsn_code": "32141000",
     "unit": "Nos"
   },
@@ -103563,7 +103707,7 @@
     "item_name": "MYK WHITE-5KG (DUO) EPOXY-BRIGHT WHITE",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 2950.0,
-    "sale_rate": 3250.0,
+    "sale_rate": 3300.0,
     "hsn_code": "32141000",
     "unit": "Nos"
   },
@@ -115362,8 +115506,8 @@
   {
     "item_name": "PO 10SQ  X 4C (POLYCAB)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 797.6799926757812,
-    "sale_rate": 940.0,
+    "purchase_rate": 252.0,
+    "sale_rate": 262.0,
     "hsn_code": "85446020",
     "unit": "Meter"
   },
@@ -117434,8 +117578,8 @@
   {
     "item_name": "PPR 2\" BALVALVE  PRINCE",
     "group_name": "PLUMBING",
-    "purchase_rate": 809.4299926757812,
-    "sale_rate": 930.0,
+    "purchase_rate": 1033.6800537109375,
+    "sale_rate": 1150.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
@@ -117450,8 +117594,8 @@
   {
     "item_name": "PPR 2\" ELBOW",
     "group_name": "PLUMBING",
-    "purchase_rate": 171.97999572753906,
-    "sale_rate": 210.0,
+    "purchase_rate": 187.6199951171875,
+    "sale_rate": 230.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -125802,7 +125946,7 @@
   {
     "item_name": "REFLECTIVE TAPE WHITE",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 312.70001220703125,
+    "purchase_rate": 324.5,
     "sale_rate": 400.0,
     "hsn_code": "39199090",
     "unit": "Nos"
@@ -163538,8 +163682,8 @@
   {
     "item_name": "UL BROWN PLUS MATT RIDER FAN ( ULTRON)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 1220.0,
-    "sale_rate": 1450.0,
+    "purchase_rate": 1324.989990234375,
+    "sale_rate": 1500.0,
     "hsn_code": "84145120",
     "unit": "Nos"
   },
@@ -166122,8 +166266,8 @@
   {
     "item_name": "UPVC 4  DUMMY(PRINCE",
     "group_name": "PLUMBING",
-    "purchase_rate": 127.48999786376953,
-    "sale_rate": 210.0,
+    "purchase_rate": 147.89999389648438,
+    "sale_rate": 230.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
@@ -167018,16 +167162,16 @@
   {
     "item_name": "VALAMATAI HOSE 4\" (MTR)",
     "group_name": "PLUMBING",
-    "purchase_rate": 42.9900016784668,
-    "sale_rate": 50.0,
+    "purchase_rate": 45.59000015258789,
+    "sale_rate": 55.0,
     "hsn_code": "39172390",
     "unit": "Meter"
   },
   {
     "item_name": "VALAMATAI HOSE 4\" (ROLL-100MTR)",
     "group_name": "PLUMBING",
-    "purchase_rate": 4299.990234375,
-    "sale_rate": 4730.0,
+    "purchase_rate": 4559.52001953125,
+    "sale_rate": 5020.0,
     "hsn_code": "39172390",
     "unit": "Roll"
   },
