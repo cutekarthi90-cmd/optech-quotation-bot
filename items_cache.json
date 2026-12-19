@@ -8834,8 +8834,8 @@
   {
     "item_name": "AS EB6-4LT (GLSY-ENAMEL)-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 1164.718994140625,
-    "sale_rate": 1225.0,
+    "purchase_rate": 1153.509033203125,
+    "sale_rate": 1215.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -9090,8 +9090,8 @@
   {
     "item_name": "AS EN 1LT AD GREY (GLSY-ENAMEL)-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 294.822998046875,
-    "sale_rate": 310.0,
+    "purchase_rate": 289.2179870605469,
+    "sale_rate": 305.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -10794,8 +10794,8 @@
   {
     "item_name": "AS FG2C-1LT FLOOR GUARD (ASIAN) +",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 404.6809997558594,
-    "sale_rate": 425.0,
+    "purchase_rate": 432.70599365234375,
+    "sale_rate": 455.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -14010,8 +14010,8 @@
   {
     "item_name": "AS SA 1LT TIMBER G.BROWN (SATIN-ENAMEL) ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 334.0580139160156,
-    "sale_rate": 350.0,
+    "purchase_rate": 345.26800537109375,
+    "sale_rate": 365.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -14050,8 +14050,8 @@
   {
     "item_name": "AS SA 4LT BROWN (SATIN-ENAMEL) ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 1302.60205078125,
-    "sale_rate": 1370.0,
+    "purchase_rate": 1347.4420166015625,
+    "sale_rate": 1420.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -14322,8 +14322,8 @@
   {
     "item_name": "AS SEMI GLOSSY ENAMEL 1LT (ASIAN)+",
     "group_name": "PAINTS",
-    "purchase_rate": 396.8340148925781,
-    "sale_rate": 420.0,
+    "purchase_rate": 408.04400634765625,
+    "sale_rate": 430.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -104378,9 +104378,17 @@
   {
     "item_name": "NC ELEMENT",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 29.5,
-    "sale_rate": 44.89,
+    "purchase_rate": 37.7599983215332,
+    "sale_rate": 55.0,
     "hsn_code": "8536",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "NC ELEMENT (L &T)",
+    "group_name": "ELECTRICALS",
+    "purchase_rate": 68.02999877929688,
+    "sale_rate": 90.0,
+    "hsn_code": "85389000",
     "unit": "Nos"
   },
   {
@@ -107818,9 +107826,17 @@
   {
     "item_name": "NO ELEMENT",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 35.400001525878906,
+    "purchase_rate": 37.7599983215332,
     "sale_rate": 55.0,
     "hsn_code": "85361090",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "NO ELEMENT ( L&T)",
+    "group_name": "ELECTRICALS",
+    "purchase_rate": 68.02999877929688,
+    "sale_rate": 90.0,
+    "hsn_code": "85389000",
     "unit": "Nos"
   },
   {
@@ -121725,6 +121741,22 @@
     "purchase_rate": 221.66000366210938,
     "sale_rate": 260.0,
     "hsn_code": "8536",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "PUSH BUTTON(LED)(L&T) GREEN",
+    "group_name": "ELECTRICALS",
+    "purchase_rate": 243.6199951171875,
+    "sale_rate": 300.0,
+    "hsn_code": "85318000",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "PUSH BUTTON(LED)(L&T) RED",
+    "group_name": "ELECTRICALS",
+    "purchase_rate": 243.6199951171875,
+    "sale_rate": 300.0,
+    "hsn_code": "85318000",
     "unit": "Nos"
   },
   {
@@ -175186,7 +175218,7 @@
   {
     "item_name": "WE FILLER ROD 316 2.4MM (SUPERON)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 519.2000122070312,
+    "purchase_rate": 525.0999755859375,
     "sale_rate": 630.0,
     "hsn_code": "72230010",
     "unit": "Kg"
@@ -175202,7 +175234,7 @@
   {
     "item_name": "WE FILLER ROD 316 3.2MM (SUPERON)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 519.2000122070312,
+    "purchase_rate": 525.0999755859375,
     "sale_rate": 630.0,
     "hsn_code": "72230010",
     "unit": "Kg"
