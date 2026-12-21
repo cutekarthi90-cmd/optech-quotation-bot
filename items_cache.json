@@ -173610,8 +173610,8 @@
   {
     "item_name": "WALL MASTER 4LTR",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 284.3999938964844,
-    "sale_rate": 330.0,
+    "purchase_rate": 0.0,
+    "sale_rate": 550.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
