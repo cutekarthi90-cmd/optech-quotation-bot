@@ -6075,7 +6075,7 @@
     "item_name": "AS 40KG PLASTER COAT (ASIAN)-K",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 1444.968994140625,
-    "sale_rate": 1300.0,
+    "sale_rate": 1250.0,
     "hsn_code": "25232100",
     "unit": "Bags"
   },
@@ -14250,8 +14250,8 @@
   {
     "item_name": "AS SE-20-1LT (SATIN-ENAMEL) ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 318.364013671875,
-    "sale_rate": 335.0,
+    "purchase_rate": 315.0010070800781,
+    "sale_rate": 330.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -14459,7 +14459,7 @@
     "item_name": "AS SKPS GREY-1LT (1K-EPOXY) ASIAN",
     "group_name": "PAINTS",
     "purchase_rate": 348.6310119628906,
-    "sale_rate": 365.0,
+    "sale_rate": 370.0,
     "hsn_code": "32082010",
     "unit": "Nos"
   },
@@ -50058,16 +50058,16 @@
   {
     "item_name": "DRILL CHUCK 3/4\" (JP)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 1388.8599853515625,
-    "sale_rate": 1600.0,
+    "purchase_rate": 1438.4200439453125,
+    "sale_rate": 1650.0,
     "hsn_code": "82075000",
     "unit": "Nos"
   },
   {
     "item_name": "DRILL CHUCK 3/4\" TAPER TYPE SUMMIT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 1234.280029296875,
-    "sale_rate": 1600.0,
+    "purchase_rate": 1230.0,
+    "sale_rate": 1500.0,
     "hsn_code": "82078000",
     "unit": "Nos"
   },
@@ -80450,8 +80450,8 @@
   {
     "item_name": "JA 8MM X 1/2\" MALE ELBOW JANITICS",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 110.44000244140625,
-    "sale_rate": 120.0,
+    "purchase_rate": 122.72000122070312,
+    "sale_rate": 135.0,
     "hsn_code": "84879000",
     "unit": "Nos"
   },
@@ -86464,6 +86464,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "L&T 40A 4P CHANGEOVER MCB",
+    "group_name": "ELECTRICALS",
+    "purchase_rate": 3737.169921875,
+    "sale_rate": 4110.0,
+    "hsn_code": "85365010",
+    "unit": "Nos"
+  },
+  {
     "item_name": "L&T 40A 4P MCB",
     "group_name": "ELECTRICALS",
     "purchase_rate": 1997.260009765625,
@@ -86477,6 +86485,14 @@
     "purchase_rate": 1313.3399658203125,
     "sale_rate": 1460.0,
     "hsn_code": "85362030",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "L&T 63A 4P CHANGEOVER MCB",
+    "group_name": "ELECTRICALS",
+    "purchase_rate": 4236.5498046875,
+    "sale_rate": 4660.0,
+    "hsn_code": "85365010",
     "unit": "Nos"
   },
   {
@@ -104130,8 +104146,8 @@
   {
     "item_name": "NAMATHA PACKING 10MM",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 421.260009765625,
-    "sale_rate": 500.0,
+    "purchase_rate": 468.69000244140625,
+    "sale_rate": 520.0,
     "hsn_code": "68129921",
     "unit": "Kg"
   },
@@ -104154,8 +104170,8 @@
   {
     "item_name": "NAMATHA PACKING 6MM",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 384.29998779296875,
-    "sale_rate": 500.0,
+    "purchase_rate": 417.05999755859375,
+    "sale_rate": 520.0,
     "hsn_code": "68129921",
     "unit": "Kg"
   },
@@ -139330,8 +139346,8 @@
   {
     "item_name": "SP 14NO BOX SPANNER (TAPARIA)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 52.779998779296875,
-    "sale_rate": 70.0,
+    "purchase_rate": 54.869998931884766,
+    "sale_rate": 80.0,
     "hsn_code": "82041120",
     "unit": "Nos"
   },
@@ -139658,8 +139674,8 @@
   {
     "item_name": "SP 21NO BOX SPANNER (TAPARIA)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 66.16000366210938,
-    "sale_rate": 85.0,
+    "purchase_rate": 68.7699966430664,
+    "sale_rate": 90.0,
     "hsn_code": "82042000",
     "unit": "Nos"
   },
@@ -139794,8 +139810,8 @@
   {
     "item_name": "SP 24NO BOX SPANNER (TAPARIA)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 84.73999786376953,
-    "sale_rate": 100.0,
+    "purchase_rate": 88.5199966430664,
+    "sale_rate": 110.0,
     "hsn_code": "82042000",
     "unit": "Nos"
   },
@@ -142818,8 +142834,8 @@
   {
     "item_name": "SPRAY GUN MACHINE-SET (PAINTER) EGH 10",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 2049.830078125,
-    "sale_rate": 2380.0,
+    "purchase_rate": 2138.5400390625,
+    "sale_rate": 2400.0,
     "hsn_code": "84242000",
     "unit": "Nos"
   },
