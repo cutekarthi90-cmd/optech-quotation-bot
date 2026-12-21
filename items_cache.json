@@ -36922,7 +36922,7 @@
   {
     "item_name": "CO 1/2X 18\" COOLANT HOSE WITH VALVE",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 364.7799987792969,
+    "purchase_rate": 377.6000061035156,
     "sale_rate": 450.0,
     "hsn_code": "84879000",
     "unit": "Nos"
@@ -36962,16 +36962,16 @@
   {
     "item_name": "CO 1/4X 18\" COOLANT HOSE",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 123.8499984741211,
-    "sale_rate": 170.0,
+    "purchase_rate": 135.6999969482422,
+    "sale_rate": 180.0,
     "hsn_code": "848700",
     "unit": "Nos"
   },
   {
     "item_name": "CO 1/4X 18\" COOLANT HOSE WITH VALVE",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 187.7100067138672,
-    "sale_rate": 250.0,
+    "purchase_rate": 218.3000030517578,
+    "sale_rate": 260.0,
     "hsn_code": "8487",
     "unit": "Nos"
   },
@@ -111912,7 +111912,7 @@
     "unit": "Nos"
   },
   {
-    "item_name": "PIN BOLT 16X250( 10\")",
+    "item_name": "PIN BOLT 16X250( 10\") AF",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 79.23699951171875,
     "sale_rate": 90.0,
