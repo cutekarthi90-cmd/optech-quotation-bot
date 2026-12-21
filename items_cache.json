@@ -25474,8 +25474,8 @@
   {
     "item_name": "BO 3 1/2 X 1/2 BOLT (GI)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 114.0,
-    "sale_rate": 130.0,
+    "purchase_rate": 122.0,
+    "sale_rate": 135.0,
     "hsn_code": "73181500",
     "unit": "Kg"
   },
@@ -26058,7 +26058,7 @@
   {
     "item_name": "Bo 6 X3/4 Bolt",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 113.0,
+    "purchase_rate": 117.0,
     "sale_rate": 130.0,
     "hsn_code": "73181500",
     "unit": "Kg"
@@ -26090,7 +26090,7 @@
   {
     "item_name": "BO 6\" X 3/8\" BOLT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 117.0,
+    "purchase_rate": 115.0,
     "sale_rate": 130.0,
     "hsn_code": "73181500",
     "unit": "Kg"
@@ -26258,8 +26258,8 @@
   {
     "item_name": "BO 8 X 3/8 BOLT (FT)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 114.0,
-    "sale_rate": 125.0,
+    "purchase_rate": 118.0,
+    "sale_rate": 130.0,
     "hsn_code": "73181500",
     "unit": "Kg"
   },
@@ -57362,8 +57362,8 @@
   {
     "item_name": "EV 100W LED FOCUS LIGHT (LEDURE) STYLO",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 2065.0,
-    "sale_rate": 2500.0,
+    "purchase_rate": 2319.989990234375,
+    "sale_rate": 2560.0,
     "hsn_code": "94054090",
     "unit": "Nos"
   },
@@ -57594,8 +57594,8 @@
   {
     "item_name": "EV 50W LED FLOOD LIGHT (LEDURE) STYLO",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 1189.989990234375,
-    "sale_rate": 1450.0,
+    "purchase_rate": 1355.0,
+    "sale_rate": 1500.0,
     "hsn_code": "94054090",
     "unit": "Nos"
   },
@@ -65994,8 +65994,8 @@
   {
     "item_name": "G HOSE 3\" SONA (ROLL-100FT)",
     "group_name": "PLUMBING",
-    "purchase_rate": 8570.0,
-    "sale_rate": 9400.0,
+    "purchase_rate": 8768.490234375,
+    "sale_rate": 9650.0,
     "hsn_code": "39172390",
     "unit": "Roll"
   },
@@ -71938,8 +71938,8 @@
   {
     "item_name": "GR 3\" SONA FLEX (FEET)",
     "group_name": "PLUMBING",
-    "purchase_rate": 77.16000366210938,
-    "sale_rate": 87.0,
+    "purchase_rate": 87.68000030517578,
+    "sale_rate": 99.0,
     "hsn_code": "39174000",
     "unit": "Feet"
   },
@@ -88026,7 +88026,7 @@
   {
     "item_name": "LEX 16A 2P MCB  (LEXIC) S",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 779.1179809570312,
+    "purchase_rate": 744.9500122070312,
     "sale_rate": 870.0,
     "hsn_code": "85361090",
     "unit": "Nos"
@@ -96954,8 +96954,8 @@
   {
     "item_name": "MR 6A 1WAY SWITCH (MYRIUS)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 68.55000305175781,
-    "sale_rate": 72.0,
+    "purchase_rate": 74.33999633789062,
+    "sale_rate": 85.0,
     "hsn_code": "85365020",
     "unit": "Nos"
   },
@@ -99098,8 +99098,8 @@
   {
     "item_name": "MRF M3-1LT DUROTHANE-MATT (PU) HUES",
     "group_name": "PAINTS",
-    "purchase_rate": 686.760009765625,
-    "sale_rate": 755.0,
+    "purchase_rate": 698.2050170898438,
+    "sale_rate": 770.0,
     "hsn_code": "32082090",
     "unit": "Nos"
   },
@@ -100219,7 +100219,7 @@
     "item_name": "MRF VS1-10LT (VISA) INT+",
     "group_name": "PAINTS",
     "purchase_rate": 1784.4300537109375,
-    "sale_rate": 1960.0,
+    "sale_rate": 2000.0,
     "hsn_code": "32091090",
     "unit": "Nos"
   },
@@ -105258,7 +105258,7 @@
   {
     "item_name": "NI 2\" X 6\" B.NIPPLE",
     "group_name": "PLUMBING",
-    "purchase_rate": 81.6500015258789,
+    "purchase_rate": 77.0,
     "sale_rate": 100.0,
     "hsn_code": "73063090",
     "unit": "Nos"
@@ -105266,8 +105266,8 @@
   {
     "item_name": "NI 2\" X 9\" B.NIPPLE",
     "group_name": "PLUMBING",
-    "purchase_rate": 102.2300033569336,
-    "sale_rate": 130.0,
+    "purchase_rate": 115.48999786376953,
+    "sale_rate": 140.0,
     "hsn_code": "73072200",
     "unit": "Nos"
   },
@@ -118170,8 +118170,8 @@
   {
     "item_name": "PR 1 1/2\" UNION (APEX) PLAIN",
     "group_name": "PLUMBING",
-    "purchase_rate": 143.41000366210938,
-    "sale_rate": 250.0,
+    "purchase_rate": 207.88999938964844,
+    "sale_rate": 270.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
@@ -118186,7 +118186,7 @@
   {
     "item_name": "PR 1 1/2\" UNION (PRINCE) PLAIN",
     "group_name": "PLUMBING",
-    "purchase_rate": 55.880001068115234,
+    "purchase_rate": 66.04000091552734,
     "sale_rate": 100.0,
     "hsn_code": "39174000",
     "unit": "Nos"
@@ -121616,11 +121616,11 @@
     "unit": "Nos"
   },
   {
-    "item_name": "PUPA WASTE HOSE SPL (1 1/4\")",
+    "item_name": "PUPA WASTE HOSE SPL (1 1/4\") S TYPE",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 150.0,
-    "sale_rate": 220.0,
-    "hsn_code": "3925",
+    "sale_rate": 280.0,
+    "hsn_code": "39173290",
     "unit": "Nos"
   },
   {
@@ -126098,8 +126098,8 @@
   {
     "item_name": "REO 16A 3PIN TOP",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 73.98999786376953,
-    "sale_rate": 90.0,
+    "purchase_rate": 85.98999786376953,
+    "sale_rate": 95.0,
     "hsn_code": "85366910",
     "unit": "Nos"
   },
@@ -126146,7 +126146,7 @@
   {
     "item_name": "REO 6A 3PIN TOP",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 46.9900016784668,
+    "purchase_rate": 53.9900016784668,
     "sale_rate": 65.0,
     "hsn_code": "85366910",
     "unit": "Nos"
@@ -172696,6 +172696,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "VP 6 X 4C PULLEY SOLID",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 2480.0,
+    "sale_rate": 3000.0,
+    "hsn_code": "84835090",
+    "unit": "Nos"
+  },
+  {
     "item_name": "VP 61/2 X 1A PULLEY",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 242.0,
@@ -173066,7 +173074,7 @@
   {
     "item_name": "WA 1/2\" WASER (MS)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 108.0,
+    "purchase_rate": 110.0,
     "sale_rate": 125.0,
     "hsn_code": "73182100",
     "unit": "Kg"
@@ -176378,7 +176386,7 @@
   {
     "item_name": "WE ROD (SS 2 SS) 308L 2.50X350MM (12kg)(1 CASE-5PKT)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 625.4000244140625,
+    "purchase_rate": 649.0,
     "sale_rate": 880.0,
     "hsn_code": "83111000",
     "unit": "Pocket"
@@ -176386,7 +176394,7 @@
   {
     "item_name": "WE ROD (SS 2 SS) 308L 3.15X350MM (10KG)(1 CASE-5PKT)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 625.4000244140625,
+    "purchase_rate": 649.0,
     "sale_rate": 800.0,
     "hsn_code": "83111000",
     "unit": "Pocket"
