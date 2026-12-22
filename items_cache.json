@@ -14528,6 +14528,30 @@
     "unit": "Nos"
   },
   {
+    "item_name": "AS SPRAY GUN (ASIAN) NEO 1.4",
+    "group_name": "PAINT ACCESORIES",
+    "purchase_rate": 1569.3299560546875,
+    "sale_rate": 1800.0,
+    "hsn_code": "84242000",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "AS SPRAY GUN (ASIAN)-550W",
+    "group_name": "PAINT ACCESORIES",
+    "purchase_rate": 1598.0,
+    "sale_rate": 1700.0,
+    "hsn_code": "84242000",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "AS SPRAY GUN (ASIAN)-750W",
+    "group_name": "PAINT ACCESORIES",
+    "purchase_rate": 1958.0,
+    "sale_rate": 2100.0,
+    "hsn_code": "84242000",
+    "unit": "Nos"
+  },
+  {
     "item_name": "AS SPRAY PAINT BUS GREEN 200ML",
     "group_name": "PAINTS",
     "purchase_rate": 84.06999969482422,
@@ -64264,6 +64288,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "FOSROC BLACK GPN SEALANT 270ML (WHEATHER PROOF)",
+    "group_name": "PAINT ACCESORIES",
+    "purchase_rate": 175.0,
+    "sale_rate": 200.0,
+    "hsn_code": "35061000",
+    "unit": "Nos"
+  },
+  {
     "item_name": "FOSROC BRUSHBOND GREY (6KG + 1.5LTR)-HARDNER",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 777.5,
@@ -64301,6 +64333,14 @@
     "purchase_rate": 150.0,
     "sale_rate": 300.0,
     "hsn_code": "38244090",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "FOSROC CLEAR GPN SEALANT 270ML (WHEATHER PROOF)",
+    "group_name": "PAINT ACCESORIES",
+    "purchase_rate": 175.0,
+    "sale_rate": 200.0,
+    "hsn_code": "35061000",
     "unit": "Nos"
   },
   {
@@ -64357,30 +64397,6 @@
     "purchase_rate": 670.0,
     "sale_rate": 740.0,
     "hsn_code": "38245090",
-    "unit": "Nos"
-  },
-  {
-    "item_name": "FOSROC GPN BLACK SEALANT 270ML (WHEATHER PROOF)",
-    "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 175.0,
-    "sale_rate": 200.0,
-    "hsn_code": "35061000",
-    "unit": "Nos"
-  },
-  {
-    "item_name": "FOSROC GPN CLEAR SEALANT 270ML (WHEATHER PROOF)",
-    "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 175.0,
-    "sale_rate": 200.0,
-    "hsn_code": "35061000",
-    "unit": "Nos"
-  },
-  {
-    "item_name": "FOSROC GPN WHITE SEALANT 270ML (WHEATHER PROOF)",
-    "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 175.0,
-    "sale_rate": 200.0,
-    "hsn_code": "35061000",
     "unit": "Nos"
   },
   {
@@ -64589,6 +64605,14 @@
     "purchase_rate": 79.0,
     "sale_rate": 100.0,
     "hsn_code": "38244010",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "FOSROC WHITE GPN SEALANT 270ML (WHEATHER PROOF)",
+    "group_name": "PAINT ACCESORIES",
+    "purchase_rate": 175.0,
+    "sale_rate": 200.0,
+    "hsn_code": "35061000",
     "unit": "Nos"
   },
   {
@@ -104354,7 +104378,7 @@
   {
     "item_name": "NC 1LTR NC THINNER (NRML) 24NO",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 110.33000183105469,
+    "purchase_rate": 120.36000061035156,
     "sale_rate": 180.0,
     "hsn_code": "38140010",
     "unit": "Nos"
@@ -104426,7 +104450,7 @@
   {
     "item_name": "NC 5LTR NC THINNER (NRML) 6NO=1BOX",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 700.3300170898438,
+    "purchase_rate": 600.6199951171875,
     "sale_rate": 900.0,
     "hsn_code": "38140010",
     "unit": "Nos"
@@ -104650,7 +104674,7 @@
   {
     "item_name": "NE ALUMINIUM 20LT - NEROLAC",
     "group_name": "PAINTS",
-    "purchase_rate": 5074.0,
+    "purchase_rate": 4956.0,
     "sale_rate": 5550.0,
     "hsn_code": "32089029",
     "unit": "Nos"
@@ -131144,6 +131168,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "Sanai Kal 8\" X 1/2\" (WHITE)",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 0.0,
+    "sale_rate": 700.0,
+    "hsn_code": "68042220",
+    "unit": "Nos"
+  },
+  {
     "item_name": "Sanai Kal 8\" X 3/4\" (black/)",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 434.489990234375,
@@ -134044,7 +134076,7 @@
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 450.0,
     "sale_rate": 550.0,
-    "hsn_code": "7318",
+    "hsn_code": "73181500",
     "unit": "Box"
   },
   {
@@ -142853,22 +142885,6 @@
     "purchase_rate": 0.0,
     "sale_rate": 150.0,
     "hsn_code": "",
-    "unit": "Nos"
-  },
-  {
-    "item_name": "SPRAY GUN (ASIAN)-550W",
-    "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 1598.0,
-    "sale_rate": 1700.0,
-    "hsn_code": "84242000",
-    "unit": "Nos"
-  },
-  {
-    "item_name": "SPRAY GUN (ASIAN)-750W",
-    "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 1958.0,
-    "sale_rate": 2100.0,
-    "hsn_code": "84242000",
     "unit": "Nos"
   },
   {
@@ -173794,8 +173810,8 @@
   {
     "item_name": "WALL PACE 20LTR EXT.PRIMER (YEL)",
     "group_name": "PAINTS",
-    "purchase_rate": 1654.3599853515625,
-    "sale_rate": 2100.0,
+    "purchase_rate": 1711.0,
+    "sale_rate": 2150.0,
     "hsn_code": "32091010",
     "unit": "Drum"
   },
@@ -179236,6 +179252,38 @@
     "group_name": "PAINTS",
     "purchase_rate": 708.0,
     "sale_rate": 780.0,
+    "hsn_code": "32091010",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "WP MIN MINI-10LT (WALL PACE)-EXT",
+    "group_name": "PAINTS",
+    "purchase_rate": 3658.0,
+    "sale_rate": 4025.0,
+    "hsn_code": "32091010",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "WP MIN MINI-1LT (WALL PACE)-EXT",
+    "group_name": "PAINTS",
+    "purchase_rate": 413.0,
+    "sale_rate": 450.0,
+    "hsn_code": "32091010",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "WP MIN MINI-20LT (WALL PACE)-EXT",
+    "group_name": "PAINTS",
+    "purchase_rate": 7080.0,
+    "sale_rate": 7790.0,
+    "hsn_code": "32091010",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "WP MIN MINI-4LT (WALL PACE)-EXT",
+    "group_name": "PAINTS",
+    "purchase_rate": 1534.0,
+    "sale_rate": 1690.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
