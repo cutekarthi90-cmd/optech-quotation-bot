@@ -4226,8 +4226,8 @@
   {
     "item_name": "APPS PR 50LT EXT PRIMER",
     "group_name": "PAINTS",
-    "purchase_rate": 7578.0400390625,
-    "sale_rate": 8050.0,
+    "purchase_rate": 7464.0,
+    "sale_rate": 8200.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -15131,7 +15131,7 @@
     "item_name": "AS THINNER-1LT (ASIAN)-NRML",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 154.6999969482422,
-    "sale_rate": 200.0,
+    "sale_rate": 180.0,
     "hsn_code": "38140010",
     "unit": "Nos"
   },
@@ -95755,7 +95755,7 @@
     "item_name": "ME 30 X 18 METER BOARD (3 PHASE)",
     "group_name": "ELECTRICALS",
     "purchase_rate": 358.0,
-    "sale_rate": 418.95,
+    "sale_rate": 720.0,
     "hsn_code": "",
     "unit": "Nos"
   },
