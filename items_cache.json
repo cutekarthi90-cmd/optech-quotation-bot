@@ -55440,6 +55440,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "EPOXY DA.GREY 1LTR (EMCOS) +",
+    "group_name": "PAINTS",
+    "purchase_rate": 1640.0,
+    "sale_rate": 1800.0,
+    "hsn_code": "32089090",
+    "unit": "Nos"
+  },
+  {
     "item_name": "EPOXY DA.GREY 1LTR (MRF) +",
     "group_name": "PAINTS",
     "purchase_rate": 702.780029296875,
@@ -55980,6 +55988,14 @@
     "group_name": "PAINTS",
     "purchase_rate": 296.29998779296875,
     "sale_rate": 330.0,
+    "hsn_code": "32089090",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "EPOXY PRIMER GREY-1LT (EMCOS)",
+    "group_name": "PAINTS",
+    "purchase_rate": 1650.0,
+    "sale_rate": 1735.0,
     "hsn_code": "32089090",
     "unit": "Nos"
   },
@@ -56808,6 +56824,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "EPOXY THINNER 1LTR (EMCOS)",
+    "group_name": "PAINT ACCESORIES",
+    "purchase_rate": 250.0,
+    "sale_rate": 275.0,
+    "hsn_code": "32089090",
+    "unit": "Nos"
+  },
+  {
     "item_name": "EPOXY THINNER 1LTR (MRF 1110)",
     "group_name": "PAINTS",
     "purchase_rate": 343.3800048828125,
@@ -56901,6 +56925,14 @@
     "purchase_rate": 1310.0,
     "sale_rate": 1440.0,
     "hsn_code": "38140010",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "EPOXY THINNER 5LTR (EMCOS)",
+    "group_name": "PAINT ACCESORIES",
+    "purchase_rate": 1170.0,
+    "sale_rate": 1290.0,
+    "hsn_code": "32089090",
     "unit": "Nos"
   },
   {
