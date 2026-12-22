@@ -3368,6 +3368,14 @@
     "unit": "Bags"
   },
   {
+    "item_name": "AKASH PLUS 25KG",
+    "group_name": "PAINT ACCESORIES",
+    "purchase_rate": 630.0,
+    "sale_rate": 700.0,
+    "hsn_code": "25222000",
+    "unit": "Bags"
+  },
+  {
     "item_name": "AL 6018-1LT (ASIAN)",
     "group_name": "PAINTS",
     "purchase_rate": 360.9599914550781,
@@ -35658,9 +35666,9 @@
   {
     "item_name": "CHICKEN MESH 3 FEET (30MTR-ROLL)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 435.0,
-    "sale_rate": 480.0,
-    "hsn_code": "731420",
+    "purchase_rate": 450.0,
+    "sale_rate": 510.0,
+    "hsn_code": "73141400",
     "unit": "Roll"
   },
   {
@@ -40034,8 +40042,8 @@
   {
     "item_name": "CPVC 1\" FTA (ASHIRVAD)",
     "group_name": "PLUMBING",
-    "purchase_rate": 41.529998779296875,
-    "sale_rate": 45.0,
+    "purchase_rate": 44.25,
+    "sale_rate": 55.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -40610,8 +40618,8 @@
   {
     "item_name": "CPVC 2\" FLANGE (ASHIRVAD) SINGLE",
     "group_name": "PLUMBING",
-    "purchase_rate": 649.1599731445312,
-    "sale_rate": 750.0,
+    "purchase_rate": 826.0,
+    "sale_rate": 910.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -70210,8 +70218,8 @@
   {
     "item_name": "GLOVES PVC 10\" (ORANGE)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 49.560001373291016,
-    "sale_rate": 60.0,
+    "purchase_rate": 54.279998779296875,
+    "sale_rate": 65.0,
     "hsn_code": "40151100",
     "unit": "Pair"
   },
@@ -72994,8 +73002,8 @@
   {
     "item_name": "HA 1\" HAWSAW BLADE (STAR-BOX)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 450.0,
-    "sale_rate": 580.0,
+    "purchase_rate": 480.0,
+    "sale_rate": 590.0,
     "hsn_code": "82029120",
     "unit": "Box"
   },
@@ -73010,7 +73018,7 @@
   {
     "item_name": "HA 1\" HAWSAW BLADE(STAR)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 9.0,
+    "purchase_rate": 9.600000381469727,
     "sale_rate": 12.0,
     "hsn_code": "82029120",
     "unit": "Nos"
@@ -73482,8 +73490,8 @@
   {
     "item_name": "HA 40W LED TUBE LIGHT (HALONIX)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 359.989990234375,
-    "sale_rate": 420.0,
+    "purchase_rate": 375.0,
+    "sale_rate": 430.0,
     "hsn_code": "94054090",
     "unit": "Nos"
   },
@@ -74786,8 +74794,8 @@
   {
     "item_name": "HDPE COLLER 3\" SS",
     "group_name": "PLUMBING",
-    "purchase_rate": 396.1700134277344,
-    "sale_rate": 450.0,
+    "purchase_rate": 433.989990234375,
+    "sale_rate": 490.0,
     "hsn_code": "73079910",
     "unit": "Nos"
   },
@@ -104802,8 +104810,8 @@
   {
     "item_name": "NI 1 1/2\" X 12\" B.NIPPLE",
     "group_name": "PLUMBING",
-    "purchase_rate": 97.26000213623047,
-    "sale_rate": 130.0,
+    "purchase_rate": 111.98999786376953,
+    "sale_rate": 140.0,
     "hsn_code": "73063090",
     "unit": "Nos"
   },
@@ -116904,6 +116912,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "PP FOOT VALVE 2 1/2\" FLANGE TYPE",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 2006.0,
+    "sale_rate": 2400.0,
+    "hsn_code": "84819090",
+    "unit": "Nos"
+  },
+  {
     "item_name": "PP FOOT VALVE 2\"",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 836.6199951171875,
@@ -116936,6 +116952,22 @@
     "unit": "Nos"
   },
   {
+    "item_name": "PP FOOT VALVE 3\" FLANGE TYPE",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 2065.0,
+    "sale_rate": 2550.0,
+    "hsn_code": "84819090",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "PP FOOT VALVE 4\" FLANGE TYPE",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 5805.60009765625,
+    "sale_rate": 6300.0,
+    "hsn_code": "84819090",
+    "unit": "Nos"
+  },
+  {
     "item_name": "PP FOOT VBALVE 1\"",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 425.0,
@@ -116946,8 +116978,8 @@
   {
     "item_name": "PP FOOTVALVE 11/2\" FLANGE TYPE",
     "group_name": "PLUMBING",
-    "purchase_rate": 672.5999755859375,
-    "sale_rate": 850.0,
+    "purchase_rate": 811.0,
+    "sale_rate": 1050.0,
     "hsn_code": "84818030",
     "unit": "Nos"
   },
@@ -119981,6 +120013,14 @@
     "purchase_rate": 105.30000305175781,
     "sale_rate": 141.75,
     "hsn_code": "3917",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "PR 4\" COMPACT CAPSULE GAUGE",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 1404.199951171875,
+    "sale_rate": 1650.0,
+    "hsn_code": "90262000",
     "unit": "Nos"
   },
   {
@@ -129650,8 +129690,8 @@
   {
     "item_name": "RU WHITE 1LT RUBBER PAINT-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 496.1199951171875,
-    "sale_rate": 540.0,
+    "purchase_rate": 502.6300048828125,
+    "sale_rate": 550.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -144426,7 +144466,7 @@
   {
     "item_name": "SS 3/8 BALLVALVE (LINTAS)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 307.9800109863281,
+    "purchase_rate": 359.8999938964844,
     "sale_rate": 480.0,
     "hsn_code": "84818030",
     "unit": "Nos"
