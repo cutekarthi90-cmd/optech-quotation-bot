@@ -51738,7 +51738,7 @@
   {
     "item_name": "DU POWER FLEX 4LTR (DULUX)",
     "group_name": "PAINTS",
-    "purchase_rate": 0.0,
+    "purchase_rate": 2493.0,
     "sale_rate": 2760.0,
     "hsn_code": "32091010",
     "unit": "Nos"
@@ -51746,7 +51746,7 @@
   {
     "item_name": "DU POWERFLEX 20LTR (DULUX)",
     "group_name": "PAINTS",
-    "purchase_rate": 0.0,
+    "purchase_rate": 10816.5302734375,
     "sale_rate": 11550.0,
     "hsn_code": "32091010",
     "unit": "Nos"
@@ -51826,7 +51826,7 @@
   {
     "item_name": "DU PR 20-LT EXT PRIMER-ACR (DULUX)",
     "group_name": "PAINTS",
-    "purchase_rate": 3531.0,
+    "purchase_rate": 3571.510009765625,
     "sale_rate": 3700.0,
     "hsn_code": "32091090",
     "unit": "Nos"
@@ -55440,18 +55440,18 @@
     "unit": "Nos"
   },
   {
-    "item_name": "EPOXY DA.GREY 1LTR (EMCOS) +",
-    "group_name": "PAINTS",
-    "purchase_rate": 1640.0,
-    "sale_rate": 1800.0,
-    "hsn_code": "32089090",
-    "unit": "Nos"
-  },
-  {
     "item_name": "EPOXY DA.GREY 1LTR (MRF) +",
     "group_name": "PAINTS",
     "purchase_rate": 702.780029296875,
     "sale_rate": 775.0,
+    "hsn_code": "32089090",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "EPOXY DA.GREY 4LTR (EMCOS) +",
+    "group_name": "PAINTS",
+    "purchase_rate": 1640.0,
+    "sale_rate": 1800.0,
     "hsn_code": "32089090",
     "unit": "Nos"
   },
@@ -55992,14 +55992,6 @@
     "unit": "Nos"
   },
   {
-    "item_name": "EPOXY PRIMER GREY-1LT (EMCOS)",
-    "group_name": "PAINTS",
-    "purchase_rate": 1650.0,
-    "sale_rate": 1735.0,
-    "hsn_code": "32089090",
-    "unit": "Nos"
-  },
-  {
     "item_name": "EPOXY PRIMER GREY-1LT (MRF)",
     "group_name": "PAINTS",
     "purchase_rate": 556.280029296875,
@@ -56124,6 +56116,14 @@
     "group_name": "PAINTS",
     "purchase_rate": 1121.0,
     "sale_rate": 1250.0,
+    "hsn_code": "32089090",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "EPOXY PRIMER GREY-4LT (EMCOS)",
+    "group_name": "PAINTS",
+    "purchase_rate": 1650.0,
+    "sale_rate": 1735.0,
     "hsn_code": "32089090",
     "unit": "Nos"
   },
@@ -98314,8 +98314,8 @@
   {
     "item_name": "MRF CS-YEL-1LT (CAMPUS)-EXT",
     "group_name": "PAINTS",
-    "purchase_rate": 186.13499450683594,
-    "sale_rate": 200.0,
+    "purchase_rate": 222.05999755859375,
+    "sale_rate": 245.0,
     "hsn_code": "32091090",
     "unit": "Nos"
   },
@@ -98746,7 +98746,7 @@
   {
     "item_name": "MRF EN 20LT DUROTHANE-MAT BLK (PU)-PRD",
     "group_name": "PAINTS",
-    "purchase_rate": 12241.5,
+    "purchase_rate": 12585.0,
     "sale_rate": 11800.0,
     "hsn_code": "32082090",
     "unit": "Nos"
