@@ -69732,7 +69732,7 @@
     "group_name": "ELECTRICALS",
     "purchase_rate": 1480.0,
     "sale_rate": 1880.0,
-    "hsn_code": "9405",
+    "hsn_code": "940540",
     "unit": "Nos"
   },
   {
@@ -81234,7 +81234,7 @@
   {
     "item_name": "JB HOLESAW 45MM METAL",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 419.989990234375,
+    "purchase_rate": 430.0,
     "sale_rate": 550.0,
     "hsn_code": "82075000",
     "unit": "Nos"
