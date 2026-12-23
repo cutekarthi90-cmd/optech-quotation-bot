@@ -129650,8 +129650,8 @@
   {
     "item_name": "RU G.YELLOW 20LT RUBBER PAINT-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 8055.15185546875,
-    "sale_rate": 8760.0,
+    "purchase_rate": 8684.7998046875,
+    "sale_rate": 9440.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -129722,8 +129722,8 @@
   {
     "item_name": "RU SMK-GREY 20LT RUBBER PAINT-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 5699.39990234375,
-    "sale_rate": 6200.0,
+    "purchase_rate": 7734.89990234375,
+    "sale_rate": 8410.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -165138,7 +165138,7 @@
   {
     "item_name": "UPVC 1/2\" ELBOW (PRINCE)",
     "group_name": "PLUMBING",
-    "purchase_rate": 9.0,
+    "purchase_rate": 8.6899995803833,
     "sale_rate": 15.0,
     "hsn_code": "39174000",
     "unit": "Nos"
@@ -165187,7 +165187,7 @@
     "item_name": "UPVC 1/2\" TEE (ASHIRVAD)",
     "group_name": "PLUMBING",
     "purchase_rate": 10.180000305175781,
-    "sale_rate": 14.0,
+    "sale_rate": 15.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
