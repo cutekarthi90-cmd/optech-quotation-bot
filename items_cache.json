@@ -43160,6 +43160,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "CRIMPING TOOL 50MM (ARJUN)",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 2088.60009765625,
+    "sale_rate": 2500.0,
+    "hsn_code": "85369090",
+    "unit": "Nos"
+  },
+  {
     "item_name": "CRIMPING TOOL 50MM (JAINSON)",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 1221.300048828125,
@@ -90570,7 +90578,7 @@
   {
     "item_name": "LU 2.5SQ X 6MM LUGS (COPPER ROUND)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 2.4000000953674316,
+    "purchase_rate": 2.7699999809265137,
     "sale_rate": 6.0,
     "hsn_code": "85369090",
     "unit": "Nos"
