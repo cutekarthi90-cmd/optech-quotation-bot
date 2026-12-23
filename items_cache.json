@@ -125008,6 +125008,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "RAJ TINGERING PASTE 200GM (WHITE)",
+    "group_name": "PAINT ACCESORIES",
+    "purchase_rate": 35.0,
+    "sale_rate": 45.0,
+    "hsn_code": "34059010",
+    "unit": "Nos"
+  },
+  {
     "item_name": "RAK 1KG WHITE CEMENT",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 24.0,
@@ -154732,14 +154740,6 @@
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 30.0,
     "sale_rate": 35.0,
-    "hsn_code": "34059010",
-    "unit": "Nos"
-  },
-  {
-    "item_name": "TINGERING PASTE 200GM (WHITE)",
-    "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 35.0,
-    "sale_rate": 45.0,
     "hsn_code": "34059010",
     "unit": "Nos"
   },
