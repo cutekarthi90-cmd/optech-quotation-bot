@@ -110138,8 +110138,8 @@
   {
     "item_name": "PETROLIUM GELLY",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 531.0,
-    "sale_rate": 600.0,
+    "purchase_rate": 365.79998779296875,
+    "sale_rate": 500.0,
     "hsn_code": "85369010",
     "unit": "Kg"
   },
