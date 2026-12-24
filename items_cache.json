@@ -167834,8 +167834,8 @@
   {
     "item_name": "VE A47 VEELOLD BELT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 166.52000427246094,
-    "sale_rate": 200.0,
+    "purchase_rate": 176.7100067138672,
+    "sale_rate": 250.0,
     "hsn_code": "40103999",
     "unit": "Nos"
   },
@@ -168722,8 +168722,8 @@
   {
     "item_name": "VE B36 VEEHOLD BELT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 170.47999572753906,
-    "sale_rate": 230.0,
+    "purchase_rate": 180.67999267578125,
+    "sale_rate": 240.0,
     "hsn_code": "40103999",
     "unit": "Nos"
   },
@@ -168738,8 +168738,8 @@
   {
     "item_name": "VE B38 VEEHOLD BELT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 171.61000061035156,
-    "sale_rate": 230.0,
+    "purchase_rate": 181.80999755859375,
+    "sale_rate": 260.0,
     "hsn_code": "40103999",
     "unit": "Nos"
   },
@@ -168858,8 +168858,8 @@
   {
     "item_name": "VE B53 VEEHOLD BELT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 221.4600067138672,
-    "sale_rate": 280.0,
+    "purchase_rate": 234.47999572753906,
+    "sale_rate": 310.0,
     "hsn_code": "40103999",
     "unit": "Nos"
   },
