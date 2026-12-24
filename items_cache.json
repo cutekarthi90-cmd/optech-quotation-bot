@@ -10578,7 +10578,7 @@
   {
     "item_name": "AS EN 50ML PO RED (GLSY-ENAMEL)-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 25.229999542236328,
+    "purchase_rate": 28.024999618530273,
     "sale_rate": 30.0,
     "hsn_code": "32089021",
     "unit": "Nos"
@@ -62026,8 +62026,8 @@
   {
     "item_name": "FINOLEX 2.5 SQ MM FRLS (90-MTR)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 4457.0,
-    "sale_rate": 4710.0,
+    "purchase_rate": 3768.5,
+    "sale_rate": 4200.0,
     "hsn_code": "85446020",
     "unit": "COIL"
   },
