@@ -168338,7 +168338,7 @@
   {
     "item_name": "VE B108 VEEHOLD BELT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 486.1600036621094,
+    "purchase_rate": 543.739990234375,
     "sale_rate": 660.0,
     "hsn_code": "40103999",
     "unit": "Nos"
@@ -168586,8 +168586,8 @@
   {
     "item_name": "VE B138 VEEHOLD BELT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 594.719970703125,
-    "sale_rate": 820.0,
+    "purchase_rate": 712.530029296875,
+    "sale_rate": 850.0,
     "hsn_code": "40103999",
     "unit": "Nos"
   },
@@ -168866,8 +168866,8 @@
   {
     "item_name": "VE B54 VEEHOLD BELT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 223.16000366210938,
-    "sale_rate": 290.0,
+    "purchase_rate": 236.75,
+    "sale_rate": 300.0,
     "hsn_code": "40103999",
     "unit": "Nos"
   },
