@@ -129730,8 +129730,8 @@
   {
     "item_name": "RU SMK.GREY 1LT RUBBER PAINT-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 433.15399169921875,
-    "sale_rate": 470.0,
+    "purchase_rate": 459.2090148925781,
+    "sale_rate": 500.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
@@ -152845,6 +152845,14 @@
     "purchase_rate": 224.1999969482422,
     "sale_rate": 280.0,
     "hsn_code": "8536",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "TDS METER",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 480.0,
+    "sale_rate": 600.0,
+    "hsn_code": "90268090",
     "unit": "Nos"
   },
   {
