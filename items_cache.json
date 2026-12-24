@@ -174642,8 +174642,8 @@
   {
     "item_name": "WE 0.8 MIG COIL (SS 316L)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 7375.0,
-    "sale_rate": 8200.0,
+    "purchase_rate": 8038.75,
+    "sale_rate": 8800.0,
     "hsn_code": "72230010",
     "unit": "Roll"
   },
@@ -174658,8 +174658,8 @@
   {
     "item_name": "WE 1.2 MIG COIL (SS 316L)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 7375.0,
-    "sale_rate": 8200.0,
+    "purchase_rate": 8038.75,
+    "sale_rate": 8800.0,
     "hsn_code": "72230010",
     "unit": "Roll"
   },
