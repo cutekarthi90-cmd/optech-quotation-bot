@@ -146314,8 +146314,8 @@
   {
     "item_name": "SS BO 6MM X 30MM LKEY (304 GRADE)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 4.400000095367432,
-    "sale_rate": 7.0,
+    "purchase_rate": 5.059999942779541,
+    "sale_rate": 8.0,
     "hsn_code": "73181500",
     "unit": "Nos"
   },
@@ -154250,8 +154250,8 @@
   {
     "item_name": "THREAD ROD 30MM (GI)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 118.0,
-    "sale_rate": 190.0,
+    "purchase_rate": 129.8000030517578,
+    "sale_rate": 200.0,
     "hsn_code": "73181900",
     "unit": "Kg"
   },
@@ -156602,7 +156602,7 @@
   {
     "item_name": "TVS 12MM X 65MM BOLT (L&KEY) HALF-THR",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 17.639999389648438,
+    "purchase_rate": 19.31999969482422,
     "sale_rate": 33.0,
     "hsn_code": "73181500",
     "unit": "Nos"
@@ -157850,7 +157850,7 @@
   {
     "item_name": "TVS 5MM X 30MM BOLT (L & KEY)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 4.25,
+    "purchase_rate": 4.389999866485596,
     "sale_rate": 8.0,
     "hsn_code": "73181500",
     "unit": "Nos"
@@ -158266,8 +158266,8 @@
   {
     "item_name": "TVS 8MM X 30MM BOLT (L&KEY BOLT)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 5.260000228881836,
-    "sale_rate": 8.0,
+    "purchase_rate": 5.440000057220459,
+    "sale_rate": 9.0,
     "hsn_code": "73181500",
     "unit": "Nos"
   },
