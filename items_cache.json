@@ -32634,8 +32634,8 @@
   {
     "item_name": "CABLE TRAY 60X60(1MTR)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 200.0,
-    "sale_rate": 240.0,
+    "purchase_rate": 149.0,
+    "sale_rate": 220.0,
     "hsn_code": "85351010",
     "unit": "Nos"
   },
@@ -109864,10 +109864,10 @@
     "unit": "Nos"
   },
   {
-    "item_name": "PANEL KEY",
+    "item_name": "PANEL KEY (SQUARE)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 14.15999984741211,
-    "sale_rate": 30.0,
+    "purchase_rate": 21.239999771118164,
+    "sale_rate": 40.0,
     "hsn_code": "83014090",
     "unit": "Nos"
   },
