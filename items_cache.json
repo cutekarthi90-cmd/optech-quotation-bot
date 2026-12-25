@@ -117242,8 +117242,8 @@
   {
     "item_name": "PPR 1\" X 1\" BRASS MTA",
     "group_name": "PLUMBING",
-    "purchase_rate": 165.6300048828125,
-    "sale_rate": 210.0,
+    "purchase_rate": 229.38999938964844,
+    "sale_rate": 260.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
@@ -117282,8 +117282,8 @@
   {
     "item_name": "PPR 1\" X 1/2\" BRASS MTA",
     "group_name": "PLUMBING",
-    "purchase_rate": 112.41000366210938,
-    "sale_rate": 160.0,
+    "purchase_rate": 154.33999633789062,
+    "sale_rate": 170.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -117810,8 +117810,8 @@
   {
     "item_name": "PPR 2\" SHOE",
     "group_name": "PLUMBING",
-    "purchase_rate": 263.17498779296875,
-    "sale_rate": 300.0,
+    "purchase_rate": 315.79998779296875,
+    "sale_rate": 350.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
@@ -118130,8 +118130,8 @@
   {
     "item_name": "PPR 4\" ELBOW",
     "group_name": "PLUMBING",
-    "purchase_rate": 1198.75,
-    "sale_rate": 1300.0,
+    "purchase_rate": 921.8099975585938,
+    "sale_rate": 1200.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
