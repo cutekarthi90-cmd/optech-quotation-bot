@@ -103098,8 +103098,8 @@
   {
     "item_name": "MY 6A 1WAY SWITCH (MYLINC)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 39.5,
-    "sale_rate": 42.0,
+    "purchase_rate": 45.599998474121094,
+    "sale_rate": 48.0,
     "hsn_code": "85365020",
     "unit": "Nos"
   },
@@ -103210,8 +103210,8 @@
   {
     "item_name": "MY REGULATOR 2M (MYLINC)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 424.82000732421875,
-    "sale_rate": 470.0,
+    "purchase_rate": 458.4200134277344,
+    "sale_rate": 490.0,
     "hsn_code": "84149030",
     "unit": "Nos"
   },
