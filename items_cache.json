@@ -6874,8 +6874,8 @@
   {
     "item_name": "AS ACE 1LT WHITE (ASIAN) NRML+",
     "group_name": "PAINTS",
-    "purchase_rate": 215.22999572753906,
-    "sale_rate": 225.0,
+    "purchase_rate": 220.83999633789062,
+    "sale_rate": 233.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -14882,16 +14882,16 @@
   {
     "item_name": "AS TE2-10LT TRAC EML (ASIAN)+",
     "group_name": "PAINTS",
-    "purchase_rate": 1714.009033203125,
-    "sale_rate": 1800.0,
+    "purchase_rate": 1747.6400146484375,
+    "sale_rate": 1840.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
   {
     "item_name": "AS TE2-1LT TRAC EML (ASIAN)+",
     "group_name": "PAINTS",
-    "purchase_rate": 187.20700073242188,
-    "sale_rate": 200.0,
+    "purchase_rate": 192.80999755859375,
+    "sale_rate": 203.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -27163,7 +27163,7 @@
     "item_name": "BR 12NO ROUND BRUSH-(MERCURY)-20PS=1BOX",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 33.99599838256836,
-    "sale_rate": 60.0,
+    "sale_rate": 50.0,
     "hsn_code": "96033010",
     "unit": "Nos"
   },
@@ -82074,7 +82074,7 @@
   {
     "item_name": "JP 1/4\" NO PUNCHER SET",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 234.85000610351562,
+    "purchase_rate": 243.91000366210938,
     "sale_rate": 350.0,
     "hsn_code": "82053000",
     "unit": "Set"
@@ -94186,7 +94186,7 @@
   {
     "item_name": "MAG 14MM MAGNETIC DRILL BIT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 1963.0159912109375,
+    "purchase_rate": 1953.1800537109375,
     "sale_rate": 2250.0,
     "hsn_code": "82075000",
     "unit": "Nos"
@@ -109082,7 +109082,7 @@
   {
     "item_name": "PA 3MM PACKING SHEET NON METALLIC",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 225.3800048828125,
+    "purchase_rate": 203.3800048828125,
     "sale_rate": 270.0,
     "hsn_code": "68129922",
     "unit": "Kg"
@@ -138490,8 +138490,8 @@
   {
     "item_name": "SILICON GUN (BULLET) HVY",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 630.1199951171875,
-    "sale_rate": 710.0,
+    "purchase_rate": 666.25,
+    "sale_rate": 750.0,
     "hsn_code": "82055990",
     "unit": "Nos"
   },
