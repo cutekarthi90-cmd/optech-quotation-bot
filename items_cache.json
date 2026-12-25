@@ -91786,8 +91786,8 @@
   {
     "item_name": "MA  ALUMINIUM 4LT (MAXBEN)",
     "group_name": "PAINTS",
-    "purchase_rate": 996.5260009765625,
-    "sale_rate": 1100.0,
+    "purchase_rate": 1083.053955078125,
+    "sale_rate": 1200.0,
     "hsn_code": "32089090",
     "unit": "Nos"
   },
@@ -93802,16 +93802,16 @@
   {
     "item_name": "MA RED OXIDE 20LT-MAXBEN",
     "group_name": "PAINTS",
-    "purchase_rate": 2463.22900390625,
-    "sale_rate": 2700.0,
+    "purchase_rate": 2688.466064453125,
+    "sale_rate": 3000.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
   {
     "item_name": "MA RED OXIDE 4LT- ALTO (MAXBEN)",
     "group_name": "PAINTS",
-    "purchase_rate": 521.3989868164062,
-    "sale_rate": 580.0,
+    "purchase_rate": 573.9010009765625,
+    "sale_rate": 650.0,
     "hsn_code": "32081010",
     "unit": "Nos"
   },
