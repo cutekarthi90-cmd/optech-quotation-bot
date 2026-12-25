@@ -23210,7 +23210,7 @@
   {
     "item_name": "BL 4\" GRINDING WHEEL (JB)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 21.989999771118164,
+    "purchase_rate": 24.0,
     "sale_rate": 30.0,
     "hsn_code": "68042210",
     "unit": "Nos"
@@ -111634,7 +111634,7 @@
   {
     "item_name": "PI 5\" PIPE CLAMP",
     "group_name": "PLUMBING",
-    "purchase_rate": 20.590999603271484,
+    "purchase_rate": 32.20000076293945,
     "sale_rate": 35.0,
     "hsn_code": "73079910",
     "unit": "Nos"
