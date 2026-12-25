@@ -24882,7 +24882,7 @@
   {
     "item_name": "BO 1 X 3/8 BOLT (GI)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 119.98999786376953,
+    "purchase_rate": 124.98999786376953,
     "sale_rate": 135.0,
     "hsn_code": "73181500",
     "unit": "Kg"
@@ -25682,7 +25682,7 @@
   {
     "item_name": "BO 3 X 5/8 BOLT (GI)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 124.0,
+    "purchase_rate": 122.0,
     "sale_rate": 140.0,
     "hsn_code": "73181500",
     "unit": "Kg"
@@ -25842,7 +25842,7 @@
   {
     "item_name": "BO 4 X 5/8 BOLT (GI)+",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 124.0,
+    "purchase_rate": 122.0,
     "sale_rate": 140.0,
     "hsn_code": "73181500",
     "unit": "Kg"
@@ -108426,7 +108426,7 @@
   {
     "item_name": "NU 5/8 NUT (GI)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 130.0,
+    "purchase_rate": 127.98999786376953,
     "sale_rate": 147.0,
     "hsn_code": "73181600",
     "unit": "Kg"
