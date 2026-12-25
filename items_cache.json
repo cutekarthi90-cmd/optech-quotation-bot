@@ -90666,8 +90666,8 @@
   {
     "item_name": "LU 25SQ X 8MM LUGS (COPPER-ROUND)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 15.710000038146973,
-    "sale_rate": 22.0,
+    "purchase_rate": 25.540000915527344,
+    "sale_rate": 35.0,
     "hsn_code": "85369090",
     "unit": "Nos"
   },
@@ -90802,8 +90802,8 @@
   {
     "item_name": "LU 4SQ MM LUGS (ALU)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 1.149999976158142,
-    "sale_rate": 2.5,
+    "purchase_rate": 1.7400000095367432,
+    "sale_rate": 3.0,
     "hsn_code": "85369090",
     "unit": "Nos"
   },
