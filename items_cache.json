@@ -117162,7 +117162,7 @@
   {
     "item_name": "PPR 1\" ELBOW",
     "group_name": "PLUMBING",
-    "purchase_rate": 27.25,
+    "purchase_rate": 29.729999542236328,
     "sale_rate": 35.0,
     "hsn_code": "39172390",
     "unit": "Nos"
@@ -117330,8 +117330,8 @@
   {
     "item_name": "PPR 1\" X 3/4\" BRASS MTA",
     "group_name": "PLUMBING",
-    "purchase_rate": 138.39999389648438,
-    "sale_rate": 165.0,
+    "purchase_rate": 190.4499969482422,
+    "sale_rate": 210.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
