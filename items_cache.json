@@ -91922,8 +91922,8 @@
   {
     "item_name": "MA 1LT  DARK GREY (MAXBEN) HAMMER TONE",
     "group_name": "PAINTS",
-    "purchase_rate": 250.90199279785156,
-    "sale_rate": 300.0,
+    "purchase_rate": 286.3110046386719,
+    "sale_rate": 320.0,
     "hsn_code": "32081010",
     "unit": "Nos"
   },
@@ -93187,15 +93187,15 @@
     "item_name": "MA EN 1LT DARK BROWN (MAXBEN)",
     "group_name": "PAINTS",
     "purchase_rate": 253.93699645996094,
-    "sale_rate": 300.0,
+    "sale_rate": 280.0,
     "hsn_code": "32081010",
     "unit": "Nos"
   },
   {
     "item_name": "MA EN 1LT DARK GREEN (MAXBEN)",
     "group_name": "PAINTS",
-    "purchase_rate": 223.58599853515625,
-    "sale_rate": 250.0,
+    "purchase_rate": 267.0799865722656,
+    "sale_rate": 300.0,
     "hsn_code": "32081010",
     "unit": "Nos"
   },
@@ -93210,16 +93210,16 @@
   {
     "item_name": "MA EN 1LT GO BROWN (MAXBEN)",
     "group_name": "PAINTS",
-    "purchase_rate": 210.4340057373047,
-    "sale_rate": 230.0,
+    "purchase_rate": 253.93699645996094,
+    "sale_rate": 280.0,
     "hsn_code": "32081010",
     "unit": "Nos"
   },
   {
     "item_name": "MA EN 1LT GO YELLOW (MAXBEN)",
     "group_name": "PAINTS",
-    "purchase_rate": 258.9949951171875,
-    "sale_rate": 285.0,
+    "purchase_rate": 267.0799865722656,
+    "sale_rate": 300.0,
     "hsn_code": "32081010",
     "unit": "Nos"
   },
@@ -121883,7 +121883,7 @@
     "item_name": "PUSH BUTTON BOX (4WAY)",
     "group_name": "ELECTRICALS",
     "purchase_rate": 101.08000183105469,
-    "sale_rate": 240.0,
+    "sale_rate": 350.0,
     "hsn_code": "85365090",
     "unit": "Nos"
   },
