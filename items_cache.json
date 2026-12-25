@@ -109650,8 +109650,8 @@
   {
     "item_name": "PACKING TAPE (WHITE-19MM) 2.5KG",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 130.0,
-    "sale_rate": 180.0,
+    "purchase_rate": 150.0,
+    "sale_rate": 200.0,
     "hsn_code": "",
     "unit": "Roll"
   },
@@ -152496,14 +152496,6 @@
     "unit": "Nos"
   },
   {
-    "item_name": "TARA 1LT CLEAR LACQUER-0502",
-    "group_name": "PAINTS",
-    "purchase_rate": 305.3299865722656,
-    "sale_rate": 350.0,
-    "hsn_code": "32089022",
-    "unit": "Nos"
-  },
-  {
     "item_name": "TARA 1LT FLOOR COAT-BLACK",
     "group_name": "PAINTS",
     "purchase_rate": 451.76300048828125,
@@ -152520,6 +152512,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "TARA 1LT NC-CLEAR LACQUER-0502",
+    "group_name": "PAINTS",
+    "purchase_rate": 305.3299865722656,
+    "sale_rate": 350.0,
+    "hsn_code": "32089022",
+    "unit": "Nos"
+  },
+  {
     "item_name": "TARA 20LT FLOOR COAT-YELLOW",
     "group_name": "PAINTS",
     "purchase_rate": 8663.08984375,
@@ -152528,11 +152528,27 @@
     "unit": "Nos"
   },
   {
+    "item_name": "TARA 20LT NC-CLEAR LACQUER-0502",
+    "group_name": "PAINTS",
+    "purchase_rate": 5740.0,
+    "sale_rate": 6300.0,
+    "hsn_code": "32089022",
+    "unit": "Nos"
+  },
+  {
     "item_name": "TARA 4LT FLOOR COAT-YELLOW",
     "group_name": "PAINTS",
     "purchase_rate": 1746.5179443359375,
     "sale_rate": 1920.0,
     "hsn_code": "32089021",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "TARA 4LT NC-CLEAR LACQUER-0502",
+    "group_name": "PAINTS",
+    "purchase_rate": 1185.0,
+    "sale_rate": 1300.0,
+    "hsn_code": "32089022",
     "unit": "Nos"
   },
   {
