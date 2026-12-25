@@ -59314,8 +59314,8 @@
   {
     "item_name": "FE 1KG FEVICOL-SH (MRP=RS:350)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 249.4199981689453,
-    "sale_rate": 300.0,
+    "purchase_rate": 279.489990234375,
+    "sale_rate": 310.0,
     "hsn_code": "35061000",
     "unit": "Nos"
   },
@@ -59354,7 +59354,7 @@
   {
     "item_name": "FE 1LT FEVICOL SR-998",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 469.6099853515625,
+    "purchase_rate": 458.04998779296875,
     "sale_rate": 520.0,
     "hsn_code": "35061000",
     "unit": "Nos"
@@ -153306,7 +153306,7 @@
   {
     "item_name": "TERMINATOR WOOD 320ML (SPRAY)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 181.5500030517578,
+    "purchase_rate": 182.1300048828125,
     "sale_rate": 210.0,
     "hsn_code": "38089990",
     "unit": "Nos"
