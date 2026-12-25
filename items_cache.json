@@ -93986,8 +93986,8 @@
   {
     "item_name": "MA SK 4LTR SKPS GREY (MAXBEN)",
     "group_name": "PAINTS",
-    "purchase_rate": 710.2150268554688,
-    "sale_rate": 780.0,
+    "purchase_rate": 742.5889892578125,
+    "sale_rate": 820.0,
     "hsn_code": "32081010",
     "unit": "Nos"
   },
@@ -94090,16 +94090,16 @@
   {
     "item_name": "MA YELLOW PRIMER-20LT (MAXBEN )",
     "group_name": "PAINTS",
-    "purchase_rate": 3500.490966796875,
-    "sale_rate": 3850.0,
+    "purchase_rate": 3662.363037109375,
+    "sale_rate": 4050.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
   {
     "item_name": "MA YELLOW PRIMER-4LT (MAXBEN )",
     "group_name": "PAINTS",
-    "purchase_rate": 737.56298828125,
-    "sale_rate": 810.0,
+    "purchase_rate": 769.905029296875,
+    "sale_rate": 850.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
