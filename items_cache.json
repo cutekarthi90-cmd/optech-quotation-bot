@@ -136200,14 +136200,6 @@
     "unit": "Pocket"
   },
   {
-    "item_name": "SCOTCH PAD (JB) PS",
-    "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 0.0,
-    "sale_rate": 29.4,
-    "hsn_code": "68053000",
-    "unit": "Nos"
-  },
-  {
     "item_name": "SCOTCH PAD (JB-PKT-5PS)",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 98.55999755859375,
@@ -136228,6 +136220,14 @@
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 22.84000015258789,
     "sale_rate": 52.5,
+    "hsn_code": "68053000",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "SCOTCH PAD (SMALL) 2 PS SET",
+    "group_name": "PAINT ACCESORIES",
+    "purchase_rate": 23.1299991607666,
+    "sale_rate": 40.0,
     "hsn_code": "68053000",
     "unit": "Nos"
   },
