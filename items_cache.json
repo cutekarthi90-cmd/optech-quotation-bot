@@ -64018,8 +64018,8 @@
   {
     "item_name": "FOOT VALVE 2 1/2\" CRI",
     "group_name": "PLUMBING",
-    "purchase_rate": 1052.9200439453125,
-    "sale_rate": 1250.0,
+    "purchase_rate": 597.0999755859375,
+    "sale_rate": 700.0,
     "hsn_code": "84813000",
     "unit": "Nos"
   },
@@ -140634,7 +140634,7 @@
   {
     "item_name": "SP 50 ML SOLUTION",
     "group_name": "PLUMBING",
-    "purchase_rate": 13.390000343322754,
+    "purchase_rate": 12.949999809265137,
     "sale_rate": 20.0,
     "hsn_code": "35061000",
     "unit": "Nos"
@@ -166058,8 +166058,8 @@
   {
     "item_name": "UPVC 3\" COUPLING (PRINCE)",
     "group_name": "PLUMBING",
-    "purchase_rate": 119.69000244140625,
-    "sale_rate": 150.0,
+    "purchase_rate": 110.19999694824219,
+    "sale_rate": 140.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
