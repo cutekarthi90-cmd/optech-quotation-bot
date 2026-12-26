@@ -171562,7 +171562,7 @@
   {
     "item_name": "VI 1 1/4\" 6KG PVC PIPE (VIJAY)",
     "group_name": "PLUMBING",
-    "purchase_rate": 200.60000610351562,
+    "purchase_rate": 198.24000549316406,
     "sale_rate": 230.0,
     "hsn_code": "39172390",
     "unit": "LENGTH"
@@ -178266,8 +178266,8 @@
   {
     "item_name": "WI 3/4\" 1.5MM PIPE(VIJAY)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 39.75,
-    "sale_rate": 45.0,
+    "purchase_rate": 39.290000915527344,
+    "sale_rate": 44.0,
     "hsn_code": "39172390",
     "unit": "LENGTH"
   },
