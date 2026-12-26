@@ -16707,7 +16707,7 @@
     "item_name": "AST 1 1/2\" MTA  (ASTARL)",
     "group_name": "PLUMBING",
     "purchase_rate": 14.539999961853027,
-    "sale_rate": 28.0,
+    "sale_rate": 20.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
@@ -49082,8 +49082,8 @@
   {
     "item_name": "DR 5MM CST TAP SET (TOTEM)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 194.00999450683594,
-    "sale_rate": 240.0,
+    "purchase_rate": 205.1699981689453,
+    "sale_rate": 250.0,
     "hsn_code": "82075000",
     "unit": "Nos"
   },
