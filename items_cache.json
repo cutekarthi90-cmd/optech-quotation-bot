@@ -1136,14 +1136,6 @@
     "unit": "Nos"
   },
   {
-    "item_name": "555 STEEL WIRE BRUSH",
-    "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 52.029998779296875,
-    "sale_rate": 75.0,
-    "hsn_code": "96032100",
-    "unit": "Nos"
-  },
-  {
     "item_name": "5TON X 3MTR LIFTING BELT KANVEE",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 819.8800048828125,
@@ -136224,7 +136216,7 @@
     "unit": "Nos"
   },
   {
-    "item_name": "SCOTCH PAD (SMALL) 2 PS SET",
+    "item_name": "SCOTCH PAD (SMALL) VICKY",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 23.1299991607666,
     "sale_rate": 40.0,
@@ -147784,7 +147776,7 @@
     "unit": "Pocket"
   },
   {
-    "item_name": "STEEL WOOL (200GM) VICKY",
+    "item_name": "STEEL WOOL (200GM) VEL",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 70.09200286865234,
     "sale_rate": 90.0,
@@ -171853,6 +171845,14 @@
     "purchase_rate": 386.1499938964844,
     "sale_rate": 472.5,
     "hsn_code": "8203",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "VICKY KAMBI BRUSH-555",
+    "group_name": "PAINT ACCESORIES",
+    "purchase_rate": 52.029998779296875,
+    "sale_rate": 75.0,
+    "hsn_code": "96032100",
     "unit": "Nos"
   },
   {
