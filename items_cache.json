@@ -1136,6 +1136,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "555 STEEL WIRE BRUSH",
+    "group_name": "PAINT ACCESORIES",
+    "purchase_rate": 52.029998779296875,
+    "sale_rate": 75.0,
+    "hsn_code": "96032100",
+    "unit": "Nos"
+  },
+  {
     "item_name": "5TON X 3MTR LIFTING BELT KANVEE",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 819.8800048828125,
@@ -147768,14 +147776,6 @@
     "unit": "Nos"
   },
   {
-    "item_name": "STEEL WOOL (100GM) VICKY",
-    "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 35.41999816894531,
-    "sale_rate": 45.0,
-    "hsn_code": "73231000",
-    "unit": "Nos"
-  },
-  {
     "item_name": "STEEL WOOL (200GM) NRML",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 50.0,
@@ -147790,6 +147790,14 @@
     "sale_rate": 90.0,
     "hsn_code": "73231000",
     "unit": "Pocket"
+  },
+  {
+    "item_name": "STEEL WOOL (50GM) VICKY",
+    "group_name": "PAINT ACCESORIES",
+    "purchase_rate": 19.31999969482422,
+    "sale_rate": 30.0,
+    "hsn_code": "73231000",
+    "unit": "Nos"
   },
   {
     "item_name": "STELLER 50W 2X2 PANEL LIGHT",
