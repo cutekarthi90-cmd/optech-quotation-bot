@@ -4906,8 +4906,8 @@
   {
     "item_name": "ARALDITE 450GM",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 745.5,
-    "sale_rate": 810.0,
+    "purchase_rate": 783.8900146484375,
+    "sale_rate": 860.0,
     "hsn_code": "35069190",
     "unit": "Nos"
   },
@@ -139290,7 +139290,7 @@
   {
     "item_name": "SP 10NO BOX SPANNER (3/8)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 40.13999938964844,
+    "purchase_rate": 39.5,
     "sale_rate": 60.0,
     "hsn_code": "82042000",
     "unit": "Nos"
