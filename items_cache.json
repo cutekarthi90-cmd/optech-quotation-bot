@@ -40378,8 +40378,8 @@
   {
     "item_name": "CPVC 1/2\" BALLVALVE (PRINCE)",
     "group_name": "PLUMBING",
-    "purchase_rate": 61.040000915527344,
-    "sale_rate": 75.0,
+    "purchase_rate": 53.400001525878906,
+    "sale_rate": 65.0,
     "hsn_code": "84818090",
     "unit": "Nos"
   },
@@ -40410,7 +40410,7 @@
   {
     "item_name": "CPVC 1/2\" ELBOW",
     "group_name": "PLUMBING",
-    "purchase_rate": 10.829999923706055,
+    "purchase_rate": 9.869999885559082,
     "sale_rate": 14.0,
     "hsn_code": "39172390",
     "unit": "Nos"
@@ -40426,7 +40426,7 @@
   {
     "item_name": "CPVC 1/2\" MTA",
     "group_name": "PLUMBING",
-    "purchase_rate": 7.409999847412109,
+    "purchase_rate": 6.760000228881836,
     "sale_rate": 12.0,
     "hsn_code": "39172390",
     "unit": "Nos"
@@ -40466,7 +40466,7 @@
   {
     "item_name": "CPVC 1/2\" UNION",
     "group_name": "PLUMBING",
-    "purchase_rate": 33.630001068115234,
+    "purchase_rate": 30.68000030517578,
     "sale_rate": 42.0,
     "hsn_code": "39172390",
     "unit": "Nos"
