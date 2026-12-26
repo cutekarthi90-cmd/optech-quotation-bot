@@ -20962,7 +20962,7 @@
   {
     "item_name": "BE 1 1/2\" PVC BEND (FINOLEX) 15KG",
     "group_name": "PLUMBING",
-    "purchase_rate": 46.61000061035156,
+    "purchase_rate": 46.900001525878906,
     "sale_rate": 80.0,
     "hsn_code": "39172390",
     "unit": "Nos"
@@ -37618,8 +37618,8 @@
   {
     "item_name": "CO 6\" LONG COUPLING",
     "group_name": "PLUMBING",
-    "purchase_rate": 238.9499969482422,
-    "sale_rate": 290.0,
+    "purchase_rate": 253.2899932861328,
+    "sale_rate": 300.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
