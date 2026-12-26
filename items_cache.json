@@ -43634,7 +43634,7 @@
   {
     "item_name": "DANGER STICKER (SMALL)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 11.800000190734863,
+    "purchase_rate": 14.15999984741211,
     "sale_rate": 20.0,
     "hsn_code": "48211020",
     "unit": "Nos"
@@ -89938,7 +89938,7 @@
   {
     "item_name": "LT 25A MNX  CONTACTOR",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 1932.8399658203125,
+    "purchase_rate": 1900.0,
     "sale_rate": 2150.0,
     "hsn_code": "85365010",
     "unit": "Nos"
@@ -89954,8 +89954,8 @@
   {
     "item_name": "LT 2A MCB",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 318.6000061035156,
-    "sale_rate": 440.0,
+    "purchase_rate": 347.3900146484375,
+    "sale_rate": 450.0,
     "hsn_code": "85362030",
     "unit": "Nos"
   },
@@ -90002,8 +90002,8 @@
   {
     "item_name": "LT 4A MCB",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 283.20001220703125,
-    "sale_rate": 400.0,
+    "purchase_rate": 347.3900146484375,
+    "sale_rate": 450.0,
     "hsn_code": "85362030",
     "unit": "Nos"
   },
@@ -90050,8 +90050,8 @@
   {
     "item_name": "LT 9A - 15A RELAY (MN2) CONTACTOR",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 1485.1400146484375,
-    "sale_rate": 1660.0,
+    "purchase_rate": 2018.97998046875,
+    "sale_rate": 2220.0,
     "hsn_code": "85365010",
     "unit": "Nos"
   },
@@ -178346,7 +178346,7 @@
   {
     "item_name": "WI BEND 1\" (MS)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 40.119998931884766,
+    "purchase_rate": 42.47999954223633,
     "sale_rate": 50.0,
     "hsn_code": "73079110",
     "unit": "Nos"
