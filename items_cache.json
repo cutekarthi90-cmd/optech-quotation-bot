@@ -164442,8 +164442,8 @@
   {
     "item_name": "UPVC 1 1/2\" X 1 1/4\" R.TEE (ASHIRVAD)",
     "group_name": "PLUMBING",
-    "purchase_rate": 73.30999755859375,
-    "sale_rate": 82.0,
+    "purchase_rate": 91.47000122070312,
+    "sale_rate": 100.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -164474,8 +164474,8 @@
   {
     "item_name": "UPVC 1 1/2\" X 1\" TEE (ASHIRVAD)",
     "group_name": "PLUMBING",
-    "purchase_rate": 64.98999786376953,
-    "sale_rate": 72.0,
+    "purchase_rate": 86.08999633789062,
+    "sale_rate": 95.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
