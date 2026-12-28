@@ -112547,7 +112547,7 @@
     "item_name": "PLA 11PIN 240V AC",
     "group_name": "ELECTRICALS",
     "purchase_rate": 377.6000061035156,
-    "sale_rate": 470.0,
+    "sale_rate": 450.0,
     "hsn_code": "85364900",
     "unit": "Nos"
   },
@@ -112595,7 +112595,7 @@
     "item_name": "PLA 14PIN 240V AC",
     "group_name": "ELECTRICALS",
     "purchase_rate": 271.3999938964844,
-    "sale_rate": 360.0,
+    "sale_rate": 350.0,
     "hsn_code": "85364900",
     "unit": "Nos"
   },
