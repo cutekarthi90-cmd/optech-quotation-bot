@@ -5818,8 +5818,8 @@
   {
     "item_name": "AS 1LT WT WHITE (MACHINE COLORANT)+",
     "group_name": "PAINTS",
-    "purchase_rate": 700.6300048828125,
-    "sale_rate": 740.0,
+    "purchase_rate": 723.0449829101562,
+    "sale_rate": 760.0,
     "hsn_code": "32139000",
     "unit": "Litre"
   },
@@ -6754,8 +6754,8 @@
   {
     "item_name": "AS AC2G-4LT ACE EML (ASIAN)+",
     "group_name": "PAINTS",
-    "purchase_rate": 827.2999877929688,
-    "sale_rate": 870.0,
+    "purchase_rate": 849.718017578125,
+    "sale_rate": 900.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -13970,8 +13970,8 @@
   {
     "item_name": "AS SA 1LT BLACK (SATIN-ENAMEL) ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 329.5740051269531,
-    "sale_rate": 345.0,
+    "purchase_rate": 340.78399658203125,
+    "sale_rate": 360.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
