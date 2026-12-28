@@ -14736,14 +14736,6 @@
     "unit": "Nos"
   },
   {
-    "item_name": "AS TA1-10LT TRAC ADV (ASIAN)",
-    "group_name": "PAINTS",
-    "purchase_rate": 1657.958984375,
-    "sale_rate": 1745.0,
-    "hsn_code": "32081010",
-    "unit": "Nos"
-  },
-  {
     "item_name": "AS TA1-1LT TRAC ADV (ASIAN)+",
     "group_name": "PAINTS",
     "purchase_rate": 183.843994140625,
@@ -14784,10 +14776,18 @@
     "unit": "Nos"
   },
   {
+    "item_name": "AS TA2-10LT TRAC ADV (ASIAN)",
+    "group_name": "PAINTS",
+    "purchase_rate": 1747.6390380859375,
+    "sale_rate": 1840.0,
+    "hsn_code": "32081010",
+    "unit": "Nos"
+  },
+  {
     "item_name": "AS TA2-20LT TRAC ADV (ASIAN)",
     "group_name": "PAINTS",
-    "purchase_rate": 3269.95703125,
-    "sale_rate": 3440.0,
+    "purchase_rate": 3382.056884765625,
+    "sale_rate": 3560.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
