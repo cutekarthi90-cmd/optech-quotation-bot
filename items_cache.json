@@ -77728,6 +77728,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "HRC FUSE 400A",
+    "group_name": "ELECTRICALS",
+    "purchase_rate": 1259.2900390625,
+    "sale_rate": 1450.0,
+    "hsn_code": "85361040",
+    "unit": "Nos"
+  },
+  {
     "item_name": "HRC FUSE 4A",
     "group_name": "GENERAL 14.5 %",
     "purchase_rate": 40.18000030517578,
@@ -85202,8 +85210,8 @@
   {
     "item_name": "KV 3 KVAR (L&T)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 601.7999877929688,
-    "sale_rate": 700.0,
+    "purchase_rate": 677.9199829101562,
+    "sale_rate": 770.0,
     "hsn_code": "85321000",
     "unit": "Nos"
   },
@@ -112538,8 +112546,8 @@
   {
     "item_name": "PLA 11PIN 240V AC",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 321.30999755859375,
-    "sale_rate": 430.0,
+    "purchase_rate": 377.6000061035156,
+    "sale_rate": 470.0,
     "hsn_code": "85364900",
     "unit": "Nos"
   },
@@ -112586,8 +112594,8 @@
   {
     "item_name": "PLA 14PIN 240V AC",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 259.6000061035156,
-    "sale_rate": 330.0,
+    "purchase_rate": 271.3999938964844,
+    "sale_rate": 360.0,
     "hsn_code": "85364900",
     "unit": "Nos"
   },
