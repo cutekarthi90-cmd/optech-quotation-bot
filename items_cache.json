@@ -1314,7 +1314,7 @@
   {
     "item_name": "AA CELL (BIG) DUROCELL",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 17.350000381469727,
+    "purchase_rate": 18.31999969482422,
     "sale_rate": 25.0,
     "hsn_code": "85061000",
     "unit": "Nos"
@@ -1330,7 +1330,7 @@
   {
     "item_name": "AAA CELL (SMALL) DUROCELL",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 19.510000228881836,
+    "purchase_rate": 21.989999771118164,
     "sale_rate": 25.0,
     "hsn_code": "85061000",
     "unit": "Nos"
