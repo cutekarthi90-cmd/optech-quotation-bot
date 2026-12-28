@@ -39602,8 +39602,8 @@
   {
     "item_name": "CPVC 1 1/2\" MTA (ASHIRVAD)",
     "group_name": "PLUMBING",
-    "purchase_rate": 83.77999877929688,
-    "sale_rate": 92.0,
+    "purchase_rate": 84.95999908447266,
+    "sale_rate": 93.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -164482,8 +164482,8 @@
   {
     "item_name": "UPVC 1 1/2\" X 3/4\" R BUSH",
     "group_name": "PLUMBING",
-    "purchase_rate": 29.450000762939453,
-    "sale_rate": 40.0,
+    "purchase_rate": 22.190000534057617,
+    "sale_rate": 35.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
