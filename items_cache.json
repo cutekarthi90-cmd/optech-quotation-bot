@@ -164651,7 +164651,7 @@
     "item_name": "UPVC 1 1/4\" PIPE (6MTR -ASHIRVAD)",
     "group_name": "PLUMBING",
     "purchase_rate": 665.8699951171875,
-    "sale_rate": 775.0,
+    "sale_rate": 735.0,
     "hsn_code": "39172390",
     "unit": "LENGTH"
   },
@@ -164963,7 +164963,7 @@
     "item_name": "UPVC 1\" PIPE (6M) (ASHIRVAD)",
     "group_name": "PLUMBING",
     "purchase_rate": 467.67999267578125,
-    "sale_rate": 550.0,
+    "sale_rate": 520.0,
     "hsn_code": "39172390",
     "unit": "LENGTH"
   },
