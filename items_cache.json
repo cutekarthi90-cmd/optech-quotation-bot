@@ -164642,7 +164642,7 @@
   {
     "item_name": "UPVC 1 1/4\" PIPE (6MTR -ASHIRVAD)",
     "group_name": "PLUMBING",
-    "purchase_rate": 700.9199829101562,
+    "purchase_rate": 665.8699951171875,
     "sale_rate": 775.0,
     "hsn_code": "39172390",
     "unit": "LENGTH"
@@ -164690,8 +164690,8 @@
   {
     "item_name": "UPVC 1 1/4\" TEE (ASHIRVAD)",
     "group_name": "PLUMBING",
-    "purchase_rate": 51.61000061035156,
-    "sale_rate": 57.0,
+    "purchase_rate": 54.47999954223633,
+    "sale_rate": 60.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
@@ -164730,7 +164730,7 @@
   {
     "item_name": "UPVC 1 1/4\" X 1\" REDUCER (ASHIRVAD)",
     "group_name": "PLUMBING",
-    "purchase_rate": 32.52000045776367,
+    "purchase_rate": 35.63999938964844,
     "sale_rate": 40.0,
     "hsn_code": "39172390",
     "unit": "Nos"
