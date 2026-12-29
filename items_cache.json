@@ -82026,7 +82026,7 @@
   {
     "item_name": "JOHNSON IC WHITE",
     "group_name": "PLUMBING",
-    "purchase_rate": 1229.56005859375,
+    "purchase_rate": 1296.06005859375,
     "sale_rate": 1750.0,
     "hsn_code": "69109000",
     "unit": "Nos"
@@ -164770,8 +164770,8 @@
   {
     "item_name": "UPVC 1 1/4\" X 3/4\" BUSH (ASHIRVAD)",
     "group_name": "PLUMBING",
-    "purchase_rate": 17.18000030517578,
-    "sale_rate": 24.0,
+    "purchase_rate": 22.190000534057617,
+    "sale_rate": 26.0,
     "hsn_code": "39172390",
     "unit": "Nos"
   },
