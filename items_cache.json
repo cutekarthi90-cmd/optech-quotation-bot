@@ -164576,6 +164576,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "UPVC 1 1/4\" CLAMP (SS)",
+    "group_name": "PLUMBING",
+    "purchase_rate": 8.010000228881836,
+    "sale_rate": 12.0,
+    "hsn_code": "73012090",
+    "unit": "Nos"
+  },
+  {
     "item_name": "UPVC 1 1/4\" COUPLER (ASHIRVAD)",
     "group_name": "PLUMBING",
     "purchase_rate": 26.229999542236328,
@@ -164837,6 +164845,14 @@
     "purchase_rate": 15.460000038146973,
     "sale_rate": 20.0,
     "hsn_code": "83089099",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "UPVC 1\" CLAMP (SS)",
+    "group_name": "PLUMBING",
+    "purchase_rate": 7.050000190734863,
+    "sale_rate": 10.0,
+    "hsn_code": "73079910",
     "unit": "Nos"
   },
   {
