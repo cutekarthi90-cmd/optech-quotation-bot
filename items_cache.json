@@ -88298,7 +88298,7 @@
   {
     "item_name": "LEX 32A 3P MCB (LEXIC) S",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 1263.25,
+    "purchase_rate": 1207.8499755859375,
     "sale_rate": 1400.0,
     "hsn_code": "85369090",
     "unit": "Nos"
@@ -118170,8 +118170,8 @@
   {
     "item_name": "PPR 4\" FLANGE",
     "group_name": "PLUMBING",
-    "purchase_rate": 590.5900268554688,
-    "sale_rate": 680.0,
+    "purchase_rate": 644.280029296875,
+    "sale_rate": 710.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
