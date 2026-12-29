@@ -118194,8 +118194,8 @@
   {
     "item_name": "PPR 4\" PIPE PN 16",
     "group_name": "PLUMBING",
-    "purchase_rate": 3270.0,
-    "sale_rate": 3800.0,
+    "purchase_rate": 4375.64990234375,
+    "sale_rate": 4815.0,
     "hsn_code": "39172390",
     "unit": "LENGTH"
   },
@@ -150792,10 +150792,10 @@
     "unit": "Nos"
   },
   {
-    "item_name": "TANK 1500LTR SARAL (WHITE)",
+    "item_name": "TANK 1500LTR VETUS SILK",
     "group_name": "PLUMBING",
-    "purchase_rate": 7500.0,
-    "sale_rate": 8350.0,
+    "purchase_rate": 8400.0,
+    "sale_rate": 9500.0,
     "hsn_code": "38251000",
     "unit": "Nos"
   },
