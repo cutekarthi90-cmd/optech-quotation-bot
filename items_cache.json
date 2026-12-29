@@ -15786,8 +15786,8 @@
   {
     "item_name": "AS UP-10 10LT (ASIAN)",
     "group_name": "PAINTS",
-    "purchase_rate": 4909.97998046875,
-    "sale_rate": 5170.0,
+    "purchase_rate": 5324.75,
+    "sale_rate": 5600.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -35530,7 +35530,7 @@
   {
     "item_name": "CHALK POWDER (AGARAM-1KG=20NO)",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 22.0,
+    "purchase_rate": 21.600000381469727,
     "sale_rate": 30.0,
     "hsn_code": "25090000",
     "unit": "Kg"
