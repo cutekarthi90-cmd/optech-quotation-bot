@@ -17698,7 +17698,7 @@
   {
     "item_name": "AST 3/4\" ELBOW-HVY (ASTRAL)",
     "group_name": "PLUMBING",
-    "purchase_rate": 10.369999885559082,
+    "purchase_rate": 9.869999885559082,
     "sale_rate": 15.0,
     "hsn_code": "39174000",
     "unit": "Nos"
@@ -18274,7 +18274,7 @@
   {
     "item_name": "AST 6\" X 5\" REDUCER (ASTRAL)",
     "group_name": "PLUMBING",
-    "purchase_rate": 253.97999572753906,
+    "purchase_rate": 241.72999572753906,
     "sale_rate": 290.0,
     "hsn_code": "39174000",
     "unit": "Nos"
