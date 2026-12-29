@@ -121128,6 +121128,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "PRESSURE SWITCH",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 979.4000244140625,
+    "sale_rate": 1100.0,
+    "hsn_code": "90322090",
+    "unit": "Nos"
+  },
+  {
     "item_name": "PRESSURE SWITCH 14BAR",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 1187.0799560546875,
