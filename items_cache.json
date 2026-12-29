@@ -32696,6 +32696,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "CALLING BELL (ELLEYS) WIRELESS",
+    "group_name": "ELECTRICALS",
+    "purchase_rate": 650.0,
+    "sale_rate": 750.0,
+    "hsn_code": "85311090",
+    "unit": "Nos"
+  },
+  {
     "item_name": "CAMERA BOX 4\" X 4\" X 2\" (ANCHOR)",
     "group_name": "ELECTRICALS",
     "purchase_rate": 28.489999771118164,
@@ -37146,7 +37154,7 @@
   {
     "item_name": "CO 120/150MFD CONDENSOR (HAVELLS)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 300.0,
+    "purchase_rate": 310.0,
     "sale_rate": 380.0,
     "hsn_code": "85322100",
     "unit": "Nos"
