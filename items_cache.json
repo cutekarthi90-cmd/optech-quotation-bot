@@ -21226,7 +21226,7 @@
   {
     "item_name": "BE 4\" PVC BEND (FINOLEX) 6KG",
     "group_name": "PLUMBING",
-    "purchase_rate": 192.92999267578125,
+    "purchase_rate": 204.5,
     "sale_rate": 260.0,
     "hsn_code": "39172390",
     "unit": "Nos"
@@ -25074,8 +25074,8 @@
   {
     "item_name": "BO 100MM X 12MM BOLT (GI)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 123.9000015258789,
-    "sale_rate": 140.0,
+    "purchase_rate": 128.6199951171875,
+    "sale_rate": 142.0,
     "hsn_code": "73181500",
     "unit": "Kg"
   },
