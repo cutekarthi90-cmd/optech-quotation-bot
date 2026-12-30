@@ -67194,8 +67194,8 @@
   {
     "item_name": "GEM 20A 3POLE METAL PLUG",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 178.41000366210938,
-    "sale_rate": 210.0,
+    "purchase_rate": 221.25999450683594,
+    "sale_rate": 250.0,
     "hsn_code": "85366910",
     "unit": "Nos"
   },
@@ -67226,8 +67226,8 @@
   {
     "item_name": "GEM 30A 3POLE METAL SOCKET",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 368.1600036621094,
-    "sale_rate": 420.0,
+    "purchase_rate": 376.1300048828125,
+    "sale_rate": 430.0,
     "hsn_code": "85366190",
     "unit": "Nos"
   },
@@ -67322,7 +67322,7 @@
   {
     "item_name": "GEM AC BOX 20A (TP)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 672.5999755859375,
+    "purchase_rate": 678.5,
     "sale_rate": 775.0,
     "hsn_code": "8537",
     "unit": "Nos"
@@ -67330,7 +67330,7 @@
   {
     "item_name": "GEM AC BOX 30A (TP)",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 1400.6600341796875,
+    "purchase_rate": 1434.43994140625,
     "sale_rate": 1540.0,
     "hsn_code": "85371000",
     "unit": "Nos"
