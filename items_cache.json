@@ -17754,7 +17754,7 @@
   {
     "item_name": "AST 3/4\" X 1/2\" BR.FTA (ASTRAL)",
     "group_name": "PLUMBING",
-    "purchase_rate": 107.9000015258789,
+    "purchase_rate": 102.69999694824219,
     "sale_rate": 140.0,
     "hsn_code": "39174000",
     "unit": "Nos"
@@ -17986,8 +17986,8 @@
   {
     "item_name": "AST 4\" TEE-ASTRAL (HVY)",
     "group_name": "PLUMBING",
-    "purchase_rate": 223.5,
-    "sale_rate": 250.0,
+    "purchase_rate": 235.41000366210938,
+    "sale_rate": 260.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
@@ -122018,8 +122018,8 @@
   {
     "item_name": "PUSH COCK  URINAL (SATHYAM) MALE",
     "group_name": "PLUMBING",
-    "purchase_rate": 432.3800048828125,
-    "sale_rate": 500.0,
+    "purchase_rate": 494.8800048828125,
+    "sale_rate": 550.0,
     "hsn_code": "84818020",
     "unit": "Nos"
   },
@@ -122098,16 +122098,16 @@
   {
     "item_name": "PUSH COCK (SATHYAM) MALE",
     "group_name": "PLUMBING",
-    "purchase_rate": 476.0,
-    "sale_rate": 540.0,
+    "purchase_rate": 494.8800048828125,
+    "sale_rate": 550.0,
     "hsn_code": "84818020",
     "unit": "Nos"
   },
   {
     "item_name": "PUSH COCK (SATHYAM)FEMALE",
     "group_name": "PLUMBING",
-    "purchase_rate": 432.3800048828125,
-    "sale_rate": 490.0,
+    "purchase_rate": 494.8800048828125,
+    "sale_rate": 550.0,
     "hsn_code": "84818020",
     "unit": "Nos"
   },
@@ -158838,6 +158838,14 @@
     "sale_rate": 30.0,
     "hsn_code": "73181500",
     "unit": "Kg"
+  },
+  {
+    "item_name": "U BOLT 5\"",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 42.95000076293945,
+    "sale_rate": 60.0,
+    "hsn_code": "73079190",
+    "unit": "Nos"
   },
   {
     "item_name": "U BOLT 8\"",
