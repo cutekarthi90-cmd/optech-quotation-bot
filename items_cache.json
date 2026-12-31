@@ -149730,7 +149730,7 @@
   {
     "item_name": "SURYA PLUS 10KG",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 305.54998779296875,
+    "purchase_rate": 320.0,
     "sale_rate": 350.0,
     "hsn_code": "25222000",
     "unit": "Nos"
@@ -149738,7 +149738,7 @@
   {
     "item_name": "SURYA PLUS 25KG",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 696.0,
+    "purchase_rate": 715.0,
     "sale_rate": 800.0,
     "hsn_code": "25222000",
     "unit": "Nos"
@@ -149746,7 +149746,7 @@
   {
     "item_name": "SURYA PLUS 5KG",
     "group_name": "PAINT ACCESORIES",
-    "purchase_rate": 165.89999389648438,
+    "purchase_rate": 175.0,
     "sale_rate": 190.0,
     "hsn_code": "25222000",
     "unit": "Nos"
