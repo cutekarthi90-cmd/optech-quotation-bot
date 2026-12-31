@@ -179626,7 +179626,7 @@
   {
     "item_name": "WT  WASTE HOSE 1 1/4\" (WATER TEC)",
     "group_name": "PLUMBING",
-    "purchase_rate": 144.89999389648438,
+    "purchase_rate": 138.0,
     "sale_rate": 160.0,
     "hsn_code": "39173290",
     "unit": "Nos"
@@ -179898,7 +179898,7 @@
   {
     "item_name": "WT WASTE COUPLING 1 1/4\" X 4 PVC (WATER TEC)",
     "group_name": "PLUMBING",
-    "purchase_rate": 78.75,
+    "purchase_rate": 78.0,
     "sale_rate": 110.0,
     "hsn_code": "39249010",
     "unit": "Nos"
