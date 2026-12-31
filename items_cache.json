@@ -143034,8 +143034,8 @@
   {
     "item_name": "SPRAY GUN (WELD CRAFT) H827",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 1003.0,
-    "sale_rate": 1400.0,
+    "purchase_rate": 1357.0,
+    "sale_rate": 1500.0,
     "hsn_code": "84242000",
     "unit": "Nos"
   },
@@ -176014,6 +176014,14 @@
     "sale_rate": 63.0,
     "hsn_code": "",
     "unit": "Nos"
+  },
+  {
+    "item_name": "WE LEATHER (LEG)",
+    "group_name": "HARDWARE ACCESSORIES",
+    "purchase_rate": 53.099998474121094,
+    "sale_rate": 65.0,
+    "hsn_code": "85159000",
+    "unit": "Pair"
   },
   {
     "item_name": "WE MALE CONNECTOR (BIG 35-50) SET",
