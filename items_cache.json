@@ -87370,8 +87370,8 @@
   {
     "item_name": "LE PILLAR COCK SWAN NECK",
     "group_name": "PLUMBING",
-    "purchase_rate": 277.80999755859375,
-    "sale_rate": 310.0,
+    "purchase_rate": 283.30999755859375,
+    "sale_rate": 315.0,
     "hsn_code": "39170000",
     "unit": "Nos"
   },
@@ -88261,6 +88261,14 @@
     "purchase_rate": 227.3300018310547,
     "sale_rate": 250.0,
     "hsn_code": "85361090",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "LEX 25A 2P 30MA RCBO",
+    "group_name": "ELECTRICALS",
+    "purchase_rate": 3456.179931640625,
+    "sale_rate": 3800.0,
+    "hsn_code": "85362040",
     "unit": "Nos"
   },
   {
