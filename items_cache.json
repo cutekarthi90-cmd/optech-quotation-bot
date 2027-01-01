@@ -3371,7 +3371,7 @@
     "item_name": "AKASH PLUS 25KG",
     "group_name": "PAINT ACCESORIES",
     "purchase_rate": 630.0,
-    "sale_rate": 700.0,
+    "sale_rate": 750.0,
     "hsn_code": "25222000",
     "unit": "Bags"
   },
@@ -9698,8 +9698,8 @@
   {
     "item_name": "AS EN 20LT GO BROWN (GLSY-ENAMEL)-ASIAN",
     "group_name": "PAINTS",
-    "purchase_rate": 4406.64990234375,
-    "sale_rate": 5420.0,
+    "purchase_rate": 5258.60986328125,
+    "sale_rate": 5530.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
