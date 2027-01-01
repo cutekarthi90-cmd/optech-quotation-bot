@@ -2570,7 +2570,7 @@
   {
     "item_name": "AGM 50ML FAST BLUE-AGARAM",
     "group_name": "PAINTS",
-    "purchase_rate": 29.57699966430664,
+    "purchase_rate": 31.555999755859375,
     "sale_rate": 45.0,
     "hsn_code": "32139000",
     "unit": "Nos"
@@ -2616,6 +2616,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "AGM BRIGHT YELLOW OXIDE COLORANT 1LTR(AGARAM)",
+    "group_name": "PAINTS",
+    "purchase_rate": 612.0659790039062,
+    "sale_rate": 675.0,
+    "hsn_code": "32139000",
+    "unit": "Litre"
+  },
+  {
     "item_name": "AGM DEEP GREEN COLORANT 1LTR (AGARAM)",
     "group_name": "PAINTS",
     "purchase_rate": 627.760009765625,
@@ -2654,14 +2662,6 @@
     "sale_rate": 550.0,
     "hsn_code": "32139000",
     "unit": "Nos"
-  },
-  {
-    "item_name": "AGM FAST YELLOW OXIDE COLORANT 1LTR(AGARAM)",
-    "group_name": "PAINTS",
-    "purchase_rate": 622.1599731445312,
-    "sale_rate": 660.0,
-    "hsn_code": "32139000",
-    "unit": "Litre"
   },
   {
     "item_name": "AGM GOLD 100ML (WATER) -AGARAM",
