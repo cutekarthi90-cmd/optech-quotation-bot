@@ -99242,8 +99242,8 @@
   {
     "item_name": "MRF GOLD 200ML (OIL BASE)",
     "group_name": "PAINTS",
-    "purchase_rate": 262.5,
-    "sale_rate": 290.0,
+    "purchase_rate": 305.625,
+    "sale_rate": 335.0,
     "hsn_code": "32089021",
     "unit": "Nos"
   },
