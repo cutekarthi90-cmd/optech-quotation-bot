@@ -83954,16 +83954,16 @@
   {
     "item_name": "KU 1.5 SQ X 2 CORE (KUNDAN) MTR",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 63.47999954223633,
-    "sale_rate": 62.5,
+    "purchase_rate": 57.36000061035156,
+    "sale_rate": 61.0,
     "hsn_code": "85446020",
     "unit": "Meter"
   },
   {
     "item_name": "KU 1.5 SQ X 2 CORE (KUNDAN) ROLL-100MTR",
     "group_name": "ELECTRICALS",
-    "purchase_rate": 6188.27001953125,
-    "sale_rate": 6250.0,
+    "purchase_rate": 5736.5,
+    "sale_rate": 6150.0,
     "hsn_code": "85446020",
     "unit": "Roll"
   },
