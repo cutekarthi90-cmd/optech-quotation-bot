@@ -153946,8 +153946,8 @@
   {
     "item_name": "THAR SHEET (20MTR -ROLL)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 2149.989990234375,
-    "sale_rate": 2450.0,
+    "purchase_rate": 2550.0,
+    "sale_rate": 2800.0,
     "hsn_code": "68071010",
     "unit": "Roll"
   },
@@ -153978,7 +153978,7 @@
   {
     "item_name": "THAR SHEET 4 X 2 (BOARD) 1/2\"",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 220.0,
+    "purchase_rate": 210.0,
     "sale_rate": 260.0,
     "hsn_code": "44119411",
     "unit": "Nos"
