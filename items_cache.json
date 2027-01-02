@@ -94394,7 +94394,7 @@
   {
     "item_name": "MAG 30MM MAGNETIC DRILL BIT",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 2164.4599609375,
+    "purchase_rate": 2142.97998046875,
     "sale_rate": 2600.0,
     "hsn_code": "82075000",
     "unit": "Nos"
@@ -165568,6 +165568,14 @@
     "unit": "LENGTH"
   },
   {
+    "item_name": "UPVC 2 1/2\" SHOE (PRINCE)",
+    "group_name": "PLUMBING",
+    "purchase_rate": 113.0999984741211,
+    "sale_rate": 130.0,
+    "hsn_code": "39174000",
+    "unit": "Nos"
+  },
+  {
     "item_name": "UPVC 2 1/2\" TANK NIPPLE",
     "group_name": "PLUMBING",
     "purchase_rate": 516.0,
@@ -166330,7 +166338,7 @@
   {
     "item_name": "UPVC 3\" X 2 1/2\" REDUCER (PRINCE)",
     "group_name": "PLUMBING",
-    "purchase_rate": 135.08999633789062,
+    "purchase_rate": 137.47000122070312,
     "sale_rate": 200.0,
     "hsn_code": "39172390",
     "unit": "Nos"
