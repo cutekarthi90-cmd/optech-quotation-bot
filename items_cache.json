@@ -154840,6 +154840,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "TIMER  XT543 -MN",
+    "group_name": "ELECTRICALS",
+    "purchase_rate": 1483.0,
+    "sale_rate": 1800.0,
+    "hsn_code": "85364900",
+    "unit": "Nos"
+  },
+  {
     "item_name": "TIMER (EAPL) ON DELAY A1D1X",
     "group_name": "ELECTRICALS",
     "purchase_rate": 944.0,
