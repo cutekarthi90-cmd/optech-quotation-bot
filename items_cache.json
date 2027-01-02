@@ -12107,7 +12107,7 @@
     "item_name": "AS PR 4LT EXT PRIMER (ADV) ASIAN+",
     "group_name": "PAINTS",
     "purchase_rate": 760.0399780273438,
-    "sale_rate": 800.0,
+    "sale_rate": 820.0,
     "hsn_code": "32091010",
     "unit": "Nos"
   },
@@ -154346,7 +154346,7 @@
   {
     "item_name": "THREAD ROD 20MM 1MTR (GI)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 123.9000015258789,
+    "purchase_rate": 87.31999969482422,
     "sale_rate": 145.0,
     "hsn_code": "73181900",
     "unit": "Kg"
