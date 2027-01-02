@@ -76424,6 +76424,14 @@
     "unit": "Nos"
   },
   {
+    "item_name": "HO 1 1/2\" HOSE CONNECTOR",
+    "group_name": "PLUMBING",
+    "purchase_rate": 14.630000114440918,
+    "sale_rate": 25.0,
+    "hsn_code": "39174000",
+    "unit": "Nos"
+  },
+  {
     "item_name": "HO 1 1/4\" HOSE COLLER (CI)",
     "group_name": "PLUMBING",
     "purchase_rate": 33.369998931884766,
@@ -76908,6 +76916,14 @@
     "group_name": "PLUMBING",
     "purchase_rate": 18.92099952697754,
     "sale_rate": 50.0,
+    "hsn_code": "39174000",
+    "unit": "Nos"
+  },
+  {
+    "item_name": "HO 2\" HOSE CONNECTOR",
+    "group_name": "PLUMBING",
+    "purchase_rate": 28.31999969482422,
+    "sale_rate": 35.0,
     "hsn_code": "39174000",
     "unit": "Nos"
   },
