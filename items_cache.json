@@ -153946,8 +153946,8 @@
   {
     "item_name": "THAR SHEET (20MTR -ROLL)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 2550.0,
-    "sale_rate": 2800.0,
+    "purchase_rate": 2100.0,
+    "sale_rate": 2350.0,
     "hsn_code": "68071010",
     "unit": "Roll"
   },
@@ -153962,7 +153962,7 @@
   {
     "item_name": "THAR SHEET (MTR) ALUMINIUM 3FEET",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 125.0,
+    "purchase_rate": 127.5,
     "sale_rate": 160.0,
     "hsn_code": "68071010",
     "unit": "Meter"
