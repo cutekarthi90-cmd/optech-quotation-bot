@@ -26523,7 +26523,7 @@
     "item_name": "BONDTITE 1.8KG",
     "group_name": "HARDWARE ACCESSORIES",
     "purchase_rate": 1032.52001953125,
-    "sale_rate": 1140.0,
+    "sale_rate": 1200.0,
     "hsn_code": "35069190",
     "unit": "Nos"
   },
@@ -112514,7 +112514,7 @@
   {
     "item_name": "PITBULL 6 NO  (GRAVITY)",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 199.5,
+    "purchase_rate": 236.25,
     "sale_rate": 300.0,
     "hsn_code": "64034000",
     "unit": "Nos"
