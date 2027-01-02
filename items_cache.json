@@ -34808,10 +34808,10 @@
     "unit": "Nos"
   },
   {
-    "item_name": "CHAIN 1/2\" X 29\" TEETH  (DUPLEX)",
+    "item_name": "CHAIN 1/2\" X 29\" TEETH",
     "group_name": "HARDWARE ACCESSORIES",
-    "purchase_rate": 846.9400024414062,
-    "sale_rate": 1070.0,
+    "purchase_rate": 0.0,
+    "sale_rate": 550.0,
     "hsn_code": "84839000",
     "unit": "Nos"
   },
